@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 
-ROAD_ADDRESS = re.compile(r"^(.+(?:로|길))\s+(\d+)(?:-(\d+))?$")
+ROAD_ADDRESS = re.compile(r"^(.+(?:로|길))\s*(\d+)(?:-(\d+))?$")
 
 
 def key(district, address):
@@ -20,7 +20,7 @@ def key(district, address):
     if not match:
         return None
     road, main, sub = match.groups()
-    return district.strip(), road.strip(), int(main), int(sub or 0)
+    return district.strip(), re.sub(r"\s+", "", road), int(main), int(sub or 0)
 
 
 def main():
@@ -48,7 +48,7 @@ def main():
                 continue
             try:
                 address_key = (
-                    fields[4].strip(), fields[7].strip(), int(fields[9]), int(fields[10])
+                    fields[4].strip(), re.sub(r"\s+", "", fields[7]), int(fields[9]), int(fields[10])
                 )
                 x, y = float(fields[16]), float(fields[17])
             except ValueError:
@@ -77,7 +77,7 @@ def main():
         "source": "행정안전부 도로명주소 위치정보요약DB 2026-09; 공공누리 제1유형",
         "sourceUrl": "https://www.data.go.kr/data/15050410/fileData.do",
         "binSource": "서울시 가로휴지통 2025-11",
-        "coordinateKind": "원본 X/Y 건물 출입구 좌표; 좌표계 확인 및 경위도 변환 전",
+        "coordinateKind": "원본 X/Y 건물 주출입구 좌표; GRS80 UTM-K (EPSG:5179)",
         "accuracyNote": "주소가 일치한 건물 출입구의 대리 좌표이며 수거함의 실제 위치가 아닙니다.",
         "matchedAddresses": len(matches),
         "matchedBins": sum(len(item["binIds"]) for item in matches),

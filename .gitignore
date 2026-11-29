@@ -13,6 +13,8 @@
 
 **/http-client.private.env.json
 **/*located*.json
+# Reviewed public derivative; other geocoding outputs remain local.
+!backend/data/seoul-bins-located-202609.json
 .idea/
 *.iml
 **/*.bak
