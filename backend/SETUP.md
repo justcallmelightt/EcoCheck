@@ -64,6 +64,31 @@ Gemini는 짧은 텍스트 생성, 네이버는 서울시청 주소 변환을 �
 
 ## 4. 서울시 쓰레기통
 
+### 주소 DB 좌표를 이용한 적재
+
+2026-09 위치정보요약DB의 주출입구 X/Y는 GRS80 UTM-K(EPSG:5179)입니다. `scripts/build-located-seoul-bins.py`는 이미 검증된 주소 매칭 결과만 WGS84(EPSG:4326) 위경도로 변환해 수거함 JSON에 붙입니다. **수거함 실측 위치가 아니라 같은 주소의 건물 출입구 대리 위치**입니다. 서로 다른 좌표가 있는 주소와 매칭되지 않은 주소에는 좌표를 만들지 않습니다.
+
+```sh
+cd backend
+python3 -m pip install -r scripts/requirements-location.txt
+python3 scripts/build-located-seoul-bins.py \
+  data/seoul-bins-202511.json \
+  data/seoul-bin-address-coordinate-proxies-202609.json \
+  data/seoul-bins-located-new.json
+./mvnw package
+java -jar target/ecocheck-server-0.1.0.jar --import-bins data/seoul-bins-located-new.json
+```
+
+저장소의 `data/seoul-bins-located-202609.json`은 위 방식으로 만든 결과입니다. 6,849건 중 4,332건에 대리 좌표가 있고 2,517건은 좌표 미확정입니다. 출력 파일이 이미 있으면 스크립트가 덮어쓰지 않습니다. DB 확인:
+
+```sql
+SELECT COUNT(*) AS total, SUM(latitude IS NOT NULL) AS proxy_located,
+       SUM(latitude IS NULL) AS unlocated FROM ecocheck_v2_bins;
+SELECT source, COUNT(*) FROM ecocheck_v2_bins GROUP BY source;
+```
+
+좌표 변환 근거: [전자정부 표준프레임워크 도로명 주소 연계](https://egovframe.go.kr/docs/archive/egovframework/%EA%B3%B5%ED%86%B5%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8/com/v4.3/sym/%EB%8F%84%EB%A1%9C%EB%AA%85%EC%A3%BC%EC%86%8C%EC%97%B0%EA%B3%84.html), [EPSG:5179 좌표계 안내](https://www.cjtgis.go.kr/introduce/introduce01.do).
+
 [서울시 가로휴지통 설치정보 OA-15069](https://data.seoul.go.kr/dataList/OA-15069/F/1/datasetView.do)에서 원본을 내려받았습니다. 원본 기준월 2025-11, 사이트 파일 수정일 2026-04-06, 수집일 2026-10-23입니다. 공개 파일 형태이므로 이 파일을 이용하는 데 서울 Open API 인증키는 필요하지 않습니다.
 
 `data/seoul-bins-202511.xlsx`는 원본, `.json`은 앱용 정규화본입니다. 6,849개(일반 4,090 / 재활용 2,275 / 미확인 484), 주소 누락 2개는 JSON의 skipped에 남겼습니다. 원본 열은 A 연번, B 자치구명, C 설치위치, D 세부위치, E 설치장소유형, F 수거쓰레기종류입니다. 원본에는 위경도가 없습니다.
@@ -112,7 +137,7 @@ cd backend
 java -jar target/ecocheck-server-0.1.0.jar --import-addresses "/path/to/202609_위치정보요약DB_전체분"
 ```
 
-각 행의 원문과 주소 검색용 필드, 원본 X/Y 좌표를 저장합니다. 파일명과 줄 번호를 기본키로 사용하므로 같은 파일을 다시 실행하면 해당 행이 갱신됩니다. 1,000행마다 커밋하며 중간에 중단되면 재실행할 수 있습니다. 파일이 일부만 있어도 해당 지역부터 적재할 수 있습니다. 필드 수가 다르거나 좌표가 비어 있는 행도 원문을 보존하고 좌표를 NULL로 둡니다. 원본 X/Y는 지도용 위도·경도로 변환한 값이 아닙니다. 수거함 주소와 매칭한 뒤 좌표계를 확인하고 변환해야 지도에 표시할 수 있습니다.
+각 행의 원문과 주소 검색용 필드, 원본 X/Y 좌표를 저장합니다. 파일명과 줄 번호를 기본키로 사용하므로 같은 파일을 다시 실행하면 해당 행이 갱신됩니다. 1,000행마다 커밋하며 중간에 중단되면 재실행할 수 있습니다. 파일이 일부만 있어도 해당 지역부터 적재할 수 있습니다. 필드 수가 다르거나 좌표가 비어 있는 행도 원문을 보존하고 좌표를 NULL로 둡니다. 원본 X/Y는 EPSG:5179이며 지도용 위도·경도가 아닙니다. 수거함 주소와 매칭한 뒤 위경도로 변환해야 지도에 표시할 수 있습니다.
 
 ### 수거함 주소와 서울 좌표 참조자료 매칭
 
@@ -122,7 +147,7 @@ java -jar target/ecocheck-server-0.1.0.jar --import-addresses "/path/to/202609_�
 python3 scripts/match-bin-address-coordinates.py data/seoul-bins-202511.json /path/to/entrc_seoul.txt data/seoul-bin-address-coordinate-proxies-202609.json --worklist data/seoul-bin-geocoding-worklist-202609.json
 ```
 
-한 주소에 서로 다른 좌표가 있으면 제외합니다. 결과의 X/Y는 **건물 출입구의 대리 좌표**로, 수거함의 실측 위치가 아닙니다. 좌표계 확인과 경위도 변환 전이므로 지도 마커나 주변 거리 계산에 바로 사용하지 마세요. `data/seoul-bin-geocoding-worklist-202609.json`에는 매칭하지 못한 수거함을 원래 주소, 위치 설명, 사유별로 모았습니다. 이 목록은 후속 주소 정제·현장 확인용이며 추정 좌표를 넣지 않습니다. 원본 전국 파일과 MySQL 전체 주소 테이블은 GitHub에 포함하지 않습니다. 출처: [행정안전부 도로명주소 위치정보요약DB](https://www.data.go.kr/data/15050410/fileData.do), 2026년 9월, 공공누리 제1유형(출처표시).
+한 주소에 서로 다른 좌표가 있으면 제외합니다. 결과의 X/Y는 **건물 출입구의 대리 좌표**로, 수거함의 실측 위치가 아닙니다. 원본 X/Y는 EPSG:5179이고 `build-located-seoul-bins.py`가 위경도로 변환합니다. `data/seoul-bin-geocoding-worklist-202609.json`에는 매칭하지 못한 수거함을 원래 주소, 위치 설명, 사유별로 모았습니다. 이 목록은 후속 주소 정제·현장 확인용이며 추정 좌표를 넣지 않습니다. 원본 전국 파일과 MySQL 전체 주소 테이블은 GitHub에 포함하지 않습니다. 출처: [행정안전부 도로명주소 위치정보요약DB](https://www.data.go.kr/data/15050410/fileData.do), 2026년 9월, 공공누리 제1유형(출처표시).
 
 ```sql
 SELECT source_file, COUNT(*) FROM ecocheck_v2_addresses GROUP BY source_file;

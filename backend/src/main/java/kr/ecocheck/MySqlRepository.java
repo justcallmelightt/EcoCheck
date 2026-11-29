@@ -143,7 +143,7 @@ final class MySqlRepository implements ScanRepository {
         var s =
             c.prepareStatement(
                 "INSERT INTO ecocheck_v2_bins VALUES (?,?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE"
-                    + " district=VALUES(district),address=VALUES(address),detail=VALUES(detail),location_type=VALUES(location_type),waste_type=VALUES(waste_type),latitude=VALUES(latitude),longitude=VALUES(longitude),source_date=VALUES(source_date)")) {
+                    + " district=VALUES(district),address=VALUES(address),detail=VALUES(detail),location_type=VALUES(location_type),waste_type=VALUES(waste_type),latitude=VALUES(latitude),longitude=VALUES(longitude),source_date=VALUES(source_date),source=VALUES(source)")) {
       s.setString(1, b.id());
       s.setString(2, b.district());
       s.setString(3, b.address());
@@ -155,7 +155,9 @@ final class MySqlRepository implements ScanRepository {
       if (b.longitude() == null) s.setNull(8, Types.DOUBLE);
       else s.setDouble(8, b.longitude());
       s.setString(9, b.sourceDate());
-      s.setString(10, "서울열린데이터광장 OA-15069");
+      s.setString(10, b.latitude() == null
+          ? "서울열린데이터광장 OA-15069"
+          : "서울열린데이터광장 OA-15069; 행정안전부 위치정보요약DB 2026-09 건물 출입구 대리 좌표");
       s.executeUpdate();
     }
   }

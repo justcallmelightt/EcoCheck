@@ -4,12 +4,12 @@
   "referenceSource": "행정안전부 도로명주소 위치정보요약DB 2026-09",
   "referenceUrl": "https://www.data.go.kr/data/15050410/fileData.do",
   "referenceLicense": "공공누리 제1유형(출처표시)",
-  "unmatchedAddresses": 1859,
-  "unmatchedBins": 3607,
+  "unmatchedAddresses": 1223,
+  "unmatchedBins": 2517,
   "reasonCounts": {
-    "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요": 3,
-    "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함": 165,
-    "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요": 1691
+    "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요": 6,
+    "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함": 156,
+    "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요": 1061
   },
   "items": [
     {
@@ -50,78 +50,6 @@
         "동신빌딩 버스정류장 23110"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로240",
-      "binIds": [
-        "seoul-202511-6094",
-        "seoul-202511-6095"
-      ],
-      "locationDetails": [
-        "양재역3,4번출구사이"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로262",
-      "binIds": [
-        "seoul-202511-6096",
-        "seoul-202511-6097"
-      ],
-      "locationDetails": [
-        "양재캠코빌딩주차장입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로318",
-      "binIds": [
-        "seoul-202511-6098",
-        "seoul-202511-6099"
-      ],
-      "locationDetails": [
-        "타워837빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로328",
-      "binIds": [
-        "seoul-202511-6100",
-        "seoul-202511-6101"
-      ],
-      "locationDetails": [
-        "강남쉐르빌 버스정류장(23-295)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로362",
-      "binIds": [
-        "seoul-202511-6102",
-        "seoul-202511-6103"
-      ],
-      "locationDetails": [
-        "강남대륭빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "강남대로382",
-      "binIds": [
-        "seoul-202511-6104",
-        "seoul-202511-6105"
-      ],
-      "locationDetails": [
-        "강남역2번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
     {
       "district": "강남구",
@@ -170,126 +98,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "개포로110길15",
-      "binIds": [
-        "seoul-202511-6334",
-        "seoul-202511-6335"
-      ],
-      "locationDetails": [
-        "대청역6번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로205",
-      "binIds": [
-        "seoul-202511-6356",
-        "seoul-202511-6357"
-      ],
-      "locationDetails": [
-        "양재빌딩앞버스정류장(23-374)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로211",
-      "binIds": [
-        "seoul-202511-6358",
-        "seoul-202511-6359"
-      ],
-      "locationDetails": [
-        "파워엠빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로224",
-      "binIds": [
-        "seoul-202511-6352",
-        "seoul-202511-6353"
-      ],
-      "locationDetails": [
-        "준빌딩앞버스정류장(23-376)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로22길65",
-      "binIds": [
-        "seoul-202511-6484",
-        "seoul-202511-6485"
-      ],
-      "locationDetails": [
-        "국립국악고등학교앞버스정류장(23-518)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로22길87",
-      "binIds": [
-        "seoul-202511-6514",
-        "seoul-202511-6515"
-      ],
-      "locationDetails": [
-        "포이초교 버스정류장(23-517)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로261",
-      "binIds": [
-        "seoul-202511-6350",
-        "seoul-202511-6351"
-      ],
-      "locationDetails": [
-        "개포지구대앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로509",
-      "binIds": [
-        "seoul-202511-6340",
-        "seoul-202511-6341"
-      ],
-      "locationDetails": [
-        "개포동근린공원앞버스정류장(23-355)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로513",
-      "binIds": [
-        "seoul-202511-6336",
-        "seoul-202511-6337"
-      ],
-      "locationDetails": [
-        "양전초등학교앞버스정류장(23-357)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "개포로516",
-      "binIds": [
-        "seoul-202511-6338",
-        "seoul-202511-6339"
-      ],
-      "locationDetails": [
-        "개포주공6단지앞버스정류장(23-358)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "광평로",
       "binIds": [
         "seoul-202511-6434",
@@ -308,18 +116,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "광평로10길6",
-      "binIds": [
-        "seoul-202511-6444",
-        "seoul-202511-6445"
-      ],
-      "locationDetails": [
-        "한솔마을아파트앞버스정류장(23-449)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "광평로115",
       "binIds": [
         "seoul-202511-6440",
@@ -331,31 +127,7 @@
         "일원역3번출구앞버스정류장(23-381)",
         "일원역5번출구앞"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "광평로280",
-      "binIds": [
-        "seoul-202511-6448",
-        "seoul-202511-6449"
-      ],
-      "locationDetails": [
-        "로즈데일빌딩앞버스정류장(23-410)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "광평로39길3",
-      "binIds": [
-        "seoul-202511-6438",
-        "seoul-202511-6439"
-      ],
-      "locationDetails": [
-        "수서동익아파트앞버스정류장(23-406)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강남구",
@@ -389,127 +161,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "남부순환로2729",
-      "binIds": [
-        "seoul-202511-6222",
-        "seoul-202511-6223"
-      ],
-      "locationDetails": [
-        "바스타빌딩앞버스정류장(23-317)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2736",
-      "binIds": [
-        "seoul-202511-6224",
-        "seoul-202511-6225"
-      ],
-      "locationDetails": [
-        "지앤지빌딩앞버스정류장(23-323)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2747",
-      "binIds": [
-        "seoul-202511-6220",
-        "seoul-202511-6221"
-      ],
-      "locationDetails": [
-        "도곡동 매봉역2번출구앞",
-        "도곡동 매봉역3번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2748",
-      "binIds": [
-        "seoul-202511-6226",
-        "seoul-202511-6227"
-      ],
-      "locationDetails": [
-        "아성빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2753",
-      "binIds": [
-        "seoul-202511-6206",
-        "seoul-202511-6207"
-      ],
-      "locationDetails": [
-        "롯데시네마앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2807",
-      "binIds": [
-        "seoul-202511-6218",
-        "seoul-202511-6219"
-      ],
-      "locationDetails": [
-        "숙명여고앞버스정류장(23-329)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2909",
-      "binIds": [
-        "seoul-202511-6204",
-        "seoul-202511-6205"
-      ],
-      "locationDetails": [
-        "여천빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2912",
-      "binIds": [
-        "seoul-202511-6210",
-        "seoul-202511-6211"
-      ],
-      "locationDetails": [
-        "그랑프리상가앞버스정류장(23-228)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2913",
-      "binIds": [
-        "seoul-202511-6202",
-        "seoul-202511-6203"
-      ],
-      "locationDetails": [
-        "동하빌딩앞버스정류장(23-227)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "남부순환로2935",
-      "binIds": [
-        "seoul-202511-6200",
-        "seoul-202511-6201"
-      ],
-      "locationDetails": [
-        "대치프라자앞버스정류장(23-226)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "남부순환로3104",
       "binIds": [
         "seoul-202511-6216",
@@ -519,7 +170,7 @@
         "학여울역1번출구앞",
         "학여울역2번출구앞"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요"
     },
     {
       "district": "강남구",
@@ -538,66 +189,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "논현로142",
-      "binIds": [
-        "seoul-202511-6416",
-        "seoul-202511-6417"
-      ],
-      "locationDetails": [
-        "동현빌딩앞(구벚꽃길)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "논현로38",
-      "binIds": [
-        "seoul-202511-6412",
-        "seoul-202511-6413"
-      ],
-      "locationDetails": [
-        "다우빌딩앞버스정류장(23-369)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "논현로404",
-      "binIds": [
-        "seoul-202511-6322",
-        "seoul-202511-6323"
-      ],
-      "locationDetails": [
-        "정안빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "논현로405",
-      "binIds": [
-        "seoul-202511-6326",
-        "seoul-202511-6327"
-      ],
-      "locationDetails": [
-        "해은빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "논현로82",
-      "binIds": [
-        "seoul-202511-6414",
-        "seoul-202511-6415"
-      ],
-      "locationDetails": [
-        "봉명빌딩앞버스정류장(23-370)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "논현역",
       "binIds": [
         "seoul-202511-5660",
@@ -605,249 +196,6 @@
       ],
       "locationDetails": [
         "논현역 8번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로112",
-      "binIds": [
-        "seoul-202511-6186",
-        "seoul-202511-6187"
-      ],
-      "locationDetails": [
-        "서한빌딩앞버스정류장(23-321)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로121",
-      "binIds": [
-        "seoul-202511-6184",
-        "seoul-202511-6185"
-      ],
-      "locationDetails": [
-        "아우디도곡전시장버스정류장(23-294)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로175",
-      "binIds": [
-        "seoul-202511-6182",
-        "seoul-202511-6183"
-      ],
-      "locationDetails": [
-        "창림빌딩앞버스정류장(23-291)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로176",
-      "binIds": [
-        "seoul-202511-6188",
-        "seoul-202511-6189"
-      ],
-      "locationDetails": [
-        "크리스빌딩앞버스정류장(23-314)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로213",
-      "binIds": [
-        "seoul-202511-6180",
-        "seoul-202511-6181"
-      ],
-      "locationDetails": [
-        "마고빌딩앞버스정류장(23-312)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로214",
-      "binIds": [
-        "seoul-202511-6190",
-        "seoul-202511-6191"
-      ],
-      "locationDetails": [
-        "롤스웰빌딩앞버스정류장(23-315)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로253",
-      "binIds": [
-        "seoul-202511-6178",
-        "seoul-202511-6179"
-      ],
-      "locationDetails": [
-        "BMW오토바이매장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로327",
-      "binIds": [
-        "seoul-202511-6174",
-        "seoul-202511-6175"
-      ],
-      "locationDetails": [
-        "한티역7번출구버스정류장(23-310)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로404",
-      "binIds": [
-        "seoul-202511-6196",
-        "seoul-202511-6197"
-      ],
-      "locationDetails": [
-        "한티역3번출구앞버스정류장(23-222)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로407",
-      "binIds": [
-        "seoul-202511-6162",
-        "seoul-202511-6163"
-      ],
-      "locationDetails": [
-        "까사미야매장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로418",
-      "binIds": [
-        "seoul-202511-6164",
-        "seoul-202511-6165"
-      ],
-      "locationDetails": [
-        "강원빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로421",
-      "binIds": [
-        "seoul-202511-6160",
-        "seoul-202511-6161"
-      ],
-      "locationDetails": [
-        "공영주차장입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로435",
-      "binIds": [
-        "seoul-202511-6194",
-        "seoul-202511-6195"
-      ],
-      "locationDetails": [
-        "다이소대치점앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로43길21",
-      "binIds": [
-        "seoul-202511-6176",
-        "seoul-202511-6177",
-        "seoul-202511-6192",
-        "seoul-202511-6193"
-      ],
-      "locationDetails": [
-        "래미안그레이트아파트버스정류장(23-311)",
-        "래미안그레이트아파트버스정류장(23-330)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로440",
-      "binIds": [
-        "seoul-202511-6166",
-        "seoul-202511-6167"
-      ],
-      "locationDetails": [
-        "청운빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로449",
-      "binIds": [
-        "seoul-202511-6158",
-        "seoul-202511-6159"
-      ],
-      "locationDetails": [
-        "줌바댄스학원앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로458",
-      "binIds": [
-        "seoul-202511-6168",
-        "seoul-202511-6169"
-      ],
-      "locationDetails": [
-        "정일빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로504",
-      "binIds": [
-        "seoul-202511-6170",
-        "seoul-202511-6171"
-      ],
-      "locationDetails": [
-        "샤보텐매장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로516",
-      "binIds": [
-        "seoul-202511-6172",
-        "seoul-202511-6173"
-      ],
-      "locationDetails": [
-        "삼성상가앞버스정류장(23-235)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "도곡로531",
-      "binIds": [
-        "seoul-202511-6156",
-        "seoul-202511-6157"
-      ],
-      "locationDetails": [
-        "대치빌딩앞"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -899,54 +247,6 @@
       ],
       "locationDetails": [
         "방죽마을 버스정류장(23-428)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "밤고개로286",
-      "binIds": [
-        "seoul-202511-6452",
-        "seoul-202511-6453"
-      ],
-      "locationDetails": [
-        "세곡동주민센터앞버스정류장(23-411)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "밤고개로99",
-      "binIds": [
-        "seoul-202511-6458",
-        "seoul-202511-6459"
-      ],
-      "locationDetails": [
-        "수서SRT역 입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "봉은사로 114길 20",
-      "binIds": [
-        "seoul-202511-6088",
-        "seoul-202511-6089"
-      ],
-      "locationDetails": [
-        "서울의료원 버스정류장 23195"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "봉은사로 114길 32",
-      "binIds": [
-        "seoul-202511-6090",
-        "seoul-202511-6091"
-      ],
-      "locationDetails": [
-        "서울의료원"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
@@ -1039,129 +339,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "삼성로11",
-      "binIds": [
-        "seoul-202511-6376",
-        "seoul-202511-6377"
-      ],
-      "locationDetails": [
-        "디에이치아너힐즈앞버스정류장(23-349)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로150",
-      "binIds": [
-        "seoul-202511-6380",
-        "seoul-202511-6381"
-      ],
-      "locationDetails": [
-        "대치미도1차아파트앞버스정류장(23-239)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로151",
-      "binIds": [
-        "seoul-202511-6370",
-        "seoul-202511-6371",
-        "seoul-202511-6382",
-        "seoul-202511-6383"
-      ],
-      "locationDetails": [
-        "대치선경2차아파트5동앞",
-        "대치선경2차아파트버스정류장(23-231)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로212",
-      "binIds": [
-        "seoul-202511-6270",
-        "seoul-202511-6271"
-      ],
-      "locationDetails": [
-        "은마아파트상가앞버스정류장(23-233)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로233",
-      "binIds": [
-        "seoul-202511-6288",
-        "seoul-202511-6289"
-      ],
-      "locationDetails": [
-        "신사빌딩앞버스정류장(23-224)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로236",
-      "binIds": [
-        "seoul-202511-6272",
-        "seoul-202511-6273"
-      ],
-      "locationDetails": [
-        "은마치안센터앞버스정류장(23-234)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로29",
-      "binIds": [
-        "seoul-202511-6374",
-        "seoul-202511-6375"
-      ],
-      "locationDetails": [
-        "경기여고앞버스정류장(23-351)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로324",
-      "binIds": [
-        "seoul-202511-6276",
-        "seoul-202511-6277"
-      ],
-      "locationDetails": [
-        "신해청상가앞버스정류장(23-247)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로334",
-      "binIds": [
-        "seoul-202511-6278",
-        "seoul-202511-6279"
-      ],
-      "locationDetails": [
-        "M빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로335",
-      "binIds": [
-        "seoul-202511-6286",
-        "seoul-202511-6287"
-      ],
-      "locationDetails": [
-        "GS칼텍스센트럴주유소앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "삼성로36",
       "binIds": [
         "seoul-202511-6386",
@@ -1170,7 +347,7 @@
       "locationDetails": [
         "KB국민은행개포동지점앞"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강남구",
@@ -1182,45 +359,7 @@
       "locationDetails": [
         "아티드빌딩앞버스정류장(23-261)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로408",
-      "binIds": [
-        "seoul-202511-6280",
-        "seoul-202511-6281"
-      ],
-      "locationDetails": [
-        "경승빌딩앞버스정류장(23-250)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로430",
-      "binIds": [
-        "seoul-202511-6282",
-        "seoul-202511-6283"
-      ],
-      "locationDetails": [
-        "하이글로빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "삼성로438",
-      "binIds": [
-        "seoul-202511-6294",
-        "seoul-202511-6295",
-        "seoul-202511-6296",
-        "seoul-202511-6297"
-      ],
-      "locationDetails": [
-        "도화타워 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강남구",
@@ -1264,151 +403,6 @@
         "개포주공1단지앞버스정류장(23-336)",
         "숙명여고후문육교앞(남부순환로2807)",
         "타워팰리스F동앞버스정류장(23-456)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로 100길 1",
-      "binIds": [
-        "seoul-202511-5974",
-        "seoul-202511-5975"
-      ],
-      "locationDetails": [
-        "선릉공원"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로 130길 19",
-      "binIds": [
-        "seoul-202511-5678",
-        "seoul-202511-5679"
-      ],
-      "locationDetails": [
-        "서광아파트 101동앞 버스정류장 23205"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로103",
-      "binIds": [
-        "seoul-202511-6390",
-        "seoul-202511-6391"
-      ],
-      "locationDetails": [
-        "구룡중학교앞버스정류장(23-334)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로206",
-      "binIds": [
-        "seoul-202511-6310",
-        "seoul-202511-6311"
-      ],
-      "locationDetails": [
-        "대치동부센트레빌앞버스정류장(23-220)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로209",
-      "binIds": [
-        "seoul-202511-6306",
-        "seoul-202511-6307"
-      ],
-      "locationDetails": [
-        "대도초등학교후문앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로32",
-      "binIds": [
-        "seoul-202511-6398",
-        "seoul-202511-6399"
-      ],
-      "locationDetails": [
-        "영동농협지소앞버스정류장(23-344)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로423",
-      "binIds": [
-        "seoul-202511-6302",
-        "seoul-202511-6303"
-      ],
-      "locationDetails": [
-        "동부센트레빌앞버스정류장(23-307)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로424",
-      "binIds": [
-        "seoul-202511-6298",
-        "seoul-202511-6299"
-      ],
-      "locationDetails": [
-        "우리집만두가게앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로434",
-      "binIds": [
-        "seoul-202511-6300",
-        "seoul-202511-6301"
-      ],
-      "locationDetails": [
-        "(대치동889-33)",
-        "(대치동889-34)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로4길30",
-      "binIds": [
-        "seoul-202511-6480",
-        "seoul-202511-6481"
-      ],
-      "locationDetails": [
-        "개포시립도서관앞버스정류장(23-346)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로69길20",
-      "binIds": [
-        "seoul-202511-6304",
-        "seoul-202511-6305"
-      ],
-      "locationDetails": [
-        "대림이편한세상앞버스정류장(23-308)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "선릉로8",
-      "binIds": [
-        "seoul-202511-6396",
-        "seoul-202511-6397"
-      ],
-      "locationDetails": [
-        "래미안블레스티지앞버스정류장(23-345)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -1477,30 +471,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "압구정로 29길 23",
-      "binIds": [
-        "seoul-202511-5914",
-        "seoul-202511-5915"
-      ],
-      "locationDetails": [
-        "현대아파트 211동 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "압구정로 29길 57",
-      "binIds": [
-        "seoul-202511-5910",
-        "seoul-202511-5911"
-      ],
-      "locationDetails": [
-        "현대아파트 203동 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "압구정로데오역",
       "binIds": [
         "seoul-202511-5560",
@@ -1538,18 +508,6 @@
       ],
       "locationDetails": [
         "서울삼성병원건너편버스정류장(23-994)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "양재천로199",
-      "binIds": [
-        "seoul-202511-6418",
-        "seoul-202511-6419"
-      ],
-      "locationDetails": [
-        "강남수도사업소(구매봉길)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -1606,57 +564,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "언주로110",
-      "binIds": [
-        "seoul-202511-6408",
-        "seoul-202511-6409"
-      ],
-      "locationDetails": [
-        "개포경남아파트상가앞버스정류장(23-340)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "언주로122",
-      "binIds": [
-        "seoul-202511-6410",
-        "seoul-202511-6411"
-      ],
-      "locationDetails": [
-        "우성캐릭터빌앞버스정류장(23-326)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "언주로316",
-      "binIds": [
-        "seoul-202511-6314",
-        "seoul-202511-6315"
-      ],
-      "locationDetails": [
-        "대림역삼아파트앞버스정류장(23-296)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "언주로420",
-      "binIds": [
-        "seoul-202511-6318",
-        "seoul-202511-6319",
-        "seoul-202511-6320",
-        "seoul-202511-6321"
-      ],
-      "locationDetails": [
-        "역삼자이아파트102동앞",
-        "역삼자이아파트앞버스정류장(23-298)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "언주로7길",
       "binIds": [
         "seoul-202511-6482",
@@ -1676,42 +583,6 @@
       ],
       "locationDetails": [
         "창진빌딩앞(삼성로352)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "역삼로315",
-      "binIds": [
-        "seoul-202511-6148",
-        "seoul-202511-6149"
-      ],
-      "locationDetails": [
-        "SK뷰아파트상가버스정류장(23-598)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "역삼로538",
-      "binIds": [
-        "seoul-202511-6152",
-        "seoul-202511-6153"
-      ],
-      "locationDetails": [
-        "매머드커피숍앞버스정류장(23-248)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "역삼로541",
-      "binIds": [
-        "seoul-202511-6150",
-        "seoul-202511-6151"
-      ],
-      "locationDetails": [
-        "휘문중,고교앞버스정류장(23-249)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -1759,199 +630,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "영동대로101",
-      "binIds": [
-        "seoul-202511-6360",
-        "seoul-202511-6361"
-      ],
-      "locationDetails": [
-        "대모산역2번출구앞버스정류장(23-360)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로202",
-      "binIds": [
-        "seoul-202511-6250",
-        "seoul-202511-6251"
-      ],
-      "locationDetails": [
-        "LG베스트샵전시장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로215",
-      "binIds": [
-        "seoul-202511-6266",
-        "seoul-202511-6267"
-      ],
-      "locationDetails": [
-        "일원빌딩스타벅스매장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로216",
-      "binIds": [
-        "seoul-202511-6252",
-        "seoul-202511-6253"
-      ],
-      "locationDetails": [
-        "상지빌딩앞버스정류장(23-240)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로219",
-      "binIds": [
-        "seoul-202511-6264",
-        "seoul-202511-6265"
-      ],
-      "locationDetails": [
-        "미소야매장앞버스정류장(23-236)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로22",
-      "binIds": [
-        "seoul-202511-6366",
-        "seoul-202511-6367"
-      ],
-      "locationDetails": [
-        "대모산역5번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로221",
-      "binIds": [
-        "seoul-202511-6262",
-        "seoul-202511-6263"
-      ],
-      "locationDetails": [
-        "서림상가앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로225",
-      "binIds": [
-        "seoul-202511-6260",
-        "seoul-202511-6261"
-      ],
-      "locationDetails": [
-        "강남나무병원앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로227",
-      "binIds": [
-        "seoul-202511-6258",
-        "seoul-202511-6259"
-      ],
-      "locationDetails": [
-        "정산빌딩정상어학원앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로230",
-      "binIds": [
-        "seoul-202511-6254",
-        "seoul-202511-6255"
-      ],
-      "locationDetails": [
-        "대치우성아파트5동앞",
-        "대치우성아파트6동앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로235",
-      "binIds": [
-        "seoul-202511-6256",
-        "seoul-202511-6257"
-      ],
-      "locationDetails": [
-        "GS칼텍스은마주유소앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로301",
-      "binIds": [
-        "seoul-202511-6248",
-        "seoul-202511-6249"
-      ],
-      "locationDetails": [
-        "BMW전시장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로302",
-      "binIds": [
-        "seoul-202511-6234",
-        "seoul-202511-6235"
-      ],
-      "locationDetails": [
-        "현대자동차전시장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로311",
-      "binIds": [
-        "seoul-202511-6246",
-        "seoul-202511-6247"
-      ],
-      "locationDetails": [
-        "SOMO빌딩앞버스정류장(23-857)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로318",
-      "binIds": [
-        "seoul-202511-6236",
-        "seoul-202511-6237"
-      ],
-      "locationDetails": [
-        "아우디대치전시장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로334",
-      "binIds": [
-        "seoul-202511-6238",
-        "seoul-202511-6239"
-      ],
-      "locationDetails": [
-        "벤츠전시장앞버스정류장(23-507)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "영동대로3길",
       "binIds": [
         "seoul-202511-6478",
@@ -1959,42 +637,6 @@
       ],
       "locationDetails": [
         "개포주공6단지앞버스정류장(23-492)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로401",
-      "binIds": [
-        "seoul-202511-6244",
-        "seoul-202511-6245"
-      ],
-      "locationDetails": [
-        "포르쉐전시장앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로429",
-      "binIds": [
-        "seoul-202511-6242",
-        "seoul-202511-6243"
-      ],
-      "locationDetails": [
-        "세아빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "영동대로430",
-      "binIds": [
-        "seoul-202511-6240",
-        "seoul-202511-6241"
-      ],
-      "locationDetails": [
-        "아이파크모델하우스버스정류장(23-741)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -2015,66 +657,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "일원로115",
-      "binIds": [
-        "seoul-202511-6426",
-        "seoul-202511-6427"
-      ],
-      "locationDetails": [
-        "일원역1번출구앞버스정류장(23-546)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "일원로120",
-      "binIds": [
-        "seoul-202511-6420",
-        "seoul-202511-6421"
-      ],
-      "locationDetails": [
-        "일원역6번출구앞버스정류장(23-880)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "일원로21",
-      "binIds": [
-        "seoul-202511-6430",
-        "seoul-202511-6431"
-      ],
-      "locationDetails": [
-        "영희초등학교앞버스정류장(23-586)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "일원로7",
-      "binIds": [
-        "seoul-202511-6432",
-        "seoul-202511-6433"
-      ],
-      "locationDetails": [
-        "중동고등학교앞버스정류장(23-911)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "일원로81",
-      "binIds": [
-        "seoul-202511-6428",
-        "seoul-202511-6429"
-      ],
-      "locationDetails": [
-        "삼성의료원정문앞버스정류장(23-386)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "자곡로",
       "binIds": [
         "seoul-202511-6492",
@@ -2085,90 +667,6 @@
       "locationDetails": [
         "수서차량사무소후문앞버스정류장(23-393)",
         "해찬솔공원앞버스정류장(23-448)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로101",
-      "binIds": [
-        "seoul-202511-6494",
-        "seoul-202511-6495"
-      ],
-      "locationDetails": [
-        "래미안강남힐즈아파트앞버스정류장(23-471)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로120",
-      "binIds": [
-        "seoul-202511-6496",
-        "seoul-202511-6497"
-      ],
-      "locationDetails": [
-        "못골마을방면버스정류장(23-446)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로21",
-      "binIds": [
-        "seoul-202511-6486",
-        "seoul-202511-6487"
-      ],
-      "locationDetails": [
-        "세곡푸르지오아파트앞버스정류장(23-480)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로260",
-      "binIds": [
-        "seoul-202511-6500",
-        "seoul-202511-6501"
-      ],
-      "locationDetails": [
-        "한양수자인아파트앞버스정류장(23-394)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로36",
-      "binIds": [
-        "seoul-202511-6488",
-        "seoul-202511-6489"
-      ],
-      "locationDetails": [
-        "효성해링턴코트아파트앞버스정류장(23-482)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로3길21",
-      "binIds": [
-        "seoul-202511-6498",
-        "seoul-202511-6499"
-      ],
-      "locationDetails": [
-        "LH강남힐스테이트505동옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "자곡로3길22",
-      "binIds": [
-        "seoul-202511-6490",
-        "seoul-202511-6491"
-      ],
-      "locationDetails": [
-        "LH강남3단지아파트앞버스정류장(23-447)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -2240,18 +738,6 @@
     },
     {
       "district": "강남구",
-      "sourceAddress": "테헤란로 113길 12",
-      "binIds": [
-        "seoul-202511-6092",
-        "seoul-202511-6093"
-      ],
-      "locationDetails": [
-        "현대오트론"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
       "sourceAddress": "테헤란로 237",
       "binIds": [
         "seoul-202511-5796",
@@ -2273,260 +759,6 @@
         "명인등심"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로 87길 39",
-      "binIds": [
-        "seoul-202511-6084",
-        "seoul-202511-6085"
-      ],
-      "locationDetails": [
-        "심스빌딩"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로108",
-      "binIds": [
-        "seoul-202511-6106",
-        "seoul-202511-6107"
-      ],
-      "locationDetails": [
-        "강남역1번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로110",
-      "binIds": [
-        "seoul-202511-6108",
-        "seoul-202511-6109"
-      ],
-      "locationDetails": [
-        "캠브리지빌딩앞버스정류장(23-287)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로114길11",
-      "binIds": [
-        "seoul-202511-6146",
-        "seoul-202511-6147"
-      ],
-      "locationDetails": [
-        "강남경찰서앞버스정류장(23-243)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로124",
-      "binIds": [
-        "seoul-202511-6110",
-        "seoul-202511-6111"
-      ],
-      "locationDetails": [
-        "삼원타워 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로132",
-      "binIds": [
-        "seoul-202511-6112",
-        "seoul-202511-6113"
-      ],
-      "locationDetails": [
-        "한독약품빌딩앞버스정류장(23-288)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로142",
-      "binIds": [
-        "seoul-202511-6114",
-        "seoul-202511-6115"
-      ],
-      "locationDetails": [
-        "역삼역3번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로208",
-      "binIds": [
-        "seoul-202511-6116",
-        "seoul-202511-6117"
-      ],
-      "locationDetails": [
-        "클래시스빌딩앞버스정류장(23-305)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로306",
-      "binIds": [
-        "seoul-202511-6118",
-        "seoul-202511-6119"
-      ],
-      "locationDetails": [
-        "카이트빌딩앞버스정류장(23-306)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로332",
-      "binIds": [
-        "seoul-202511-6120",
-        "seoul-202511-6121"
-      ],
-      "locationDetails": [
-        "선릉역4번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로406",
-      "binIds": [
-        "seoul-202511-6122",
-        "seoul-202511-6123"
-      ],
-      "locationDetails": [
-        "선릉역1번출구버스정류장(23-259)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로414",
-      "binIds": [
-        "seoul-202511-6124",
-        "seoul-202511-6125"
-      ],
-      "locationDetails": [
-        "L&B타워앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로428",
-      "binIds": [
-        "seoul-202511-6126",
-        "seoul-202511-6127"
-      ],
-      "locationDetails": [
-        "대우디오빌 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로432",
-      "binIds": [
-        "seoul-202511-6128",
-        "seoul-202511-6129"
-      ],
-      "locationDetails": [
-        "DB빌딩앞버스정류장(23-260)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로440",
-      "binIds": [
-        "seoul-202511-6130",
-        "seoul-202511-6131",
-        "seoul-202511-6132",
-        "seoul-202511-6133"
-      ],
-      "locationDetails": [
-        "포스코빌딩"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로508",
-      "binIds": [
-        "seoul-202511-6134",
-        "seoul-202511-6135"
-      ],
-      "locationDetails": [
-        "해성2빌딩앞버스정류장(23-523)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로510",
-      "binIds": [
-        "seoul-202511-6136",
-        "seoul-202511-6137"
-      ],
-      "locationDetails": [
-        "루첸타워"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로516",
-      "binIds": [
-        "seoul-202511-6138",
-        "seoul-202511-6139"
-      ],
-      "locationDetails": [
-        "정헌빌딩앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로524",
-      "binIds": [
-        "seoul-202511-6140",
-        "seoul-202511-6141"
-      ],
-      "locationDetails": [
-        "삼성대세빌딩앞버스정류장(23-251)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로610",
-      "binIds": [
-        "seoul-202511-6142",
-        "seoul-202511-6143"
-      ],
-      "locationDetails": [
-        "삼성역1번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "테헤란로626",
-      "binIds": [
-        "seoul-202511-6144",
-        "seoul-202511-6145"
-      ],
-      "locationDetails": [
-        "메디톡스빌딩"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
     {
       "district": "강남구",
@@ -2588,66 +820,6 @@
       ],
       "locationDetails": [
         "세곡동사거리 버스정류장(23-421)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "헌릉로569길9",
-      "binIds": [
-        "seoul-202511-6472",
-        "seoul-202511-6473"
-      ],
-      "locationDetails": [
-        "은곡마을상업지구앞버스정류장(23-942)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "헌릉로571길20",
-      "binIds": [
-        "seoul-202511-6468",
-        "seoul-202511-6469"
-      ],
-      "locationDetails": [
-        "LH이편한세상1단지앞버스정류장(23-412)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "헌릉로590길10",
-      "binIds": [
-        "seoul-202511-6466",
-        "seoul-202511-6467"
-      ],
-      "locationDetails": [
-        "신동아파밀리에2단지앞버스정류장(23-537)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "헌릉로590길60",
-      "binIds": [
-        "seoul-202511-6474",
-        "seoul-202511-6475"
-      ],
-      "locationDetails": [
-        "구립행복요양병원앞버스정류장(23-961)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강남구",
-      "sourceAddress": "헌릉로623",
-      "binIds": [
-        "seoul-202511-6470",
-        "seoul-202511-6471"
-      ],
-      "locationDetails": [
-        "대왕파출소앞버스정류장(23-884)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -2772,36 +944,12 @@
     },
     {
       "district": "강동구",
-      "sourceAddress": "고덕로266",
-      "binIds": [
-        "seoul-202511-6742",
-        "seoul-202511-6802"
-      ],
-      "locationDetails": [
-        "고덕역4번출구방면 버스정류소(25140)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
       "sourceAddress": "구천면로",
       "binIds": [
         "seoul-202511-6710"
       ],
       "locationDetails": [
         "광진교 위(한강공원화장실광나루9 옆)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
-      "sourceAddress": "구천면로395",
-      "binIds": [
-        "seoul-202511-6739",
-        "seoul-202511-6799"
-      ],
-      "locationDetails": [
-        "건널목"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -3046,17 +1194,6 @@
     },
     {
       "district": "강동구",
-      "sourceAddress": "상일로11",
-      "binIds": [
-        "seoul-202511-6725"
-      ],
-      "locationDetails": [
-        "상일우체국"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
       "sourceAddress": "상일로12길",
       "binIds": [
         "seoul-202511-6761",
@@ -3273,30 +1410,6 @@
     },
     {
       "district": "강동구",
-      "sourceAddress": "양재대로1406",
-      "binIds": [
-        "seoul-202511-6769",
-        "seoul-202511-6829"
-      ],
-      "locationDetails": [
-        "백제추어탕 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
-      "sourceAddress": "양재대로1528",
-      "binIds": [
-        "seoul-202511-6740",
-        "seoul-202511-6800"
-      ],
-      "locationDetails": [
-        "남도전기조명 앞 대로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
       "sourceAddress": "천호대로",
       "binIds": [
         "seoul-202511-6711",
@@ -3305,17 +1418,6 @@
       "locationDetails": [
         "강동역 중앙차로 버스정류장(25012)",
         "천호이마트 앞 중앙차로 버스정류장(25014)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강동구",
-      "sourceAddress": "천호대로1132",
-      "binIds": [
-        "seoul-202511-6727"
-      ],
-      "locationDetails": [
-        "천호대로1132길동사거리.강동세무서(25124)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -3404,17 +1506,6 @@
     },
     {
       "district": "강북구",
-      "sourceAddress": "인수봉로 75길 10",
-      "binIds": [
-        "seoul-202511-1700"
-      ],
-      "locationDetails": [
-        "버스정류장(09-566)"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "강북구",
       "sourceAddress": "한천로 833 건너편",
       "binIds": [
         "seoul-202511-1834",
@@ -3464,17 +1555,6 @@
     },
     {
       "district": "강서구",
-      "sourceAddress": "가로공원로219-1",
-      "binIds": [
-        "seoul-202511-3828"
-      ],
-      "locationDetails": [
-        "화원중학교버스정류장(16-202)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
       "sourceAddress": "강서로 지하262",
       "binIds": [
         "seoul-202511-3685"
@@ -3495,337 +1575,6 @@
         "까치산역 16-192"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로131",
-      "binIds": [
-        "seoul-202511-3974"
-      ],
-      "locationDetails": [
-        "화곡터널입구 교차로"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로163",
-      "binIds": [
-        "seoul-202511-3807",
-        "seoul-202511-3808"
-      ],
-      "locationDetails": [
-        "화곡역5,6번출구쪽"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로171",
-      "binIds": [
-        "seoul-202511-3809",
-        "seoul-202511-3810"
-      ],
-      "locationDetails": [
-        "화곡역7,8번출구쪽"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로21",
-      "binIds": [
-        "seoul-202511-3869"
-      ],
-      "locationDetails": [
-        "KT강서지사(16-186)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로239",
-      "binIds": [
-        "seoul-202511-3683"
-      ],
-      "locationDetails": [
-        "화곡중고등학교16-211"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로242",
-      "binIds": [
-        "seoul-202511-3684"
-      ],
-      "locationDetails": [
-        "화곡중고등학교16-212"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로271",
-      "binIds": [
-        "seoul-202511-3694"
-      ],
-      "locationDetails": [
-        "우장산역 4번출구16-214"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로307",
-      "binIds": [
-        "seoul-202511-3686",
-        "seoul-202511-3693",
-        "seoul-202511-3943"
-      ],
-      "locationDetails": [
-        "명덕고등학교. 서울스타병원(16-215)",
-        "명덕고등학교16-216",
-        "명덕고등학교16-916"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로344",
-      "binIds": [
-        "seoul-202511-3840"
-      ],
-      "locationDetails": [
-        "발산역.우장산힐스테이트버스정류장(16-217)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로349",
-      "binIds": [
-        "seoul-202511-3687",
-        "seoul-202511-3688"
-      ],
-      "locationDetails": [
-        "발산역힐스테이트16-218"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로35",
-      "binIds": [
-        "seoul-202511-3976"
-      ],
-      "locationDetails": [
-        "롯데리아 까치산역점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로385",
-      "binIds": [
-        "seoul-202511-3836"
-      ],
-      "locationDetails": [
-        "등촌3동그랜드백화점  버스정류장(16-219)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로388",
-      "binIds": [
-        "seoul-202511-3946",
-        "seoul-202511-3947"
-      ],
-      "locationDetails": [
-        "발산역3번출구 버스정류장(16-220)",
-        "베뉴지웨딩홀 버스정류장(16-969)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로416",
-      "binIds": [
-        "seoul-202511-3690"
-      ],
-      "locationDetails": [
-        "호서전문학교16-222"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로419",
-      "binIds": [
-        "seoul-202511-3689"
-      ],
-      "locationDetails": [
-        "호서전문학교16-221"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로42-1",
-      "binIds": [
-        "seoul-202511-3865"
-      ],
-      "locationDetails": [
-        "까치산역2번출구(16-191)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로442",
-      "binIds": [
-        "seoul-202511-3691",
-        "seoul-202511-3692"
-      ],
-      "locationDetails": [
-        "서울강서우체국16-223",
-        "서울강서우체국16-224"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로471",
-      "binIds": [
-        "seoul-202511-3755"
-      ],
-      "locationDetails": [
-        "양천향교역16-309"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "강서로490",
-      "binIds": [
-        "seoul-202511-3827"
-      ],
-      "locationDetails": [
-        "양천향교역.휴먼빌아파트버스정류장(16-225)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "개화동로416",
-      "binIds": [
-        "seoul-202511-3939"
-      ],
-      "locationDetails": [
-        "개화2치안센터 버스정류장(16-168)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로104",
-      "binIds": [
-        "seoul-202511-3870"
-      ],
-      "locationDetails": [
-        "화곡동유림아파트(16-189)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로105",
-      "binIds": [
-        "seoul-202511-3831"
-      ],
-      "locationDetails": [
-        "화곡동유림아파트버스정류장(16-188)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로144",
-      "binIds": [
-        "seoul-202511-3868"
-      ],
-      "locationDetails": [
-        "화곡8동주민센터.까치산시장(16-185)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로178",
-      "binIds": [
-        "seoul-202511-3867"
-      ],
-      "locationDetails": [
-        "서울신정초등학교(16-183)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로179",
-      "binIds": [
-        "seoul-202511-3832"
-      ],
-      "locationDetails": [
-        "서울신정초등학교버스정류장(16-182)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로224",
-      "binIds": [
-        "seoul-202511-3866"
-      ],
-      "locationDetails": [
-        "성석교회(16-181)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로231",
-      "binIds": [
-        "seoul-202511-3833"
-      ],
-      "locationDetails": [
-        "화곡동남부시장버스정류장(16-180)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "곰달래로55-1",
-      "binIds": [
-        "seoul-202511-3830"
-      ],
-      "locationDetails": [
-        "강서한방병원버스정류장(16-328)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로 3길 18",
-      "binIds": [
-        "seoul-202511-3723",
-        "seoul-202511-3724"
-      ],
-      "locationDetails": [
-        "송정초등학교 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -3853,317 +1602,6 @@
     },
     {
       "district": "강서구",
-      "sourceAddress": "공항대로103",
-      "binIds": [
-        "seoul-202511-3857",
-        "seoul-202511-3858",
-        "seoul-202511-3938"
-      ],
-      "locationDetails": [
-        "강서세무서.공항초교(16-528)",
-        "강서세무서.공항초교(16-622)",
-        "공항중학교 버스정류장(16-308)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로150",
-      "binIds": [
-        "seoul-202511-3877",
-        "seoul-202511-3896"
-      ],
-      "locationDetails": [
-        "공항대로 마곡역 1번출구",
-        "마곡역7번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로186",
-      "binIds": [
-        "seoul-202511-3838",
-        "seoul-202511-3839"
-      ],
-      "locationDetails": [
-        "마곡역 버스정류장(16-018)",
-        "마곡역 버스정류장(16-398)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로195",
-      "binIds": [
-        "seoul-202511-3918"
-      ],
-      "locationDetails": [
-        "힐스테이트에코오피스텔 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로20",
-      "binIds": [
-        "seoul-202511-3861",
-        "seoul-202511-3862"
-      ],
-      "locationDetails": [
-        "송정역(중)(16-014)",
-        "송정역(중)(16-015)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로237",
-      "binIds": [
-        "seoul-202511-3957",
-        "seoul-202511-4009"
-      ],
-      "locationDetails": [
-        "마곡동로 사거리"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로248",
-      "binIds": [
-        "seoul-202511-3936"
-      ],
-      "locationDetails": [
-        "이대서울병원 버스정류장(16-388)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로260",
-      "binIds": [
-        "seoul-202511-3878",
-        "seoul-202511-3879",
-        "seoul-202511-3956",
-        "seoul-202511-3958",
-        "seoul-202511-4008",
-        "seoul-202511-4010"
-      ],
-      "locationDetails": [
-        "마곡역(중)(16-018)",
-        "마곡역(중)(16-019)",
-        "발산역(중)(16-013)",
-        "발산역(중)(16-017)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로261",
-      "binIds": [
-        "seoul-202511-3713"
-      ],
-      "locationDetails": [
-        "발산역9번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로290",
-      "binIds": [
-        "seoul-202511-3709",
-        "seoul-202511-3710",
-        "seoul-202511-3954",
-        "seoul-202511-4004",
-        "seoul-202511-4005"
-      ],
-      "locationDetails": [
-        "발산역16-112",
-        "발산역5번출구 버스정류장(16-112)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로325",
-      "binIds": [
-        "seoul-202511-3707",
-        "seoul-202511-3708",
-        "seoul-202511-4002",
-        "seoul-202511-4003"
-      ],
-      "locationDetails": [
-        "한국가스공사16-109"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로335",
-      "binIds": [
-        "seoul-202511-3959",
-        "seoul-202511-3960",
-        "seoul-202511-4011",
-        "seoul-202511-4012"
-      ],
-      "locationDetails": [
-        "한국가스기술공사(중)(16-011)",
-        "한국가스기술공사(중)(16-012)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로36-1",
-      "binIds": [
-        "seoul-202511-3729",
-        "seoul-202511-3730"
-      ],
-      "locationDetails": [
-        "송정역(중앙차로)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로376",
-      "binIds": [
-        "seoul-202511-3942",
-        "seoul-202511-3961",
-        "seoul-202511-3962",
-        "seoul-202511-4013",
-        "seoul-202511-4014"
-      ],
-      "locationDetails": [
-        "KBS스포츠월드 버스정류장(16-010)",
-        "KBS스포츠월드(중)(16-009)",
-        "KBS스포츠월드(중)(16-010)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로383",
-      "binIds": [
-        "seoul-202511-3932"
-      ],
-      "locationDetails": [
-        "KBS스포츠월드 버스정류장(16-009)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로424",
-      "binIds": [
-        "seoul-202511-3926"
-      ],
-      "locationDetails": [
-        "서울디지털대학교 버스정류장(16-008)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로426",
-      "binIds": [
-        "seoul-202511-3963",
-        "seoul-202511-3964",
-        "seoul-202511-4015",
-        "seoul-202511-4016"
-      ],
-      "locationDetails": [
-        "강서구청사거리.서울디지털대학교(중)(16-007)",
-        "강서구청사거리.서울디지털대학교(중)(16-008)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로434",
-      "binIds": [
-        "seoul-202511-3705",
-        "seoul-202511-3706",
-        "seoul-202511-4000",
-        "seoul-202511-4001"
-      ],
-      "locationDetails": [
-        "하이웨이주유소16-106"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로478",
-      "binIds": [
-        "seoul-202511-3704",
-        "seoul-202511-3999"
-      ],
-      "locationDetails": [
-        "등촌중학교16-104"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로484-4",
-      "binIds": [
-        "seoul-202511-3979"
-      ],
-      "locationDetails": [
-        "백석초등학교.한국임업진흥원(16-104)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로491",
-      "binIds": [
-        "seoul-202511-3965",
-        "seoul-202511-3966",
-        "seoul-202511-4017",
-        "seoul-202511-4018"
-      ],
-      "locationDetails": [
-        "등촌중학교.백석초등학교(중)(16-005)",
-        "등촌중학교.백석초등학교(중)(16-006)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로561",
-      "binIds": [
-        "seoul-202511-3967",
-        "seoul-202511-3968",
-        "seoul-202511-3969",
-        "seoul-202511-4019",
-        "seoul-202511-4020"
-      ],
-      "locationDetails": [
-        "등촌역.강서보건소(중)(16-003)",
-        "등촌역.강서보건소(중)(16-004)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로627",
-      "binIds": [
-        "seoul-202511-3970",
-        "seoul-202511-3971",
-        "seoul-202511-3972"
-      ],
-      "locationDetails": [
-        "염창역.서울도시가스(중)(16-001)",
-        "염창역.서울도시가스(중)(16-002)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
       "sourceAddress": "공항대로63",
       "binIds": [
         "seoul-202511-3941"
@@ -4171,7 +1609,7 @@
       "locationDetails": [
         "공항중학교 버스정류장(16-115)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -4185,20 +1623,7 @@
       "locationDetails": [
         "송정역16-116"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "공항대로73",
-      "binIds": [
-        "seoul-202511-3859",
-        "seoul-202511-3860"
-      ],
-      "locationDetails": [
-        "공항중학교.공항초등학교(중)(16-016)",
-        "공항중학교.공항초등학교(중)(16-020)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -4209,52 +1634,7 @@
       "locationDetails": [
         "백석초등학교.한국임업진흥원(16-103)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "금낭화로154",
-      "binIds": [
-        "seoul-202511-3733",
-        "seoul-202511-3734"
-      ],
-      "locationDetails": [
-        "국립국어원16-133"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "남부순환로171",
-      "binIds": [
-        "seoul-202511-3835"
-      ],
-      "locationDetails": [
-        "강서면허시험장메이필드호텔 정류장(16-153)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "남부순환로176",
-      "binIds": [
-        "seoul-202511-3933"
-      ],
-      "locationDetails": [
-        "강서면허시험장 버스정류장(16-849)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "남부순환로222",
-      "binIds": [
-        "seoul-202511-3841"
-      ],
-      "locationDetails": [
-        "외발산신광명마을 버스정류장(16-152)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -4269,119 +1649,12 @@
     },
     {
       "district": "강서구",
-      "sourceAddress": "등촌로113",
-      "binIds": [
-        "seoul-202511-3921"
-      ],
-      "locationDetails": [
-        "대일고교 버스정류장(16-176)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "등촌로137",
-      "binIds": [
-        "seoul-202511-3855",
-        "seoul-202511-3920"
-      ],
-      "locationDetails": [
-        "등촌2동주민센터 버스정류장(16-175)",
-        "등촌2동주민센터.등촌동대림아파트 버스정류장(16-175)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "등촌로17",
-      "binIds": [
-        "seoul-202511-3738",
-        "seoul-202511-3739"
-      ],
-      "locationDetails": [
-        "목동사거리16-179"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "등촌로171",
-      "binIds": [
-        "seoul-202511-3854"
-      ],
-      "locationDetails": [
-        "아이파크아파트.백석중학교 버스정류장(16-174)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "등촌로217",
-      "binIds": [
-        "seoul-202511-3736",
-        "seoul-202511-3737",
-        "seoul-202511-3853"
-      ],
-      "locationDetails": [
-        "대일고등학교16-176",
-        "영일고등학교.강서도서관 버스정류장(16-173)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "등촌로81",
-      "binIds": [
-        "seoul-202511-3856",
-        "seoul-202511-3945"
-      ],
-      "locationDetails": [
-        "용문사 버스정류장(16-177)",
-        "용문사.시립화곡청소년수련관 버스정류장(16-177)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
       "sourceAddress": "마곡동813",
       "binIds": [
         "seoul-202511-3986"
       ],
       "locationDetails": [
         "한국도레이 R&D센터 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "마곡동로161",
-      "binIds": [
-        "seoul-202511-3898"
-      ],
-      "locationDetails": [
-        "마곡동로 마곡일반산업단지 D30-1,2"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "마곡서로133",
-      "binIds": [
-        "seoul-202511-3852"
-      ],
-      "locationDetails": [
-        "마곡엠벨리7단지앞 마을버스정류장(마곡동767-6)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "마곡서로175",
-      "binIds": [
-        "seoul-202511-3864"
-      ],
-      "locationDetails": [
-        "마곡엠벨리4단지(16-705)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -4413,183 +1686,6 @@
     },
     {
       "district": "강서구",
-      "sourceAddress": "마곡중앙로201",
-      "binIds": [
-        "seoul-202511-3880"
-      ],
-      "locationDetails": [
-        "롯데R&D센터(16-608)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "마곡중앙로36",
-      "binIds": [
-        "seoul-202511-3817",
-        "seoul-202511-3818"
-      ],
-      "locationDetails": [
-        "엠벨리15단지 버스정류장 앞16-428"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "마곡중앙로86",
-      "binIds": [
-        "seoul-202511-3881"
-      ],
-      "locationDetails": [
-        "마곡역(16-397)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "발산로24",
-      "binIds": [
-        "seoul-202511-3955"
-      ],
-      "locationDetails": [
-        "강서농수산물도매시장 버스정류장(16-975)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "발산로40",
-      "binIds": [
-        "seoul-202511-3905"
-      ],
-      "locationDetails": [
-        "방화대로 외발산사거리 횡단보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "방화대로34길2",
-      "binIds": [
-        "seoul-202511-3740",
-        "seoul-202511-3741"
-      ],
-      "locationDetails": [
-        "신방화역 3번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "방화동로11",
-      "binIds": [
-        "seoul-202511-3742",
-        "seoul-202511-3743"
-      ],
-      "locationDetails": [
-        "공항시장16-119",
-        "마곡동734-5"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "송정로9",
-      "binIds": [
-        "seoul-202511-3909"
-      ],
-      "locationDetails": [
-        "공항동천주교회 버스정류장"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "수명로2길16",
-      "binIds": [
-        "seoul-202511-3935"
-      ],
-      "locationDetails": [
-        "수명산파크7단지 버스정류장(16-416)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로125",
-      "binIds": [
-        "seoul-202511-3991"
-      ],
-      "locationDetails": [
-        "방화동도시개발1,2단지아파트(16-304)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로177",
-      "binIds": [
-        "seoul-202511-3914",
-        "seoul-202511-3916"
-      ],
-      "locationDetails": [
-        "양천로 서남환경공원 버스정류장"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로200",
-      "binIds": [
-        "seoul-202511-3875",
-        "seoul-202511-3876"
-      ],
-      "locationDetails": [
-        "서남물재생센터(16-275)",
-        "서남물재생센터(16-276)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로201-1",
-      "binIds": [
-        "seoul-202511-3915"
-      ],
-      "locationDetails": [
-        "양천로 서남물재생센터 버스정류장"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로22",
-      "binIds": [
-        "seoul-202511-3753",
-        "seoul-202511-3754"
-      ],
-      "locationDetails": [
-        "개화산역16-287"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로251",
-      "binIds": [
-        "seoul-202511-3873",
-        "seoul-202511-3874",
-        "seoul-202511-3917"
-      ],
-      "locationDetails": [
-        "마곡실내배드민턴장(16-273)",
-        "마곡실내배드민턴장(16-274)",
-        "양천로 마곡배드민턴장 버스정류장"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
       "sourceAddress": "양천로27길",
       "binIds": [
         "seoul-202511-3912",
@@ -4603,28 +1699,6 @@
     },
     {
       "district": "강서구",
-      "sourceAddress": "양천로300",
-      "binIds": [
-        "seoul-202511-3751"
-      ],
-      "locationDetails": [
-        "겸재정선미술관16-272"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로344",
-      "binIds": [
-        "seoul-202511-3762"
-      ],
-      "locationDetails": [
-        "양천초등학교16-270"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
       "sourceAddress": "양천로373",
       "binIds": [
         "seoul-202511-3750"
@@ -4632,7 +1706,7 @@
       "locationDetails": [
         "가양동CJ주식회사16-267"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -4643,108 +1717,7 @@
       "locationDetails": [
         "CJ주식회사 버스정류장(16-268)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로401",
-      "binIds": [
-        "seoul-202511-3825"
-      ],
-      "locationDetails": [
-        "강서한강자이아파트 버스정류장(16-266)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로424",
-      "binIds": [
-        "seoul-202511-3749"
-      ],
-      "locationDetails": [
-        "등촌동대림아파트16-265"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로434",
-      "binIds": [
-        "seoul-202511-3948"
-      ],
-      "locationDetails": [
-        "SBS공개홀 버스정류장(16-262)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로476",
-      "binIds": [
-        "seoul-202511-3950"
-      ],
-      "locationDetails": [
-        "가양역 우성아파트 버스정류장(16-259)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로482",
-      "binIds": [
-        "seoul-202511-3805",
-        "seoul-202511-3806"
-      ],
-      "locationDetails": [
-        "가양역9번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로489",
-      "binIds": [
-        "seoul-202511-3929"
-      ],
-      "locationDetails": [
-        "가양역 우성아파트 버스정류장(16-260)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로497",
-      "binIds": [
-        "seoul-202511-3802"
-      ],
-      "locationDetails": [
-        "가양역4번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로507",
-      "binIds": [
-        "seoul-202511-3757",
-        "seoul-202511-3758"
-      ],
-      "locationDetails": [
-        "가양역5번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로510",
-      "binIds": [
-        "seoul-202511-3949"
-      ],
-      "locationDetails": [
-        "가양역 현대프린스텔 버스정류장(16-257)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -4755,327 +1728,7 @@
       "locationDetails": [
         "증미역2번출구"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로564",
-      "binIds": [
-        "seoul-202511-3882"
-      ],
-      "locationDetails": [
-        "강서소방서.이마트.증미역(16256)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로57길36",
-      "binIds": [
-        "seoul-202511-3772"
-      ],
-      "locationDetails": [
-        "가양5단지아파트16-237"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로57길37",
-      "binIds": [
-        "seoul-202511-3770",
-        "seoul-202511-3771"
-      ],
-      "locationDetails": [
-        "가양도시개발4단지아파트16-235",
-        "대림경동아파트16-235"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로57길9-19",
-      "binIds": [
-        "seoul-202511-3930"
-      ],
-      "locationDetails": [
-        "SBS공개홀 버스정류장(16-261)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로583",
-      "binIds": [
-        "seoul-202511-3747",
-        "seoul-202511-3748"
-      ],
-      "locationDetails": [
-        "블루나인비지니스센터,이마트16-254"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로588",
-      "binIds": [
-        "seoul-202511-3746"
-      ],
-      "locationDetails": [
-        "블루나인비지니스센터,이마트16-253"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로59길38",
-      "binIds": [
-        "seoul-202511-3763",
-        "seoul-202511-3764",
-        "seoul-202511-3765",
-        "seoul-202511-3819",
-        "seoul-202511-3820"
-      ],
-      "locationDetails": [
-        "강서구청 가양동별관",
-        "강서구청가양동별관",
-        "강서구청가양별관16-241"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로606",
-      "binIds": [
-        "seoul-202511-3980"
-      ],
-      "locationDetails": [
-        "태영,삼성한사랑아파트(16-251)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로651",
-      "binIds": [
-        "seoul-202511-3826"
-      ],
-      "locationDetails": [
-        "염창동한마음.관음삼성아파트(16-249)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로656",
-      "binIds": [
-        "seoul-202511-3927"
-      ],
-      "locationDetails": [
-        "관음삼성아파트 버스정류장(16-250)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로66",
-      "binIds": [
-        "seoul-202511-3731",
-        "seoul-202511-3732"
-      ],
-      "locationDetails": [
-        "국민은행방화동지점"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로690",
-      "binIds": [
-        "seoul-202511-3745"
-      ],
-      "locationDetails": [
-        "염창동새마을금고16-248"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로693",
-      "binIds": [
-        "seoul-202511-3951"
-      ],
-      "locationDetails": [
-        "염창동새마을금고 버스정류장(16-247)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로694",
-      "binIds": [
-        "seoul-202511-3928"
-      ],
-      "locationDetails": [
-        "염창동새마을금고 버스정류장(16-248)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로720",
-      "binIds": [
-        "seoul-202511-3761"
-      ],
-      "locationDetails": [
-        "염창동주유소앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로721",
-      "binIds": [
-        "seoul-202511-3981"
-      ],
-      "locationDetails": [
-        "동아3차아파트(16-509)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "양천로731",
-      "binIds": [
-        "seoul-202511-3744"
-      ],
-      "locationDetails": [
-        "염창동아3차,나이아가라호텔16-245"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "월정로134",
-      "binIds": [
-        "seoul-202511-3829"
-      ],
-      "locationDetails": [
-        "황외과앞버스정류장(16-190)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "하늘길111",
-      "binIds": [
-        "seoul-202511-3842"
-      ],
-      "locationDetails": [
-        "공항동천주교회 버스정류장(16-161)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로16",
-      "binIds": [
-        "seoul-202511-3766",
-        "seoul-202511-3767"
-      ],
-      "locationDetails": [
-        "가양한강타운아파트16-227"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로186",
-      "binIds": [
-        "seoul-202511-3952"
-      ],
-      "locationDetails": [
-        "가양초등학교 버스정류장(16-240)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로209",
-      "binIds": [
-        "seoul-202511-3824"
-      ],
-      "locationDetails": [
-        "가양3동주민센터 버스정류장(16-242)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로227",
-      "binIds": [
-        "seoul-202511-3953"
-      ],
-      "locationDetails": [
-        "세현고등학교 버스정류장(16-244)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로23",
-      "binIds": [
-        "seoul-202511-3773",
-        "seoul-202511-3774"
-      ],
-      "locationDetails": [
-        "가양한강타운아파트16-228"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로36",
-      "binIds": [
-        "seoul-202511-3983"
-      ],
-      "locationDetails": [
-        "가양2단지성지아파트.동양고등학교(16-229)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로47",
-      "binIds": [
-        "seoul-202511-3984"
-      ],
-      "locationDetails": [
-        "가양2단지성지아파트.동양고등학교(16-230)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로64",
-      "binIds": [
-        "seoul-202511-3982"
-      ],
-      "locationDetails": [
-        "한보구암마을아파트(16-231)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "허준로76",
-      "binIds": [
-        "seoul-202511-3768"
-      ],
-      "locationDetails": [
-        "가양동천주교회16-232"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "강서구",
@@ -5085,204 +1738,6 @@
       ],
       "locationDetails": [
         "화곡역.현대주유소 16-205"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로118",
-      "binIds": [
-        "seoul-202511-3977"
-      ],
-      "locationDetails": [
-        "베이징 화곡분점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로120",
-      "binIds": [
-        "seoul-202511-3798",
-        "seoul-202511-3799"
-      ],
-      "locationDetails": [
-        "화곡푸르지오16-149"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로139",
-      "binIds": [
-        "seoul-202511-3796",
-        "seoul-202511-3797"
-      ],
-      "locationDetails": [
-        "화곡역16-148"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로154",
-      "binIds": [
-        "seoul-202511-3794",
-        "seoul-202511-3795"
-      ],
-      "locationDetails": [
-        "화곡역16-147"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로197",
-      "binIds": [
-        "seoul-202511-3790",
-        "seoul-202511-3791"
-      ],
-      "locationDetails": [
-        "화곡본동시장16-145"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로198",
-      "binIds": [
-        "seoul-202511-3792",
-        "seoul-202511-3793"
-      ],
-      "locationDetails": [
-        "화곡본동시장16-146"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로231",
-      "binIds": [
-        "seoul-202511-3788",
-        "seoul-202511-3789"
-      ],
-      "locationDetails": [
-        "폴리텍대학16-144"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로241",
-      "binIds": [
-        "seoul-202511-3801"
-      ],
-      "locationDetails": [
-        "우장산파크빌16-361"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로248",
-      "binIds": [
-        "seoul-202511-3800"
-      ],
-      "locationDetails": [
-        "우장산투웨니퍼스트오피스텔16-341"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로286-1",
-      "binIds": [
-        "seoul-202511-3975"
-      ],
-      "locationDetails": [
-        "화곡로 286-1 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로289",
-      "binIds": [
-        "seoul-202511-3785",
-        "seoul-202511-3786",
-        "seoul-202511-3787"
-      ],
-      "locationDetails": [
-        "우장초등학교16-141",
-        "우장초등학교16-142"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로302",
-      "binIds": [
-        "seoul-202511-3811",
-        "seoul-202511-3812",
-        "seoul-202511-3821",
-        "seoul-202511-3822",
-        "seoul-202511-3823"
-      ],
-      "locationDetails": [
-        "강서구청 본관 공원",
-        "강서구청 본관 뒤편 공원",
-        "강서구청앞1",
-        "강서구청앞2"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로308",
-      "binIds": [
-        "seoul-202511-3973"
-      ],
-      "locationDetails": [
-        "강서경찰서 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로319",
-      "binIds": [
-        "seoul-202511-3783",
-        "seoul-202511-3784"
-      ],
-      "locationDetails": [
-        "강서구청16-140"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로384",
-      "binIds": [
-        "seoul-202511-3777",
-        "seoul-202511-3778",
-        "seoul-202511-3779",
-        "seoul-202511-3780"
-      ],
-      "locationDetails": [
-        "경복여고16-138",
-        "경복여상 앞16-137"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "강서구",
-      "sourceAddress": "화곡로429",
-      "binIds": [
-        "seoul-202511-3803",
-        "seoul-202511-3804"
-      ],
-      "locationDetails": [
-        "가양역3번출구쪽"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -5413,44 +1868,6 @@
     },
     {
       "district": "관악구",
-      "sourceAddress": "관악로1",
-      "binIds": [
-        "seoul-202511-4826",
-        "seoul-202511-4827",
-        "seoul-202511-4965",
-        "seoul-202511-4966"
-      ],
-      "locationDetails": [
-        "서울대학교 버스정류장(21376) 뒤쪽으로 붙여서",
-        "서울대학교 정문"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "관악로242",
-      "binIds": [
-        "seoul-202511-4908",
-        "seoul-202511-4909"
-      ],
-      "locationDetails": [
-        "강남고려병원 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "관천로45-1",
-      "binIds": [
-        "seoul-202511-5240"
-      ],
-      "locationDetails": [
-        "생생조개 1,2"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
       "sourceAddress": "낙성대로 76 맞은편",
       "binIds": [
         "seoul-202511-4939",
@@ -5463,62 +1880,6 @@
     },
     {
       "district": "관악구",
-      "sourceAddress": "난곡로282",
-      "binIds": [
-        "seoul-202511-5030",
-        "seoul-202511-5031"
-      ],
-      "locationDetails": [
-        "삼모프라임과 나은요양원 사이 전봇대 나무 사이"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "난곡로365-13",
-      "binIds": [
-        "seoul-202511-5167"
-      ],
-      "locationDetails": [
-        "코너"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "난곡로367",
-      "binIds": [
-        "seoul-202511-5168"
-      ],
-      "locationDetails": [
-        "주차장입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "난곡로65길2",
-      "binIds": [
-        "seoul-202511-5169"
-      ],
-      "locationDetails": [
-        "횡단보도 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "난우길58",
-      "binIds": [
-        "seoul-202511-5151"
-      ],
-      "locationDetails": [
-        "하이포토 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
       "sourceAddress": "난향삼거리 부근",
       "binIds": [
         "seoul-202511-4961",
@@ -5526,17 +1887,6 @@
       ],
       "locationDetails": [
         "삼성산주공아파트 버스정류장(21174) 벽쪽으로 붙여서"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "남부순환로1369",
-      "binIds": [
-        "seoul-202511-5166"
-      ],
-      "locationDetails": [
-        "주차장 입구"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -5558,18 +1908,6 @@
       ],
       "locationDetails": [
         "사당역 6번출구 근처"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "대학18길30-5",
-      "binIds": [
-        "seoul-202511-5205",
-        "seoul-202511-5227"
-      ],
-      "locationDetails": [
-        "주택 앞"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -5769,18 +2107,6 @@
     },
     {
       "district": "관악구",
-      "sourceAddress": "신림로111",
-      "binIds": [
-        "seoul-202511-5204",
-        "seoul-202511-5226"
-      ],
-      "locationDetails": [
-        "대학동주민센터 앞 도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
       "sourceAddress": "신림로59길 145",
       "binIds": [
         "seoul-202511-5193"
@@ -5826,28 +2152,6 @@
     },
     {
       "district": "관악구",
-      "sourceAddress": "신원로15-1",
-      "binIds": [
-        "seoul-202511-5253"
-      ],
-      "locationDetails": [
-        "음식점(황토밭) 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "신원로38",
-      "binIds": [
-        "seoul-202511-5198"
-      ],
-      "locationDetails": [
-        "상가 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
       "sourceAddress": "조원로 12-2",
       "binIds": [
         "seoul-202511-5163"
@@ -5871,28 +2175,6 @@
     },
     {
       "district": "관악구",
-      "sourceAddress": "조원로10-1",
-      "binIds": [
-        "seoul-202511-5165"
-      ],
-      "locationDetails": [
-        "은행골앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "조원로13",
-      "binIds": [
-        "seoul-202511-5170"
-      ],
-      "locationDetails": [
-        "이모네곱창앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "관악구",
       "sourceAddress": "청림길 13",
       "binIds": [
         "seoul-202511-5214",
@@ -5900,18 +2182,6 @@
       ],
       "locationDetails": [
         "주차장"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "관악구",
-      "sourceAddress": "호암로 20길 1",
-      "binIds": [
-        "seoul-202511-5108",
-        "seoul-202511-5109"
-      ],
-      "locationDetails": [
-        "미림고개,고시촌입구 버스정류장(21179) 옆"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
@@ -5963,18 +2233,6 @@
       ],
       "locationDetails": [
         "구의사거리.광진소방서앞(05-142)"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "광진구",
-      "sourceAddress": "광나루로 56길 8",
-      "binIds": [
-        "seoul-202511-1025",
-        "seoul-202511-1026"
-      ],
-      "locationDetails": [
-        "광진구 민방위교육센터 앞"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
@@ -6087,30 +2345,6 @@
     },
     {
       "district": "광진구",
-      "sourceAddress": "아차산로 78길 90",
-      "binIds": [
-        "seoul-202511-1087",
-        "seoul-202511-1088"
-      ],
-      "locationDetails": [
-        "광진정보도서관 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "광진구",
-      "sourceAddress": "용마산로8",
-      "binIds": [
-        "seoul-202511-1093",
-        "seoul-202511-1094"
-      ],
-      "locationDetails": [
-        "중곡동입구(05-139)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "광진구",
       "sourceAddress": "자양로 57",
       "binIds": [
         "seoul-202511-1099",
@@ -6193,64 +2427,6 @@
     },
     {
       "district": "구로구",
-      "sourceAddress": "가마산로 9길 4-4",
-      "binIds": [
-        "seoul-202511-4041"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "가마산로203",
-      "binIds": [
-        "seoul-202511-4042"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "가마산로218",
-      "binIds": [
-        "seoul-202511-4043",
-        "seoul-202511-4044"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "가마산로242",
-      "binIds": [
-        "seoul-202511-4045",
-        "seoul-202511-4046"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "가마산로250",
-      "binIds": [
-        "seoul-202511-4047",
-        "seoul-202511-4048"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
       "sourceAddress": "개봉동 157-13",
       "binIds": [
         "seoul-202511-4049"
@@ -6290,17 +2466,6 @@
       ],
       "locationDetails": [
         "개봉역.한마을아파트.I2(17-010)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "개봉로10",
-      "binIds": [
-        "seoul-202511-4057"
-      ],
-      "locationDetails": [
-        "도로변"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -6410,28 +2575,6 @@
     },
     {
       "district": "구로구",
-      "sourceAddress": "구로동로12",
-      "binIds": [
-        "seoul-202511-4222"
-      ],
-      "locationDetails": [
-        "문화의거리 입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "구로동로173",
-      "binIds": [
-        "seoul-202511-4142"
-      ],
-      "locationDetails": [
-        "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
       "sourceAddress": "궁동 199-26(우)",
       "binIds": [
         "seoul-202511-4155"
@@ -6460,29 +2603,6 @@
       ],
       "locationDetails": [
         "도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "도림로63",
-      "binIds": [
-        "seoul-202511-4258"
-      ],
-      "locationDetails": [
-        "도로변(구일지구대 앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "도림천로344",
-      "binIds": [
-        "seoul-202511-4169",
-        "seoul-202511-4170"
-      ],
-      "locationDetails": [
-        "정현웨딩홀 앞"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -6517,40 +2637,6 @@
       ],
       "locationDetails": [
         "엘림공인중개사, 월드빌라 맞은편"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "부일로869",
-      "binIds": [
-        "seoul-202511-4195"
-      ],
-      "locationDetails": [
-        "기업은행 앞 횡단보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "부일로917",
-      "binIds": [
-        "seoul-202511-4196"
-      ],
-      "locationDetails": [
-        "우신중고교입구삼거리"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "새말로111",
-      "binIds": [
-        "seoul-202511-4259",
-        "seoul-202511-4260"
-      ],
-      "locationDetails": [
-        "스마트쉼터 앞"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -6635,28 +2721,6 @@
     },
     {
       "district": "구로구",
-      "sourceAddress": "신도림로19길7",
-      "binIds": [
-        "seoul-202511-4227"
-      ],
-      "locationDetails": [
-        "성관빌딩 파리바게트 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "신도림로2",
-      "binIds": [
-        "seoul-202511-4223"
-      ],
-      "locationDetails": [
-        "파리바게트 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
       "sourceAddress": "오류동 169-3",
       "binIds": [
         "seoul-202511-4234"
@@ -6707,17 +2771,6 @@
       ],
       "locationDetails": [
         "푸른수목원 후문"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "구로구",
-      "sourceAddress": "항동로8",
-      "binIds": [
-        "seoul-202511-4256"
-      ],
-      "locationDetails": [
-        "항동 204-2"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -6879,17 +2932,6 @@
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
     {
-      "district": "금천구",
-      "sourceAddress": "가산로9길66",
-      "binIds": [
-        "seoul-202511-4302"
-      ],
-      "locationDetails": [
-        "더리즌밸리지 지식산업센터 앞 보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
       "district": "노원구",
       "sourceAddress": "공릉동 90-2",
       "binIds": [
@@ -6924,17 +2966,6 @@
     },
     {
       "district": "노원구",
-      "sourceAddress": "동일로 192길 20",
-      "binIds": [
-        "seoul-202511-2223"
-      ],
-      "locationDetails": [
-        "동일로 192길 20 앞 버스정류장"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "노원구",
       "sourceAddress": "상계동 111-484",
       "binIds": [
         "seoul-202511-2262"
@@ -6943,17 +2974,6 @@
         "당고개역(상계동 111-484 앞) 버스정류장"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "노원구",
-      "sourceAddress": "월계로 55길 16",
-      "binIds": [
-        "seoul-202511-2271"
-      ],
-      "locationDetails": [
-        "월계로 55길 16(월계사슴2단지 205동 앞) 버스정류장"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "노원구",
@@ -7551,28 +3571,6 @@
     },
     {
       "district": "동대문구",
-      "sourceAddress": "무학로 33길 4",
-      "binIds": [
-        "seoul-202511-1264"
-      ],
-      "locationDetails": [
-        "우쭈쭈 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "동대문구",
-      "sourceAddress": "무학로189",
-      "binIds": [
-        "seoul-202511-1130"
-      ],
-      "locationDetails": [
-        "어깨동무 약국"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "동대문구",
       "sourceAddress": "무학로35길",
       "binIds": [
         "seoul-202511-1267"
@@ -7603,28 +3601,6 @@
         "4번출구"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "동대문구",
-      "sourceAddress": "안암로80",
-      "binIds": [
-        "seoul-202511-1129"
-      ],
-      "locationDetails": [
-        "파리바게뜨 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "동대문구",
-      "sourceAddress": "약령시로 9길 79",
-      "binIds": [
-        "seoul-202511-1136"
-      ],
-      "locationDetails": [
-        "상일기업 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "동대문구",
@@ -7717,17 +3693,6 @@
     },
     {
       "district": "동대문구",
-      "sourceAddress": "제기로 9길 2",
-      "binIds": [
-        "seoul-202511-1310"
-      ],
-      "locationDetails": [
-        "소문난 고향순대국 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "동대문구",
       "sourceAddress": "천호대로 312-1",
       "binIds": [
         "seoul-202511-1166",
@@ -7751,28 +3716,6 @@
     },
     {
       "district": "동대문구",
-      "sourceAddress": "한천로 14길 87",
-      "binIds": [
-        "seoul-202511-1191"
-      ],
-      "locationDetails": [
-        "우리은행 자동화점 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "동대문구",
-      "sourceAddress": "한천로 55길 9",
-      "binIds": [
-        "seoul-202511-1242"
-      ],
-      "locationDetails": [
-        "이문동삼익아파트 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "동대문구",
       "sourceAddress": "한천로58길 47 건너편 버스정류장",
       "binIds": [
         "seoul-202511-1246"
@@ -7781,17 +3724,6 @@
         "버스정류소 06-302"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "동대문구",
-      "sourceAddress": "회기로 18길 2",
-      "binIds": [
-        "seoul-202511-1286"
-      ],
-      "locationDetails": [
-        "회기파출소 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "동작구",
@@ -8346,28 +4278,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "가양대로124",
-      "binIds": [
-        "seoul-202511-3399"
-      ],
-      "locationDetails": [
-        "월드컵파크7단지 버스정류장(14-271)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "고산2길61",
-      "binIds": [
-        "seoul-202511-3476"
-      ],
-      "locationDetails": [
-        "고산2길 61 노고산체육공원"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "공덕동 254-29",
       "binIds": [
         "seoul-202511-3244"
@@ -8484,28 +4394,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "대흥로122",
-      "binIds": [
-        "seoul-202511-3290"
-      ],
-      "locationDetails": [
-        "대흥로122 여성동행센터"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "대흥로194",
-      "binIds": [
-        "seoul-202511-3291"
-      ],
-      "locationDetails": [
-        "이대역5번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "도화동293-1",
       "binIds": [
         "seoul-202511-3260",
@@ -8524,108 +4412,6 @@
       ],
       "locationDetails": [
         "독막로 서강초등학교 버스정류장14-670"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로101",
-      "binIds": [
-        "seoul-202511-3341"
-      ],
-      "locationDetails": [
-        "독막로101횡단보도앞(br 오피스텔앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로192",
-      "binIds": [
-        "seoul-202511-3279"
-      ],
-      "locationDetails": [
-        "독막로192 신수동 주민센터앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로221",
-      "binIds": [
-        "seoul-202511-3278"
-      ],
-      "locationDetails": [
-        "독막로221 정자나무 공원안"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로242",
-      "binIds": [
-        "seoul-202511-3280"
-      ],
-      "locationDetails": [
-        "독막로242 노기홍사무소앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로246",
-      "binIds": [
-        "seoul-202511-3281"
-      ],
-      "locationDetails": [
-        "독막로246(백억공인중개사 앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로37",
-      "binIds": [
-        "seoul-202511-3345"
-      ],
-      "locationDetails": [
-        "독막로37 (서울화력발전소입구역)버스정류장14-121"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로5",
-      "binIds": [
-        "seoul-202511-3348",
-        "seoul-202511-3349"
-      ],
-      "locationDetails": [
-        "독막로5합정역6번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로63",
-      "binIds": [
-        "seoul-202511-3342",
-        "seoul-202511-3344"
-      ],
-      "locationDetails": [
-        "독막로61레드로드입구 시계탑앞(버스정류장(14-960)",
-        "독막로93 상수역2번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "독막로74",
-      "binIds": [
-        "seoul-202511-3343"
-      ],
-      "locationDetails": [
-        "독막로74김가농축산(한빛부동산앞)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -8667,39 +4453,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "마포대로114",
-      "binIds": [
-        "seoul-202511-3245"
-      ],
-      "locationDetails": [
-        "마포대로114 공덕역4번출구(기업은행앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로122",
-      "binIds": [
-        "seoul-202511-3243"
-      ],
-      "locationDetails": [
-        "마포대로120 공덕역4번출구(택시승강장)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로20",
-      "binIds": [
-        "seoul-202511-3262"
-      ],
-      "locationDetails": [
-        "마포대로20 (마포역4번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "마포대로207-1",
       "binIds": [
         "seoul-202511-3253"
@@ -8707,7 +4460,7 @@
       "locationDetails": [
         "마포대로207-1 (애오개역1번출구) \n둘둘치킨앞"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "마포구",
@@ -8722,42 +4475,7 @@
         "애오개역 3번출구",
         "애오개역 4번출구"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로233-1",
-      "binIds": [
-        "seoul-202511-3252"
-      ],
-      "locationDetails": [
-        "마포대로233-1 (아현초교담 횡단보도앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로247",
-      "binIds": [
-        "seoul-202511-3288",
-        "seoul-202511-3289"
-      ],
-      "locationDetails": [
-        "아현역 3번출구앞",
-        "아현역3번출구 버스정류장앞 (굴레방다리)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로25",
-      "binIds": [
-        "seoul-202511-3263"
-      ],
-      "locationDetails": [
-        "마포대로25 화로연각 앞(토정로방향)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "마포구",
@@ -8768,19 +4486,7 @@
       "locationDetails": [
         "마포대로33 마포역1번출구"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "마포대로61-1",
-      "binIds": [
-        "seoul-202511-3256",
-        "seoul-202511-3257"
-      ],
-      "locationDetails": [
-        "마포대로61-1 (트라팰리스앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요"
     },
     {
       "district": "마포구",
@@ -8795,18 +4501,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "만리재로14",
-      "binIds": [
-        "seoul-202511-3236",
-        "seoul-202511-3237"
-      ],
-      "locationDetails": [
-        "만리재로14 마포경찰서 교통센터앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "만리재로3",
       "binIds": [
         "seoul-202511-3238"
@@ -8814,106 +4508,7 @@
       "locationDetails": [
         "공덕역 5번출구(자전거보관소 옆)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "만리재로83-1",
-      "binIds": [
-        "seoul-202511-3293"
-      ],
-      "locationDetails": [
-        "만리재로83-1앞 버스정류장(14-145)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "만리재로88",
-      "binIds": [
-        "seoul-202511-3294"
-      ],
-      "locationDetails": [
-        "만리재로88앞 버스정류장(14-146)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로122",
-      "binIds": [
-        "seoul-202511-3267"
-      ],
-      "locationDetails": [
-        "백범로122 풍천민물장어앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로152",
-      "binIds": [
-        "seoul-202511-3268"
-      ],
-      "locationDetails": [
-        "백범로152 버스정류장(14-178)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로199",
-      "binIds": [
-        "seoul-202511-3234"
-      ],
-      "locationDetails": [
-        "공덕역 6번출구(뒤)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로205",
-      "binIds": [
-        "seoul-202511-3233"
-      ],
-      "locationDetails": [
-        "백범로 공덕오거리 버스정류장 14-149"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로88",
-      "binIds": [
-        "seoul-202511-3275"
-      ],
-      "locationDetails": [
-        "백범로88 경총회관앞 (대흥역4번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로91",
-      "binIds": [
-        "seoul-202511-3272"
-      ],
-      "locationDetails": [
-        "백범로91 건널목앞(대흥역1번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "백범로95",
-      "binIds": [
-        "seoul-202511-3265"
-      ],
-      "locationDetails": [
-        "대흥역 2번출구앞(삼성공인중개사 앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "마포구",
@@ -9153,99 +4748,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "상암산로1길26",
-      "binIds": [
-        "seoul-202511-3405"
-      ],
-      "locationDetails": [
-        "상암산로1길 26 상암중학교 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "상암산로1길52",
-      "binIds": [
-        "seoul-202511-3401",
-        "seoul-202511-3402"
-      ],
-      "locationDetails": [
-        "상암산로1길 52 월드컵파크5단지 508동 앞",
-        "월드컵파크5단지 버스정류장(14-289)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로111-1",
-      "binIds": [
-        "seoul-202511-3500"
-      ],
-      "locationDetails": [
-        "서강로 111-1 파리바게트 근처 전봇대앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로127-1",
-      "binIds": [
-        "seoul-202511-3501"
-      ],
-      "locationDetails": [
-        "서강로 127-1 버스정류장(14-204)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로137",
-      "binIds": [
-        "seoul-202511-3365",
-        "seoul-202511-3366"
-      ],
-      "locationDetails": [
-        "서강로137신촌역 버스정류장14-990"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로51",
-      "binIds": [
-        "seoul-202511-3373"
-      ],
-      "locationDetails": [
-        "광흥창역1번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로55",
-      "binIds": [
-        "seoul-202511-3371",
-        "seoul-202511-3372"
-      ],
-      "locationDetails": [
-        "광흥창역.서강대주민센터 버스정류장14-201 (GS앞 버스정류장)",
-        "광흥창역.서강대주민센터 버스정류장14-201(GS앞 버스정류장)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "서강로97",
-      "binIds": [
-        "seoul-202511-3369"
-      ],
-      "locationDetails": [
-        "서강로97삼성프라자"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "성산동 665",
       "binIds": [
         "seoul-202511-3468"
@@ -9380,29 +4882,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "성암로201",
-      "binIds": [
-        "seoul-202511-3426",
-        "seoul-202511-3427"
-      ],
-      "locationDetails": [
-        "디지털미디어시티역 공항철로 9번 출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "성암로37",
-      "binIds": [
-        "seoul-202511-3422"
-      ],
-      "locationDetails": [
-        "성암로 37 버스정류장(14-351)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "신공덕동 56-74",
       "binIds": [
         "seoul-202511-3231",
@@ -9421,96 +4900,6 @@
       ],
       "locationDetails": [
         "공덕역 6번출구(앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로110",
-      "binIds": [
-        "seoul-202511-3283"
-      ],
-      "locationDetails": [
-        "신촌로110 웨스턴 동물의료센터앞 (5번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로16길29",
-      "binIds": [
-        "seoul-202511-3367"
-      ],
-      "locationDetails": [
-        "신촌로16길29횡단보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로174",
-      "binIds": [
-        "seoul-202511-3284",
-        "seoul-202511-3285"
-      ],
-      "locationDetails": [
-        "신촌로174 중우빌딩 횡단보도옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로210",
-      "binIds": [
-        "seoul-202511-3286"
-      ],
-      "locationDetails": [
-        "신촌로210 아현어린이집앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로234",
-      "binIds": [
-        "seoul-202511-3287"
-      ],
-      "locationDetails": [
-        "신촌로234 새마을금고앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로66",
-      "binIds": [
-        "seoul-202511-3356"
-      ],
-      "locationDetails": [
-        "신촌로66 농협하나로마트"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로82",
-      "binIds": [
-        "seoul-202511-3357",
-        "seoul-202511-3358"
-      ],
-      "locationDetails": [
-        "신촌로82유앤아이치과의원 버스정류장(14-228)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "신촌로94",
-      "binIds": [
-        "seoul-202511-3359"
-      ],
-      "locationDetails": [
-        "신촌역7번출구"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -9540,116 +4929,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "양화로100",
-      "binIds": [
-        "seoul-202511-3307"
-      ],
-      "locationDetails": [
-        "양화로100버거킹"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로100-2",
-      "binIds": [
-        "seoul-202511-3308",
-        "seoul-202511-3330",
-        "seoul-202511-3485",
-        "seoul-202511-3486"
-      ],
-      "locationDetails": [
-        "양화로 100-2 버스중앙차로14-014",
-        "양화로 버스중앙차로14-013",
-        "홍대입구역 사거리, 버스정류장(14-832) 앞",
-        "홍대입구역 사거리, 횡단보도 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로107",
-      "binIds": [
-        "seoul-202511-3331"
-      ],
-      "locationDetails": [
-        "양화로107카사미아(스타벅스앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로119",
-      "binIds": [
-        "seoul-202511-3329"
-      ],
-      "locationDetails": [
-        "양화로119메디람한방병원"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로129",
-      "binIds": [
-        "seoul-202511-3328"
-      ],
-      "locationDetails": [
-        "양화로129 맘스터치"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로136",
-      "binIds": [
-        "seoul-202511-3309",
-        "seoul-202511-3310",
-        "seoul-202511-3311",
-        "seoul-202511-3312"
-      ],
-      "locationDetails": [
-        "양화로136",
-        "양화로136횡단보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로153",
-      "binIds": [
-        "seoul-202511-3327"
-      ],
-      "locationDetails": [
-        "양화로153홍대입구1번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로171",
-      "binIds": [
-        "seoul-202511-3324"
-      ],
-      "locationDetails": [
-        "양화로171삼성스토어 횡단보도앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로183",
-      "binIds": [
-        "seoul-202511-3322",
-        "seoul-202511-3323"
-      ],
-      "locationDetails": [
-        "양화로183 홍익인간오피스텔"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "양화로188",
       "binIds": [
         "seoul-202511-3317",
@@ -9658,190 +4937,7 @@
       "locationDetails": [
         "홍대입구역4번출구ak백화점횡단보도"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로18길3",
-      "binIds": [
-        "seoul-202511-3313",
-        "seoul-202511-3314"
-      ],
-      "locationDetails": [
-        "홍대입구역8번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로29",
-      "binIds": [
-        "seoul-202511-3338",
-        "seoul-202511-3339"
-      ],
-      "locationDetails": [
-        "양화로29(배전반옆) 아람광고 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로50",
-      "binIds": [
-        "seoul-202511-3303",
-        "seoul-202511-3304"
-      ],
-      "locationDetails": [
-        "양화로50바이모노(합정역 5번출구앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로57",
-      "binIds": [
-        "seoul-202511-3335"
-      ],
-      "locationDetails": [
-        "양화로57합정역버스정류장14-895"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로68",
-      "binIds": [
-        "seoul-202511-3305",
-        "seoul-202511-3306",
-        "seoul-202511-3333",
-        "seoul-202511-3334"
-      ],
-      "locationDetails": [
-        "양화로68한동빌딩(합정역 3번출구 앞)",
-        "양화로69합정역2번출구(3번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "양화로99",
-      "binIds": [
-        "seoul-202511-3332"
-      ],
-      "locationDetails": [
-        "양화로99백년욱일집 횡단보도(지산한의원앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "어울마당로107",
-      "binIds": [
-        "seoul-202511-3487"
-      ],
-      "locationDetails": [
-        "어울마당로 107 AA플레이스 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "어울마당로113",
-      "binIds": [
-        "seoul-202511-3488"
-      ],
-      "locationDetails": [
-        "어울마당로 113 양꼬치 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "연희로1-1",
-      "binIds": [
-        "seoul-202511-3321"
-      ],
-      "locationDetails": [
-        "연희로1-1 횡단보도앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "연희로43",
-      "binIds": [
-        "seoul-202511-3319"
-      ],
-      "locationDetails": [
-        "연남동 버스정류장14-226"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로121",
-      "binIds": [
-        "seoul-202511-3354"
-      ],
-      "locationDetails": [
-        "와우산로121삼진제약버스정류장(14-283)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로157",
-      "binIds": [
-        "seoul-202511-3355"
-      ],
-      "locationDetails": [
-        "와우산로157산울림소극장앞 버스정류장(14-235)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로55",
-      "binIds": [
-        "seoul-202511-3350"
-      ],
-      "locationDetails": [
-        "와우산로55 (극동방송국역)버스정류장14-231(아크스테이션앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로56",
-      "binIds": [
-        "seoul-202511-3351"
-      ],
-      "locationDetails": [
-        "극동방송 버스정류장14-230\n(우리은행 홍익대지점앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로71",
-      "binIds": [
-        "seoul-202511-3352"
-      ],
-      "locationDetails": [
-        "와우산로71삼거리포차 앞 삼거리(프라이빗홍대앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "와우산로97",
-      "binIds": [
-        "seoul-202511-3353"
-      ],
-      "locationDetails": [
-        "와우산로97홍익대학교 버스정류장14-233(하나은행앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요"
     },
     {
       "district": "마포구",
@@ -9856,136 +4952,6 @@
     },
     {
       "district": "마포구",
-      "sourceAddress": "월드컵로100",
-      "binIds": [
-        "seoul-202511-3441"
-      ],
-      "locationDetails": [
-        "월드컵로 100 으뜸공인중개사 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로108",
-      "binIds": [
-        "seoul-202511-3442"
-      ],
-      "locationDetails": [
-        "월드컵로 108 시골김치삼겹살 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로158",
-      "binIds": [
-        "seoul-202511-3444"
-      ],
-      "locationDetails": [
-        "월드컵로 158 LG베스트샵 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로202",
-      "binIds": [
-        "seoul-202511-3403"
-      ],
-      "locationDetails": [
-        "월드컵로202 마포구청역 1번 출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로204",
-      "binIds": [
-        "seoul-202511-3404",
-        "seoul-202511-3467"
-      ],
-      "locationDetails": [
-        "마포구청사 맞은편횡단보도",
-        "월드컵로204 마포구 청사 맞은편 횡단보도"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로205",
-      "binIds": [
-        "seoul-202511-3453"
-      ],
-      "locationDetails": [
-        "월드컵로 205 마포구청역 8번 출구 앞 버스정류장(14-102)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로212",
-      "binIds": [
-        "seoul-202511-3406",
-        "seoul-202511-3407",
-        "seoul-202511-3477",
-        "seoul-202511-3478"
-      ],
-      "locationDetails": [
-        "구청 광장",
-        "구청 광장 대로변",
-        "구청 광장 재활용",
-        "마포구의회 앞 마을버스정류장(14-563)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로213",
-      "binIds": [
-        "seoul-202511-3452"
-      ],
-      "locationDetails": [
-        "월드컵로 213 마포장애인복지회관 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로220",
-      "binIds": [
-        "seoul-202511-3413",
-        "seoul-202511-3414"
-      ],
-      "locationDetails": [
-        "마포농수산물시장 3거리 홈플러스 입구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로30",
-      "binIds": [
-        "seoul-202511-3299"
-      ],
-      "locationDetails": [
-        "월드컵로30 세븐일레븐"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로39",
-      "binIds": [
-        "seoul-202511-3298"
-      ],
-      "locationDetails": [
-        "월드컵로39 하동우렁추어탕"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
       "sourceAddress": "월드컵로42길22",
       "binIds": [
         "seoul-202511-3379"
@@ -9993,268 +4959,7 @@
       "locationDetails": [
         "상암월드컵파크 6,7단지 버스정류장(14-612)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로51",
-      "binIds": [
-        "seoul-202511-3296"
-      ],
-      "locationDetails": [
-        "월드컵로51 아카데미과학(다사랑치킨피자)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로54",
-      "binIds": [
-        "seoul-202511-3297",
-        "seoul-202511-3428"
-      ],
-      "locationDetails": [
-        "월드컵로 54 횡단보도 옆",
-        "월드컵로54 티스테이션"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로74",
-      "binIds": [
-        "seoul-202511-3440"
-      ],
-      "locationDetails": [
-        "월드컵로74 올리브영 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵로87",
-      "binIds": [
-        "seoul-202511-3461"
-      ],
-      "locationDetails": [
-        "망원역 하나은행 앞 배전함"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로120",
-      "binIds": [
-        "seoul-202511-3395"
-      ],
-      "locationDetails": [
-        "버스정류장(14-186)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로136",
-      "binIds": [
-        "seoul-202511-3396"
-      ],
-      "locationDetails": [
-        "월드컵북로 136 하나은행 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로137",
-      "binIds": [
-        "seoul-202511-3446"
-      ],
-      "locationDetails": [
-        "월드컵북로 137 CS타워 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로15",
-      "binIds": [
-        "seoul-202511-3390"
-      ],
-      "locationDetails": [
-        "월드컵북로 15 시디즈 홍대점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로183-2",
-      "binIds": [
-        "seoul-202511-3459"
-      ],
-      "locationDetails": [
-        "성산2동주민센터 버스정류장(14-158)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로221",
-      "binIds": [
-        "seoul-202511-3458"
-      ],
-      "locationDetails": [
-        "월드컵북로 221 자전거대여소 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로233",
-      "binIds": [
-        "seoul-202511-3457"
-      ],
-      "locationDetails": [
-        "성산아파트 버스정류장(14-163)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로235",
-      "binIds": [
-        "seoul-202511-3411"
-      ],
-      "locationDetails": [
-        "성중길 월드컵경기장역 마을버스정류장(14-573)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로260",
-      "binIds": [
-        "seoul-202511-3445"
-      ],
-      "locationDetails": [
-        "버스정류장(14-162)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로381",
-      "binIds": [
-        "seoul-202511-3408",
-        "seoul-202511-3409",
-        "seoul-202511-3410"
-      ],
-      "locationDetails": [
-        "월드컵북로 381 버스정류장(14-306)",
-        "월드컵북로381 월드컵파크4단지 401동 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로396",
-      "binIds": [
-        "seoul-202511-3388",
-        "seoul-202511-3389"
-      ],
-      "locationDetails": [
-        "월드컵북로396 KFC 상암DMC점 앞",
-        "월드컵북로396 누리꿈스퀘어 주차장 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로43길11",
-      "binIds": [
-        "seoul-202511-3449"
-      ],
-      "locationDetails": [
-        "월드컵북로43길 11 세븐일레븐 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로47길46",
-      "binIds": [
-        "seoul-202511-3416",
-        "seoul-202511-3417"
-      ],
-      "locationDetails": [
-        "월드컵파크2단지 버스정류장(14-117)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로54길12",
-      "binIds": [
-        "seoul-202511-3393"
-      ],
-      "locationDetails": [
-        "월드컵북로54길 12 국악방송 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로62길11",
-      "binIds": [
-        "seoul-202511-3432"
-      ],
-      "locationDetails": [
-        "상암 DMC 버스정류장(14-290)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로69",
-      "binIds": [
-        "seoul-202511-3448"
-      ],
-      "locationDetails": [
-        "월드컵북로 69 바다약국 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로6길3",
-      "binIds": [
-        "seoul-202511-3392"
-      ],
-      "locationDetails": [
-        "월드컵북로 6길 3 수협 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "월드컵북로78",
-      "binIds": [
-        "seoul-202511-3394"
-      ],
-      "locationDetails": [
-        "월드컵북로 78 cu편의점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "잔다리로40",
-      "binIds": [
-        "seoul-202511-3489"
-      ],
-      "locationDetails": [
-        "gs마트 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "마포구",
@@ -10286,165 +4991,6 @@
       ],
       "locationDetails": [
         "창전현대홈타운 버스정류장14-203"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "창전로32",
-      "binIds": [
-        "seoul-202511-3282"
-      ],
-      "locationDetails": [
-        "창전로32 서강나루공원앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "창전로60",
-      "binIds": [
-        "seoul-202511-3362",
-        "seoul-202511-3363"
-      ],
-      "locationDetails": [
-        "광흥창역3번 출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로10",
-      "binIds": [
-        "seoul-202511-3490"
-      ],
-      "locationDetails": [
-        "홍익로 10 서교푸르지오아파트 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로11",
-      "binIds": [
-        "seoul-202511-3491"
-      ],
-      "locationDetails": [
-        "홍익로 11 프리스비빌딩 앞(코닥서울쇼룸)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로18",
-      "binIds": [
-        "seoul-202511-3492"
-      ],
-      "locationDetails": [
-        "홍익로 18 국민은행 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로19",
-      "binIds": [
-        "seoul-202511-3493"
-      ],
-      "locationDetails": [
-        "홍익로 19 세븐일레븐 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로20",
-      "binIds": [
-        "seoul-202511-3494"
-      ],
-      "locationDetails": [
-        "홍익로 20 걷고관광초소 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로23",
-      "binIds": [
-        "seoul-202511-3495"
-      ],
-      "locationDetails": [
-        "홍익로 23 나이키홍대점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로5",
-      "binIds": [
-        "seoul-202511-3496"
-      ],
-      "locationDetails": [
-        "홍익로 5"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "마포구",
-      "sourceAddress": "홍익로6",
-      "binIds": [
-        "seoul-202511-3497"
-      ],
-      "locationDetails": [
-        "홍익로 6 CU편의점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "가좌로89",
-      "binIds": [
-        "seoul-202511-3178"
-      ],
-      "locationDetails": [
-        "가좌로89"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "거북골로23",
-      "binIds": [
-        "seoul-202511-3030",
-        "seoul-202511-3031"
-      ],
-      "locationDetails": [
-        "거북골로23"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "거북골로69",
-      "binIds": [
-        "seoul-202511-3034"
-      ],
-      "locationDetails": [
-        "거북골로69"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "거북골로84",
-      "binIds": [
-        "seoul-202511-3037",
-        "seoul-202511-3038",
-        "seoul-202511-3039"
-      ],
-      "locationDetails": [
-        "거북골로84",
-        "거북골로84 스타벅스"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -10660,74 +5206,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "명물길23",
-      "binIds": [
-        "seoul-202511-3119"
-      ],
-      "locationDetails": [
-        "명물길23"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "명물길24",
-      "binIds": [
-        "seoul-202511-3120"
-      ],
-      "locationDetails": [
-        "명물길24"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "명물길38",
-      "binIds": [
-        "seoul-202511-3123"
-      ],
-      "locationDetails": [
-        "명물길38"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "명물길41",
-      "binIds": [
-        "seoul-202511-3121",
-        "seoul-202511-3122"
-      ],
-      "locationDetails": [
-        "명물길41"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "명물길71",
-      "binIds": [
-        "seoul-202511-3124",
-        "seoul-202511-3125"
-      ],
-      "locationDetails": [
-        "명물길71"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "모래내로342",
-      "binIds": [
-        "seoul-202511-3046"
-      ],
-      "locationDetails": [
-        "모래내로342"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "미근동 208(통일로)",
       "binIds": [
         "seoul-202511-3207",
@@ -10897,17 +5375,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "북아현로18",
-      "binIds": [
-        "seoul-202511-3175"
-      ],
-      "locationDetails": [
-        "북아현로18"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "성산로 17",
       "binIds": [
         "seoul-202511-3073"
@@ -10936,17 +5403,6 @@
       ],
       "locationDetails": [
         "삼호아파트 정류장(13-282)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "성산로318",
-      "binIds": [
-        "seoul-202511-3054"
-      ],
-      "locationDetails": [
-        "연희동 성산로318"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -11051,17 +5507,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "세검정로140",
-      "binIds": [
-        "seoul-202511-3174"
-      ],
-      "locationDetails": [
-        "세검정로140"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "세검정로4",
       "binIds": [
         "seoul-202511-3173"
@@ -11069,40 +5514,7 @@
       "locationDetails": [
         "세검정로4"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "세검정로96",
-      "binIds": [
-        "seoul-202511-3172"
-      ],
-      "locationDetails": [
-        "세검정로96"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "수색로36",
-      "binIds": [
-        "seoul-202511-3077"
-      ],
-      "locationDetails": [
-        "남가좌1동 수색로36"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "수색로43",
-      "binIds": [
-        "seoul-202511-3078"
-      ],
-      "locationDetails": [
-        "수색로43 서대문구사회적경제마을센터"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "서대문구",
@@ -11137,98 +5549,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "신촌로1",
-      "binIds": [
-        "seoul-202511-3021"
-      ],
-      "locationDetails": [
-        "신촌동 신촌로1"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌로129-2",
-      "binIds": [
-        "seoul-202511-3016",
-        "seoul-202511-3017"
-      ],
-      "locationDetails": [
-        "신촌동 신촌로129-2 거리노점 부근"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌로21",
-      "binIds": [
-        "seoul-202511-3020"
-      ],
-      "locationDetails": [
-        "신촌동 신촌로21"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌로55-2",
-      "binIds": [
-        "seoul-202511-3019"
-      ],
-      "locationDetails": [
-        "신촌동 신촌로55-2"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌로73",
-      "binIds": [
-        "seoul-202511-3018"
-      ],
-      "locationDetails": [
-        "신촌동 신촌로73"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌역로14",
-      "binIds": [
-        "seoul-202511-3051",
-        "seoul-202511-3052"
-      ],
-      "locationDetails": [
-        "신촌역로14"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌역로16",
-      "binIds": [
-        "seoul-202511-3056",
-        "seoul-202511-3057"
-      ],
-      "locationDetails": [
-        "신촌동 신촌역로16",
-        "신촌동 신촌역로16(13221)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "신촌역로27",
-      "binIds": [
-        "seoul-202511-3058"
-      ],
-      "locationDetails": [
-        "신촌동 신촌역로27"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "연세로 34-2",
       "binIds": [
         "seoul-202511-3099"
@@ -11246,17 +5566,6 @@
       ],
       "locationDetails": [
         "성산로 버스정류소(13-117)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "연세로5",
-      "binIds": [
-        "seoul-202511-3118"
-      ],
-      "locationDetails": [
-        "연세로5"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -11461,50 +5770,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "연희로113",
-      "binIds": [
-        "seoul-202511-2994"
-      ],
-      "locationDetails": [
-        "연희3거리(13-151)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "연희로125",
-      "binIds": [
-        "seoul-202511-2993"
-      ],
-      "locationDetails": [
-        "연희동 연희로125"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "연희로247",
-      "binIds": [
-        "seoul-202511-2991"
-      ],
-      "locationDetails": [
-        "연희동 연희로247"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "연희로248",
-      "binIds": [
-        "seoul-202511-3000"
-      ],
-      "locationDetails": [
-        "연희동 연희로248 서대문구청"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "영천동 341-1(통일로)",
       "binIds": [
         "seoul-202511-3137",
@@ -11525,19 +5790,7 @@
       "locationDetails": [
         "이화여대길23"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "이화여대길58",
-      "binIds": [
-        "seoul-202511-3091",
-        "seoul-202511-3092"
-      ],
-      "locationDetails": [
-        "이화여대길58"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "서대문구",
@@ -11754,30 +6007,6 @@
     },
     {
       "district": "서대문구",
-      "sourceAddress": "충정로7",
-      "binIds": [
-        "seoul-202511-3176",
-        "seoul-202511-3213"
-      ],
-      "locationDetails": [
-        "충정로역 버스정류장(13-046)",
-        "충정로역(13-046)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "충정로77",
-      "binIds": [
-        "seoul-202511-3006"
-      ],
-      "locationDetails": [
-        "충정로77"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
       "sourceAddress": "통일로)현저동 101",
       "binIds": [
         "seoul-202511-2969"
@@ -11807,41 +6036,7 @@
       "locationDetails": [
         "통일로279 (대한노인회)"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "통일로354",
-      "binIds": [
-        "seoul-202511-2973"
-      ],
-      "locationDetails": [
-        "홍제2동 통일로354 (무악재역 2번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "통일로357",
-      "binIds": [
-        "seoul-202511-2967"
-      ],
-      "locationDetails": [
-        "통일로357 (무악재역4번출구)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서대문구",
-      "sourceAddress": "통일로81",
-      "binIds": [
-        "seoul-202511-2971",
-        "seoul-202511-2972"
-      ],
-      "locationDetails": [
-        "통일로81 동북아역사재단"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "서대문구",
@@ -12095,423 +6290,6 @@
     },
     {
       "district": "서초구",
-      "sourceAddress": "강남대로148",
-      "binIds": [
-        "seoul-202511-5303",
-        "seoul-202511-5304"
-      ],
-      "locationDetails": [
-        "상록빌딩 앞(일동제약사거리 맥도날드옆)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로213",
-      "binIds": [
-        "seoul-202511-5299",
-        "seoul-202511-5300"
-      ],
-      "locationDetails": [
-        "맥도널드 앞(엘타워)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로259",
-      "binIds": [
-        "seoul-202511-5317",
-        "seoul-202511-5318"
-      ],
-      "locationDetails": [
-        "페이토호텔 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로27",
-      "binIds": [
-        "seoul-202511-5319",
-        "seoul-202511-5320"
-      ],
-      "locationDetails": [
-        "양재시민의 숲 4번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로299",
-      "binIds": [
-        "seoul-202511-5293",
-        "seoul-202511-5294"
-      ],
-      "locationDetails": [
-        "하나금융그룹"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로343",
-      "binIds": [
-        "seoul-202511-5291",
-        "seoul-202511-5292"
-      ],
-      "locationDetails": [
-        "신한금융투자 강남중앙지점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로359",
-      "binIds": [
-        "seoul-202511-5289",
-        "seoul-202511-5290"
-      ],
-      "locationDetails": [
-        "도씨에빛 2 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로365",
-      "binIds": [
-        "seoul-202511-5287",
-        "seoul-202511-5288"
-      ],
-      "locationDetails": [
-        "도씨에빛 1 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로373",
-      "binIds": [
-        "seoul-202511-5285",
-        "seoul-202511-5286"
-      ],
-      "locationDetails": [
-        "던킨도너츠 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로415",
-      "binIds": [
-        "seoul-202511-5283",
-        "seoul-202511-5284"
-      ],
-      "locationDetails": [
-        "대동빌딩 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로441",
-      "binIds": [
-        "seoul-202511-5281",
-        "seoul-202511-5282"
-      ],
-      "locationDetails": [
-        "유화빌딩 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로447",
-      "binIds": [
-        "seoul-202511-5279",
-        "seoul-202511-5280"
-      ],
-      "locationDetails": [
-        "자라 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로45-2",
-      "binIds": [
-        "seoul-202511-5309",
-        "seoul-202511-5310"
-      ],
-      "locationDetails": [
-        "양재시민의 숲 1번출구 앞 버스정류장(222-96)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로477-2",
-      "binIds": [
-        "seoul-202511-5277",
-        "seoul-202511-5278"
-      ],
-      "locationDetails": [
-        "신논현역2번출구 뒤"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로48-3",
-      "binIds": [
-        "seoul-202511-5307",
-        "seoul-202511-5308"
-      ],
-      "locationDetails": [
-        "양재시민의 숲 3번출구,버스정류장(22293)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로483",
-      "binIds": [
-        "seoul-202511-5275",
-        "seoul-202511-5276"
-      ],
-      "locationDetails": [
-        "스타벅스 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로505",
-      "binIds": [
-        "seoul-202511-5273",
-        "seoul-202511-5274"
-      ],
-      "locationDetails": [
-        "고도일병원 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로567",
-      "binIds": [
-        "seoul-202511-5271",
-        "seoul-202511-5272"
-      ],
-      "locationDetails": [
-        "KDB산업은행옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로603-2",
-      "binIds": [
-        "seoul-202511-5269",
-        "seoul-202511-5270"
-      ],
-      "locationDetails": [
-        "신사역4번출구 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "강남대로623",
-      "binIds": [
-        "seoul-202511-5267",
-        "seoul-202511-5268"
-      ],
-      "locationDetails": [
-        "오르셀의원 앞(신사역5번출구근처,정류장-22186)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "고무래로34",
-      "binIds": [
-        "seoul-202511-5407",
-        "seoul-202511-5408"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22466)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "남부순환로 350길4",
-      "binIds": [
-        "seoul-202511-5437",
-        "seoul-202511-5438"
-      ],
-      "locationDetails": [
-        "양재역 5번 출구뒤"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "남부순환로2183",
-      "binIds": [
-        "seoul-202511-5371",
-        "seoul-202511-5372"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22417)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "남부순환로2406",
-      "binIds": [
-        "seoul-202511-5373",
-        "seoul-202511-5374",
-        "seoul-202511-5375",
-        "seoul-202511-5376"
-      ],
-      "locationDetails": [
-        "예술의 전당 앞 마임건너편(22025)",
-        "예술의 전당 앞(22592)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "남부순환로2585",
-      "binIds": [
-        "seoul-202511-5295",
-        "seoul-202511-5296",
-        "seoul-202511-5297",
-        "seoul-202511-5298",
-        "seoul-202511-5301",
-        "seoul-202511-5302"
-      ],
-      "locationDetails": [
-        "양재역 11번출구 옆",
-        "양재역 1번출구 옆",
-        "양재역 7번출구 옆(기업은행 앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "매헌로116",
-      "binIds": [
-        "seoul-202511-5423",
-        "seoul-202511-5424"
-      ],
-      "locationDetails": [
-        "양재시민의 숲 5번 출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "매헌로24",
-      "binIds": [
-        "seoul-202511-5421",
-        "seoul-202511-5422"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22422)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "명달로134",
-      "binIds": [
-        "seoul-202511-5405",
-        "seoul-202511-5406"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22922),세란병원앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로275",
-      "binIds": [
-        "seoul-202511-5361",
-        "seoul-202511-5362"
-      ],
-      "locationDetails": [
-        "버스정류장 옆(22990)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로38",
-      "binIds": [
-        "seoul-202511-5327",
-        "seoul-202511-5328"
-      ],
-      "locationDetails": [
-        "와라와라 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로43",
-      "binIds": [
-        "seoul-202511-5329",
-        "seoul-202511-5330"
-      ],
-      "locationDetails": [
-        "서초고용센터 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로72",
-      "binIds": [
-        "seoul-202511-5331",
-        "seoul-202511-5332"
-      ],
-      "locationDetails": [
-        "한독모터스 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로94",
-      "binIds": [
-        "seoul-202511-5341",
-        "seoul-202511-5342"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22140)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "반포대로95",
-      "binIds": [
-        "seoul-202511-5337",
-        "seoul-202511-5338"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22142)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
       "sourceAddress": "반포동 63-7 반포효성빌딩 페라리 매장 앞",
       "binIds": [
         "seoul-202511-5506"
@@ -12631,150 +6409,6 @@
     },
     {
       "district": "서초구",
-      "sourceAddress": "방배로16",
-      "binIds": [
-        "seoul-202511-5355",
-        "seoul-202511-5356"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22548)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "방배로268",
-      "binIds": [
-        "seoul-202511-5345",
-        "seoul-202511-5346"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22223),서래초근처"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로130",
-      "binIds": [
-        "seoul-202511-5381",
-        "seoul-202511-5382"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22543)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로142",
-      "binIds": [
-        "seoul-202511-5383",
-        "seoul-202511-5384"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22544)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로285",
-      "binIds": [
-        "seoul-202511-5389",
-        "seoul-202511-5390"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22196)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로55",
-      "binIds": [
-        "seoul-202511-5377",
-        "seoul-202511-5378"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22380)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로66",
-      "binIds": [
-        "seoul-202511-5385",
-        "seoul-202511-5386"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22433)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "사평대로98",
-      "binIds": [
-        "seoul-202511-5379",
-        "seoul-202511-5380"
-      ],
-      "locationDetails": [
-        "골프존마켓 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "서운로104",
-      "binIds": [
-        "seoul-202511-5409",
-        "seoul-202511-5410"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22117)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "서운로107",
-      "binIds": [
-        "seoul-202511-5411",
-        "seoul-202511-5412"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22118)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "서운로201",
-      "binIds": [
-        "seoul-202511-5415",
-        "seoul-202511-5416"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22163)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "서운로212",
-      "binIds": [
-        "seoul-202511-5413",
-        "seoul-202511-5414"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22164)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
       "sourceAddress": "서초대로 68",
       "binIds": [
         "seoul-202511-5483"
@@ -12880,72 +6514,12 @@
     },
     {
       "district": "서초구",
-      "sourceAddress": "서초중앙로238",
-      "binIds": [
-        "seoul-202511-5403",
-        "seoul-202511-5404"
-      ],
-      "locationDetails": [
-        "신한은행 반포남금융센터 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "신반포로105",
-      "binIds": [
-        "seoul-202511-5363",
-        "seoul-202511-5364"
-      ],
-      "locationDetails": [
-        "신반포역 3번출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "신반포로17",
-      "binIds": [
-        "seoul-202511-5357",
-        "seoul-202511-5358"
-      ],
-      "locationDetails": [
-        "구반포역 2번출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "신반포로200",
-      "binIds": [
-        "seoul-202511-5359",
-        "seoul-202511-5360"
-      ],
-      "locationDetails": [
-        "고속터미널 역 8-1번 출구 뒤"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
       "sourceAddress": "신원동 277-1",
       "binIds": [
         "seoul-202511-5490"
       ],
       "locationDetails": [
         "277-1 도로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "양재대로54",
-      "binIds": [
-        "seoul-202511-5417",
-        "seoul-202511-5418"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22607)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -13061,126 +6635,6 @@
       ],
       "locationDetails": [
         "버스정류장 앞(22208)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "잠원로117",
-      "binIds": [
-        "seoul-202511-5369",
-        "seoul-202511-5370"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22205)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "잠원로69",
-      "binIds": [
-        "seoul-202511-5365",
-        "seoul-202511-5366"
-      ],
-      "locationDetails": [
-        "킴스클럽 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "헌릉로13",
-      "binIds": [
-        "seoul-202511-5425",
-        "seoul-202511-5426"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22302), 코트라앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로 34길 4",
-      "binIds": [
-        "seoul-202511-5343",
-        "seoul-202511-5344"
-      ],
-      "locationDetails": [
-        "방배역 1번출구 옆"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로22",
-      "binIds": [
-        "seoul-202511-5311",
-        "seoul-202511-5312"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22979)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로292",
-      "binIds": [
-        "seoul-202511-5315",
-        "seoul-202511-5316"
-      ],
-      "locationDetails": [
-        "남부터미널 역 5번출구 옆"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로336",
-      "binIds": [
-        "seoul-202511-5321",
-        "seoul-202511-5322"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22446)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로341",
-      "binIds": [
-        "seoul-202511-5325",
-        "seoul-202511-5326"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22112)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로418",
-      "binIds": [
-        "seoul-202511-5323",
-        "seoul-202511-5324"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22126)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "서초구",
-      "sourceAddress": "효령로92",
-      "binIds": [
-        "seoul-202511-5313",
-        "seoul-202511-5314"
-      ],
-      "locationDetails": [
-        "버스정류장 앞(22250)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -13388,61 +6842,6 @@
       ],
       "locationDetails": [
         "성수이로 51(탐앤탐스)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성동구",
-      "sourceAddress": "성수일로59-1",
-      "binIds": [
-        "seoul-202511-930"
-      ],
-      "locationDetails": [
-        "테크노빌딩 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성동구",
-      "sourceAddress": "연무장5길8",
-      "binIds": [
-        "seoul-202511-994"
-      ],
-      "locationDetails": [
-        "연무장5길8"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성동구",
-      "sourceAddress": "연무장7길8-1",
-      "binIds": [
-        "seoul-202511-995"
-      ],
-      "locationDetails": [
-        "연무장7길8-1"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성동구",
-      "sourceAddress": "연무장9길5",
-      "binIds": [
-        "seoul-202511-996"
-      ],
-      "locationDetails": [
-        "연무장9길5"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성동구",
-      "sourceAddress": "연무장길1",
-      "binIds": [
-        "seoul-202511-993"
-      ],
-      "locationDetails": [
-        "연무장길1"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -13935,53 +7334,9 @@
     },
     {
       "district": "성북구",
-      "sourceAddress": "동소문로2",
-      "binIds": [
-        "seoul-202511-1676"
-      ],
-      "locationDetails": [
-        "-"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
       "sourceAddress": "동소문로22길 79 1층",
       "binIds": [
         "seoul-202511-1655"
-      ],
-      "locationDetails": [
-        "-"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
-      "sourceAddress": "동소문로248-1",
-      "binIds": [
-        "seoul-202511-1683"
-      ],
-      "locationDetails": [
-        "-"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
-      "sourceAddress": "보국문로19",
-      "binIds": [
-        "seoul-202511-1674"
-      ],
-      "locationDetails": [
-        "-"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
-      "sourceAddress": "보국문로9-3",
-      "binIds": [
-        "seoul-202511-1673"
       ],
       "locationDetails": [
         "-"
@@ -14316,28 +7671,6 @@
       ],
       "locationDetails": [
         "삼선교.성북문화원 버스정류장(08-237)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
-      "sourceAddress": "아리랑로119",
-      "binIds": [
-        "seoul-202511-1654"
-      ],
-      "locationDetails": [
-        "-"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "성북구",
-      "sourceAddress": "아리랑로54",
-      "binIds": [
-        "seoul-202511-1672"
-      ],
-      "locationDetails": [
-        "-"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -15299,17 +8632,6 @@
     },
     {
       "district": "송파구",
-      "sourceAddress": "삼학사로 1길 22",
-      "binIds": [
-        "seoul-202511-6641"
-      ],
-      "locationDetails": [
-        "삼전사회복지관(24-176)"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "송파구",
       "sourceAddress": "새말로62(문정동620)",
       "binIds": [
         "seoul-202511-6697"
@@ -15349,17 +8671,6 @@
       ],
       "locationDetails": [
         "송파역 4번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "송파구",
-      "sourceAddress": "송파대로554-2",
-      "binIds": [
-        "seoul-202511-6574"
-      ],
-      "locationDetails": [
-        "잠실역.잠실대교.남단(24-001)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -15558,28 +8869,6 @@
         "송파레이크파크호반써밋1차 버스정류장(24-424)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "송파구",
-      "sourceAddress": "위례성대로 12길 11",
-      "binIds": [
-        "seoul-202511-6691"
-      ],
-      "locationDetails": [
-        "정목 누룽지백숙 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "송파구",
-      "sourceAddress": "위례성대로 22길 11",
-      "binIds": [
-        "seoul-202511-6647"
-      ],
-      "locationDetails": [
-        "오금초등학교"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "송파구",
@@ -15826,225 +9115,6 @@
     },
     {
       "district": "양천구",
-      "sourceAddress": "남부순환로336-1",
-      "binIds": [
-        "seoul-202511-3610",
-        "seoul-202511-3611"
-      ],
-      "locationDetails": [
-        "경동스틸 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로353",
-      "binIds": [
-        "seoul-202511-3676",
-        "seoul-202511-3677"
-      ],
-      "locationDetails": [
-        "신월사거리 국민은행 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로357",
-      "binIds": [
-        "seoul-202511-3506",
-        "seoul-202511-3507"
-      ],
-      "locationDetails": [
-        "서부여성발전센터(15335)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로358",
-      "binIds": [
-        "seoul-202511-3594",
-        "seoul-202511-3595"
-      ],
-      "locationDetails": [
-        "배스킨라빈스 신월사거리점 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로391",
-      "binIds": [
-        "seoul-202511-3504",
-        "seoul-202511-3505"
-      ],
-      "locationDetails": [
-        "양천희망문화회관 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로408",
-      "binIds": [
-        "seoul-202511-3510",
-        "seoul-202511-3511"
-      ],
-      "locationDetails": [
-        "양서중학교(15358)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로431",
-      "binIds": [
-        "seoul-202511-3502",
-        "seoul-202511-3503"
-      ],
-      "locationDetails": [
-        "서서울호수공원(15339)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로514",
-      "binIds": [
-        "seoul-202511-3590",
-        "seoul-202511-3591"
-      ],
-      "locationDetails": [
-        "GM자동차 서비스앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "남부순환로560",
-      "binIds": [
-        "seoul-202511-3518",
-        "seoul-202511-3519"
-      ],
-      "locationDetails": [
-        "경창빌딩(15353)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "등촌로22",
-      "binIds": [
-        "seoul-202511-3670",
-        "seoul-202511-3671"
-      ],
-      "locationDetails": [
-        "홍익병원 목동관 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로100",
-      "binIds": [
-        "seoul-202511-3538",
-        "seoul-202511-3539",
-        "seoul-202511-3544",
-        "seoul-202511-3545"
-      ],
-      "locationDetails": [
-        "양천구민체육센터.양천일자리센터(15195)",
-        "양천구청역 2번출구 건너편"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로130",
-      "binIds": [
-        "seoul-202511-3592",
-        "seoul-202511-3593"
-      ],
-      "locationDetails": [
-        "양천공원(15193)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로240",
-      "binIds": [
-        "seoul-202511-3566",
-        "seoul-202511-3567"
-      ],
-      "locationDetails": [
-        "목운초등학교.목운중학교(15164)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로298",
-      "binIds": [
-        "seoul-202511-3564",
-        "seoul-202511-3565"
-      ],
-      "locationDetails": [
-        "현대41타워 건너편 공중화장실"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로350",
-      "binIds": [
-        "seoul-202511-3582",
-        "seoul-202511-3583"
-      ],
-      "locationDetails": [
-        "목5단지B상가.목5동주민센터(15153)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로363",
-      "binIds": [
-        "seoul-202511-3584",
-        "seoul-202511-3585"
-      ],
-      "locationDetails": [
-        "파리공원(15152)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로430",
-      "binIds": [
-        "seoul-202511-3580",
-        "seoul-202511-3581"
-      ],
-      "locationDetails": [
-        "이대목동병원.목동6단지앞(15154)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동동로50",
-      "binIds": [
-        "seoul-202511-3556",
-        "seoul-202511-3557"
-      ],
-      "locationDetails": [
-        "목동12단지(15196)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
       "sourceAddress": "목동로(신정동 328-4)",
       "binIds": [
         "seoul-202511-3634",
@@ -16069,114 +9139,6 @@
     },
     {
       "district": "양천구",
-      "sourceAddress": "목동로170",
-      "binIds": [
-        "seoul-202511-3604",
-        "seoul-202511-3605"
-      ],
-      "locationDetails": [
-        "폭스바겐(목동전시장) 건너편"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동로173",
-      "binIds": [
-        "seoul-202511-3602",
-        "seoul-202511-3603"
-      ],
-      "locationDetails": [
-        "진명여고 건너편(양촌마을앞)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동로186",
-      "binIds": [
-        "seoul-202511-3570",
-        "seoul-202511-3571"
-      ],
-      "locationDetails": [
-        "목동7단지(15163)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동로202",
-      "binIds": [
-        "seoul-202511-3644",
-        "seoul-202511-3645"
-      ],
-      "locationDetails": [
-        "목동역.4번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동로202-1",
-      "binIds": [
-        "seoul-202511-3642",
-        "seoul-202511-3643"
-      ],
-      "locationDetails": [
-        "목동역3번출구"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동로212",
-      "binIds": [
-        "seoul-202511-3646",
-        "seoul-202511-3647"
-      ],
-      "locationDetails": [
-        "목동7단지"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로100",
-      "binIds": [
-        "seoul-202511-3664",
-        "seoul-202511-3665"
-      ],
-      "locationDetails": [
-        "목동 301동 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로155",
-      "binIds": [
-        "seoul-202511-3574",
-        "seoul-202511-3575"
-      ],
-      "locationDetails": [
-        "목동파라곤(15361)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로159-2",
-      "binIds": [
-        "seoul-202511-3572",
-        "seoul-202511-3573"
-      ],
-      "locationDetails": [
-        "오목공원(CBS교차로 앞 횡단보도)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
       "sourceAddress": "목동서로170",
       "binIds": [
         "seoul-202511-3616",
@@ -16185,91 +9147,7 @@
       "locationDetails": [
         "홈플러스 1층입구 주변"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로252",
-      "binIds": [
-        "seoul-202511-3568",
-        "seoul-202511-3569"
-      ],
-      "locationDetails": [
-        "하이스트학원.종로학원(15253)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로340",
-      "binIds": [
-        "seoul-202511-3534",
-        "seoul-202511-3535"
-      ],
-      "locationDetails": [
-        "양천문화회관.양천일자리센터(15236)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로38",
-      "binIds": [
-        "seoul-202511-3578",
-        "seoul-202511-3579"
-      ],
-      "locationDetails": [
-        "월촌중학교.목동1단지(15148)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로400",
-      "binIds": [
-        "seoul-202511-3532",
-        "seoul-202511-3533"
-      ],
-      "locationDetails": [
-        "목동10단지상가(15235)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동서로77",
-      "binIds": [
-        "seoul-202511-3586",
-        "seoul-202511-3587"
-      ],
-      "locationDetails": [
-        "파리공원 사잇길(민원으로 회수)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동중앙남로100",
-      "binIds": [
-        "seoul-202511-3668",
-        "seoul-202511-3669"
-      ],
-      "locationDetails": [
-        "목동성원아파트 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "목동중앙로212",
-      "binIds": [
-        "seoul-202511-3666",
-        "seoul-202511-3667"
-      ],
-      "locationDetails": [
-        "신목동역2번출구 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "양천구",
@@ -16282,90 +9160,6 @@
         "길훈로즈빌아파트(15252)"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로179",
-      "binIds": [
-        "seoul-202511-3512",
-        "seoul-202511-3513"
-      ],
-      "locationDetails": [
-        "라온동물의료센터 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로224",
-      "binIds": [
-        "seoul-202511-3672",
-        "seoul-202511-3673"
-      ],
-      "locationDetails": [
-        "동방사우나 옆 세븐일레븐 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로337",
-      "binIds": [
-        "seoul-202511-3528",
-        "seoul-202511-3529"
-      ],
-      "locationDetails": [
-        "우리은행신정동지점(15271)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로340",
-      "binIds": [
-        "seoul-202511-3546",
-        "seoul-202511-3547"
-      ],
-      "locationDetails": [
-        "우리은행신정동지점(15247)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로386",
-      "binIds": [
-        "seoul-202511-3542",
-        "seoul-202511-3543"
-      ],
-      "locationDetails": [
-        "서울남부지법,지검(15268)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신월로99",
-      "binIds": [
-        "seoul-202511-3520",
-        "seoul-202511-3521"
-      ],
-      "locationDetails": [
-        "신월시영아파트.강월초등학교(15326)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "신정로13길22",
-      "binIds": [
-        "seoul-202511-3548",
-        "seoul-202511-3549"
-      ],
-      "locationDetails": [
-        "한성교회 건너편"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
     {
       "district": "양천구",
@@ -16393,18 +9187,6 @@
     },
     {
       "district": "양천구",
-      "sourceAddress": "신정이펜1로20",
-      "binIds": [
-        "seoul-202511-3524",
-        "seoul-202511-3525"
-      ],
-      "locationDetails": [
-        "서남병원(15599)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
       "sourceAddress": "안양천로",
       "binIds": [
         "seoul-202511-3600",
@@ -16412,66 +9194,6 @@
       ],
       "locationDetails": [
         "신목동역 3번출구앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "오목로101",
-      "binIds": [
-        "seoul-202511-3596",
-        "seoul-202511-3597"
-      ],
-      "locationDetails": [
-        "신월동 제일캐슬아파트 대로변"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "오목로195",
-      "binIds": [
-        "seoul-202511-3552",
-        "seoul-202511-3553"
-      ],
-      "locationDetails": [
-        "신정4동 신협앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "오목로285",
-      "binIds": [
-        "seoul-202511-3588",
-        "seoul-202511-3589"
-      ],
-      "locationDetails": [
-        "7단지.종로학원(15166)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "오목로31",
-      "binIds": [
-        "seoul-202511-3598",
-        "seoul-202511-3599"
-      ],
-      "locationDetails": [
-        "신월동 강서초교 정문 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "오목로351",
-      "binIds": [
-        "seoul-202511-3662",
-        "seoul-202511-3663"
-      ],
-      "locationDetails": [
-        "동신한방병원"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -16496,66 +9218,6 @@
       ],
       "locationDetails": [
         "양명초교.신서중(15233)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "중앙로209",
-      "binIds": [
-        "seoul-202511-3554",
-        "seoul-202511-3555"
-      ],
-      "locationDetails": [
-        "남명초교.신정3동주민센터(15308)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "중앙로228",
-      "binIds": [
-        "seoul-202511-3550",
-        "seoul-202511-3551"
-      ],
-      "locationDetails": [
-        "CD씽크공장 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "중앙로288",
-      "binIds": [
-        "seoul-202511-3530",
-        "seoul-202511-3531"
-      ],
-      "locationDetails": [
-        "경인 공인중개사 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "지양로47",
-      "binIds": [
-        "seoul-202511-3516",
-        "seoul-202511-3517"
-      ],
-      "locationDetails": [
-        "신월7동 문화체육센터 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "양천구",
-      "sourceAddress": "화곡로50",
-      "binIds": [
-        "seoul-202511-3508",
-        "seoul-202511-3509"
-      ],
-      "locationDetails": [
-        "신월5동주민센터.신월중학교(15347)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -16616,17 +9278,6 @@
       ],
       "locationDetails": [
         "서울영림초등학교(중)(19009)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
-      "sourceAddress": "도림로47길28",
-      "binIds": [
-        "seoul-202511-4408"
-      ],
-      "locationDetails": [
-        "원지어린이공원"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -16900,18 +9551,6 @@
     },
     {
       "district": "영등포구",
-      "sourceAddress": "양평로64",
-      "binIds": [
-        "seoul-202511-4397",
-        "seoul-202511-4398"
-      ],
-      "locationDetails": [
-        "당산역 버스정류소(19996)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
       "sourceAddress": "양화동 1-48",
       "binIds": [
         "seoul-202511-4519",
@@ -17014,18 +9653,6 @@
     },
     {
       "district": "영등포구",
-      "sourceAddress": "여의동로3길10",
-      "binIds": [
-        "seoul-202511-4475",
-        "seoul-202511-4476"
-      ],
-      "locationDetails": [
-        "샛강역4번출구.여의도자이(19154)공군호텔방면"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
       "sourceAddress": "영등포동2가 11-12",
       "binIds": [
         "seoul-202511-4457",
@@ -17050,42 +9677,6 @@
     },
     {
       "district": "영등포구",
-      "sourceAddress": "영중로95",
-      "binIds": [
-        "seoul-202511-4391",
-        "seoul-202511-4392"
-      ],
-      "locationDetails": [
-        "신화병원 버스정류소(19121)(영등포역 방향)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
-      "sourceAddress": "영중로98-2",
-      "binIds": [
-        "seoul-202511-4393",
-        "seoul-202511-4394"
-      ],
-      "locationDetails": [
-        "신화병원 버스정류소(19122)(당산역 방향)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
-      "sourceAddress": "의사당대로13-2",
-      "binIds": [
-        "seoul-202511-4389",
-        "seoul-202511-4390"
-      ],
-      "locationDetails": [
-        "국회의사당역.KB국민은행 버스정류소(19132)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "영등포구",
       "sourceAddress": "의사당대로97-2",
       "binIds": [
         "seoul-202511-4553",
@@ -17094,7 +9685,7 @@
       "locationDetails": [
         "여의도역 4번출구 뒤"
       ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
+      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
     {
       "district": "용산구",
@@ -17515,17 +10106,6 @@
       ],
       "locationDetails": [
         "보광동 신동아아파트(기업은행보광동지점방면) 버스정류장(03-277)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "용산구",
-      "sourceAddress": "보광로59길40",
-      "binIds": [
-        "seoul-202511-812"
-      ],
-      "locationDetails": [
-        "CU 이태원점"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -20249,18 +12829,6 @@
     },
     {
       "district": "은평구",
-      "sourceAddress": "서오릉로105",
-      "binIds": [
-        "seoul-202511-2433",
-        "seoul-202511-2434"
-      ],
-      "locationDetails": [
-        "서오릉로105 하나은행 역촌동지점 버스정류장"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "은평구",
       "sourceAddress": "서울 은평구 통일로 915",
       "binIds": [
         "seoul-202511-2839"
@@ -21128,17 +13696,6 @@
     },
     {
       "district": "은평구",
-      "sourceAddress": "진흥로161-1",
-      "binIds": [
-        "seoul-202511-2923"
-      ],
-      "locationDetails": [
-        "불광대박곱창"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "은평구",
       "sourceAddress": "진흥로1길 58 1층 물닭갈비",
       "binIds": [
         "seoul-202511-2964"
@@ -21275,17 +13832,6 @@
       ],
       "locationDetails": [
         "통일로 826 앞"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "은평구",
-      "sourceAddress": "통일로 83길 5-14",
-      "binIds": [
-        "seoul-202511-2840"
-      ],
-      "locationDetails": [
-        "탐나도다 카페"
       ],
       "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
     },
@@ -21539,18 +14085,6 @@
     },
     {
       "district": "종로구",
-      "sourceAddress": "대학로 8길 1",
-      "binIds": [
-        "seoul-202511-215",
-        "seoul-202511-216"
-      ],
-      "locationDetails": [
-        "마로니에공원 버스정류장(01-220)"
-      ],
-      "reason": "서울 위치정보요약DB에서 일치하는 출입구 좌표를 찾지 못함"
-    },
-    {
-      "district": "종로구",
       "sourceAddress": "명륜4가 196-2",
       "binIds": [
         "seoul-202511-112",
@@ -21782,18 +14316,6 @@
     },
     {
       "district": "종로구",
-      "sourceAddress": "인사동길12",
-      "binIds": [
-        "seoul-202511-145",
-        "seoul-202511-146"
-      ],
-      "locationDetails": [
-        "대일빌딩 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "종로구",
       "sourceAddress": "종로 200",
       "binIds": [
         "seoul-202511-110",
@@ -21807,23 +14329,6 @@
         "종로5가 광장시장 버스정류장(01-020)"
       ],
       "reason": "동일 주소에 서로 다른 출입구 좌표가 있음; 직접 확인 필요"
-    },
-    {
-      "district": "종로구",
-      "sourceAddress": "종로129",
-      "binIds": [
-        "seoul-202511-158",
-        "seoul-202511-159",
-        "seoul-202511-160",
-        "seoul-202511-161",
-        "seoul-202511-205",
-        "seoul-202511-206"
-      ],
-      "locationDetails": [
-        "종로3가 버스정류소(01-016)",
-        "종로3가.탑골공원(01-016)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
     {
       "district": "종로구",
@@ -21903,17 +14408,6 @@
       ],
       "locationDetails": [
         "탑골공원 앞"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "종로구",
-      "sourceAddress": "종로347",
-      "binIds": [
-        "seoul-202511-128"
-      ],
-      "locationDetails": [
-        "동묘앞역 1번출구 앞"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
@@ -22542,17 +15036,6 @@
       ],
       "locationDetails": [
         "지하철6호선화랑대역5번출구(07-295)"
-      ],
-      "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
-    },
-    {
-      "district": "중랑구",
-      "sourceAddress": "봉화산로130",
-      "binIds": [
-        "seoul-202511-1368"
-      ],
-      "locationDetails": [
-        "엘지아파트앞(07-263)"
       ],
       "reason": "주소 형식에 도로명과 건물번호가 없음; 직접 확인 필요"
     },
