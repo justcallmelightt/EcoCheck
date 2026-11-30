@@ -239,6 +239,9 @@ class ApiIntegrationTest {
     var items = JsonParser.parseString(r.body()).getAsJsonObject().getAsJsonArray("items");
     assertEquals(1, items.size());
     assertEquals(0, items.get(0).getAsJsonObject().get("distanceMeters").getAsDouble(), 0.01);
+    var bin = items.get(0).getAsJsonObject().getAsJsonObject("bin");
+    assertEquals("bus_stop_proxy", bin.get("coordinateKind").getAsString());
+    assertEquals("2026-11-02", bin.get("coordinateSourceSnapshot").getAsString());
   }
 
   @Test
@@ -342,7 +345,10 @@ class ApiIntegrationTest {
               "general",
               37.5665,
               126.978,
-              "2025-11"),
+              "2025-11",
+              "bus_stop_proxy",
+              "서울 버스정류소 위치정보",
+              "2026-11-02"),
           new Bin("far-fixture", "중구", "테스트", "", "test", "general", 37.9, 127.5, "2025-11"));
     }
   }

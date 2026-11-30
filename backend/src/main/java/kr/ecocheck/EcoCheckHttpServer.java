@@ -142,7 +142,7 @@ final class EcoCheckHttpServer implements AutoCloseable {
               "sourceDate",
               "2025-11",
               "notice",
-              "주소 기준 좌표입니다. 실제 위치와 다를 수 있으며 재활용 가능 품목은 현장 표시를 확인해주세요."));
+              "좌표 종류와 출처를 확인해주세요. 시설 대리 좌표는 실제 수거함 위치와 다를 수 있으며 재활용 가능 품목은 현장 표시를 확인해주세요."));
       return;
     }
     if (path.equals("/api/v1/analyze")) {

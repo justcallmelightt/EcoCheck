@@ -122,9 +122,11 @@ def main():
         'buildingFile': a.building_zip.name,
         'buildingSha256': hashlib.sha256(a.building_zip.read_bytes()).hexdigest(),
         'entranceFile': a.entrances.name,
+        'entranceSha256': hashlib.sha256(a.entrances.read_bytes()).hexdigest(),
         'sourcePeriodDifference': 'Building 2026-10 versus entrance coordinates 2026-09; bin source 2025-11',
         'statistics': dict(statistics), 'parsedLotBins': sum(len(v) for v in wanted.values()),
-        'uniqueLotKeys': len(wanted), 'categories': dict(categories), 'examples': dict(examples),
+        'uniqueLotKeys': len(wanted), 'categories': dict(categories), 'byBinStatus': by_bin,
+        'examples': dict(examples),
         'candidateBinIds': sorted(k for k, v in by_bin.items()
                                   if v == 'uniqueBuildingEntranceProxyCandidate'),
         'candidatePoints': candidate_points,

@@ -21,8 +21,8 @@ final class MySqlRepository implements ScanRepository {
         var s = c.createStatement();
         var r = s.executeQuery("SELECT COUNT(*) FROM ecocheck_v2_scans")) {
       r.next();
-      try (var b = s.executeQuery("SELECT COUNT(*) FROM ecocheck_v2_bins")) {
-        return b.next();
+      try (var b = s.executeQuery("SELECT COUNT(*) FROM " + binSourceTable())) {
+        return b.next() && (!config.binReadMode().equals("verified") || b.getLong(1) > 0);
       }
     } catch (SQLException e) {
       return false;
@@ -109,7 +109,7 @@ final class MySqlRepository implements ScanRepository {
       throws SQLException {
     double dLat = radius / 111_000, dLng = radius / (111_000 * Math.cos(Math.toRadians(lat)));
     String sql =
-        "SELECT * FROM ecocheck_v2_bins WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND"
+        "SELECT * FROM " + binSourceTable() + " WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND"
             + " ?"
             + (wasteType.equals("all") ? "" : " AND waste_type=?");
     List<Bin> list = new ArrayList<>();
@@ -132,10 +132,20 @@ final class MySqlRepository implements ScanRepository {
                   r.getString("waste_type"),
                   r.getDouble("latitude"),
                   r.getDouble("longitude"),
-                  r.getString("source_date")));
+                  r.getString("source_date"),
+                  config.binReadMode().equals("verified") ? r.getString("coordinate_kind")
+                      : "unverified_legacy",
+                  r.getString("source"),
+                  config.binReadMode().equals("verified") ? r.getString("source_snapshot")
+                      : null));
       }
     }
     return list;
+  }
+
+  private String binSourceTable() {
+    return config.binReadMode().equals("verified")
+        ? "ecocheck_v3_verified_bins" : "ecocheck_v2_bins";
   }
 
   void upsertBin(Bin b) throws SQLException {

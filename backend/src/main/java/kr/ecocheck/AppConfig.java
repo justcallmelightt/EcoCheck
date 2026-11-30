@@ -14,7 +14,14 @@ record AppConfig(
     String geminiKey,
     String geminiModel,
     String naverId,
-    String naverSecret) {
+    String naverSecret,
+    String binReadMode) {
+  AppConfig(String host, int port, String dbUrl, String dbUser, String dbPassword,
+      String geminiKey, String geminiModel, String naverId, String naverSecret) {
+    this(host, port, dbUrl, dbUser, dbPassword, geminiKey, geminiModel, naverId, naverSecret,
+        "legacy");
+  }
+
   static AppConfig load() throws IOException {
     Map<String, String> v = new HashMap<>();
     Path file = Files.exists(Path.of(".env")) ? Path.of(".env") : Path.of("backend/.env");
@@ -36,6 +43,9 @@ record AppConfig(
     if (port < 1 || port > 65535) throw new IllegalArgumentException("포트 범위: 1~65535");
     String model = v.getOrDefault("GEMINI_MODEL", "gemini-3.8-flash");
     if (!model.matches("[a-zA-Z0-9._-]{1,100}")) throw new IllegalArgumentException("잘못된 모델 이름");
+    String binReadMode = v.getOrDefault("ECOCHECK_BIN_READ_MODE", "legacy");
+    if (!Set.of("legacy", "verified").contains(binReadMode))
+      throw new IllegalArgumentException("ECOCHECK_BIN_READ_MODE는 legacy 또는 verified여야 합니다.");
     return new AppConfig(
         v.getOrDefault("ECOCHECK_HOST", "127.0.0.1"),
         port,
@@ -47,6 +57,7 @@ record AppConfig(
         v.getOrDefault("GEMINI_API_KEY", ""),
         model,
         v.getOrDefault("NAVER_MAP_CLIENT_ID", ""),
-        v.getOrDefault("NAVER_MAP_CLIENT_SECRET", ""));
+        v.getOrDefault("NAVER_MAP_CLIENT_SECRET", ""),
+        binReadMode);
   }
 }
