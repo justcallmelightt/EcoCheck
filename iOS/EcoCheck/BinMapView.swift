@@ -190,12 +190,12 @@ struct BinMapView: View {
                         .font(.system(size: 12, weight: .semibold)).foregroundStyle(.secondary)
                 }
             } else if let selectedBin {
-                Text(bins?.source == "local-estimate" ? "주소 기준 추정 위치" : "수거함 위치")
+                Text(locationTitle(for: selectedBin))
                     .font(.custom("Pretendard-Bold", size: 19))
                 Text(selectedBin.bin.address)
                     .font(.custom("Pretendard-Regular", size: 13)).foregroundStyle(.secondary)
-                if bins?.source == "local-estimate" {
-                    Text("실제 설치 지점은 확인되지 않았어요.")
+                if selectedBin.bin.coordinateKind != "actual_bin_location" {
+                    Text("표시된 점은 실제 수거함 위치로 확인되지 않았어요. 현장에서 주소와 주변 설명을 확인해 주세요.")
                         .font(.custom("Pretendard-Regular", size: 12)).foregroundStyle(.secondary)
                 }
                 if let latitude = selectedBin.bin.latitude, let longitude = selectedBin.bin.longitude {
@@ -204,7 +204,7 @@ struct BinMapView: View {
                         destination.name = selectedBin.bin.address
                         destination.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeWalking])
                     } label: {
-                        Label("길 찾기", systemImage: "location.north.fill")
+                        Label(selectedBin.bin.coordinateKind == "actual_bin_location" ? "길 찾기" : "기준 위치로 길 찾기", systemImage: "location.north.fill")
                             .font(.custom("Pretendard-SemiBold", size: 16))
                             .frame(maxWidth: .infinity).frame(height: 52)
                             .foregroundStyle(.white)
@@ -254,7 +254,18 @@ struct BinMapView: View {
     }
 
     private func panelTitle(for bin: NearbyBin) -> String {
-        bins?.source == "local-estimate" ? "주소 기준 위치" : "주변 수거함"
+        locationTitle(for: bin)
+    }
+
+    private func locationTitle(for bin: NearbyBin) -> String {
+        if bins?.source == "local-estimate" { return "주소 기준 추정 위치" }
+        switch bin.bin.coordinateKind {
+        case "actual_bin_location": return "확인된 수거함 위치"
+        case "bus_stop_proxy": return "버스정류소 기준 위치"
+        case "subway_exit_proxy": return "지하철 출구 기준 위치"
+        case "building_entrance_proxy": return "건물 출입구 기준 위치"
+        default: return "확인되지 않은 기준 위치"
+        }
     }
 
     private var center: CLLocationCoordinate2D {
@@ -292,7 +303,9 @@ struct BinMapView: View {
         ]
         let items = type == "recycling" ? [] : samples.map { id, address, lat, lng in
             NearbyBin(bin: .init(id: id, district: "종로구", address: "\(address) · 추정 위치",
-                                  wasteType: "general", latitude: lat, longitude: lng),
+                                  wasteType: "general", latitude: lat, longitude: lng,
+                                  coordinateKind: nil, coordinateSource: nil,
+                                  coordinateSourceSnapshot: nil),
                       distanceMeters: CLLocation(latitude: center.latitude, longitude: center.longitude)
                         .distance(from: CLLocation(latitude: lat, longitude: lng)))
         }

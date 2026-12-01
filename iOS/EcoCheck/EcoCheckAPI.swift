@@ -96,6 +96,9 @@ struct NearbyBin: Decodable, Identifiable, Sendable {
         let wasteType: String
         let latitude: Double?
         let longitude: Double?
+        let coordinateKind: String?
+        let coordinateSource: String?
+        let coordinateSourceSnapshot: String?
     }
     let bin: Bin
     let distanceMeters: Double
