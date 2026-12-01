@@ -42,6 +42,9 @@ python3 backend/scripts/review-location-candidates.py \
   --bus-historical backend/data/reference/raw/seoul-bus-stops-20251117.xlsx \
   --lot-audit backend/data/reference/working/juso-building-lot-202610-audit.json \
   --output backend/data/reference/working/candidate-review-20261130.json
+python3 backend/scripts/audit-location-evidence.py \
+  --review backend/data/reference/working/candidate-review-20261130.json \
+  --output backend/data/reference/working/location-evidence-20261201.json
 ```
 
-검증에 통과한 후보만 별도 승인 절차를 거쳐 서비스용 데이터에 넣는다. 현재 스크립트에는 운영 DB 연결이나 서비스용 파일 쓰기가 없다. `verified-bin-locations.sql`은 **실행하지 않은 준비 스키마**이며, 기존 조회가 기본값이다. `ECOCHECK_BIN_READ_MODE=verified`는 스키마 실행·승인된 서비스 버전 활성화·별도 사용자 승인 후에만 사용한다. 상세 품질 기준과 검증의 한계는 [품질 검토](quality-review-20261130.md)를 참조한다.
+검증에 통과한 후보만 별도 승인 절차를 거쳐 서비스용 데이터에 넣는다. 현재 스크립트에는 운영 DB 연결이나 서비스용 파일 쓰기가 없다. `verified-bin-locations.sql`은 **실행하지 않은 준비 스키마**이며, 기존 조회가 기본값이다. `ECOCHECK_BIN_READ_MODE=verified`는 스키마 실행·승인된 서비스 버전 활성화·별도 사용자 승인 후에만 사용한다. 상세 품질 기준과 검증의 한계는 [품질 검토](quality-review-20261130.md)와 [근거 단계별 재검토](location-evidence-20261201.md)를 참조한다.
