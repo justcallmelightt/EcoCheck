@@ -11,7 +11,7 @@ Mac/Xcode 16 이상에서 `EcoCheck.xcodeproj`를 엽니다. iOS 17 이상을 �
 3. 서버의 재질·분리배출 안내·판단 근거를 보여줍니다. 저장이 허용된 결과는 사용자가 확인한 뒤 `analysisId`로 `/api/v1/scans`에 저장합니다. AI가 실패하거나 불확실하면 재질을 직접 고르고 `/api/v1/scans/manual`로 저장할 수 있습니다.
 4. **기록**에서 조회·스와이프 삭제, **설정**에서 서버 주소를 지정합니다.
 
-사진을 전송하지 않거나 AI가 확실히 분류하지 못했을 때 Figma의 재질 선택 화면에서 페트병·캔·종이·플라스틱·유리·기타를 고를 수 있습니다. 캔은 철·알루미늄을 추가 선택하고, 기타는 지역 안내를 확인하도록 하며 분류 기록으로 저장하지 않습니다. 저장 기록은 사용자가 선택한 재질이며 실제 배출 완료 증명이 아닙니다. 지도 탭은 Apple MapKit을 표시하고 `/api/v1/bins`에서 주변 쓰레기통을 가져옵니다. 주소를 좌표로 변환·적재해야 마커가 나타납니다. 홈의 CO₂·포인트·리사이클 표시는 기존 시안이며 실측·적립 기능과 연결하지 않았습니다.
+사진을 전송하지 않거나 AI가 확실히 분류하지 못했을 때 Figma의 재질 선택 화면에서 페트병·캔·종이·플라스틱·유리·기타를 고를 수 있습니다. 캔은 철·알루미늄을 추가 선택하고, 기타는 지역 안내를 확인하도록 하며 분류 기록으로 저장하지 않습니다. 저장 기록은 사용자가 선택한 재질이며 실제 배출 완료 증명이 아닙니다. 지도 탭은 Naver Maps iOS SDK를 표시하고 `/api/v1/bins`에서 주변 쓰레기통을 가져옵니다. 주소를 좌표로 변환·적재해야 마커가 나타납니다. 홈의 CO₂·포인트·리사이클 표시는 기존 시안이며 실측·적립 기능과 연결하지 않았습니다.
 
 ## 기존 Core ML 코드
 
@@ -39,14 +39,16 @@ Mac/Xcode 16 이상에서 `EcoCheck.xcodeproj`를 엽니다. iOS 17 이상을 �
 
 ## 지도와 쓰레기통 데이터
 
-지도는 Apple MapKit을 사용하므로 별도 지도 SDK 키가 필요하지 않습니다. 앱은 현재 위치 또는 위치 권한이 없을 때 서울시청을 기준으로 `/api/v1/bins`에 주변 1km 쓰레기통을 조회합니다. 원본 6,849건에는 좌표가 없어 서버에서 주소 변환·좌표 적재를 마치기 전에는 빈 지도 마커가 정상입니다.
+지도 화면은 Naver Maps iOS SDK 3.24.0을 Swift Package Manager로 가져옵니다. [Naver Cloud Maps 콘솔](https://www.ncloud.com/product/application/maps)에서 앱을 등록하고 **Mobile Dynamic Map**을 활성화한 뒤 앱의 iOS Bundle ID(`com.justcallmelight.EcoCheckLearning`, 변경했다면 변경한 값)를 등록하세요. 발급한 지도용 **Client ID**를 Xcode의 EcoCheck 타깃 Build Settings에 `NAVER_MAP_CLIENT_ID` 사용자 정의 설정으로 넣거나, 빌드 명령에 `NAVER_MAP_CLIENT_ID=발급값`을 전달합니다. 값이 없으면 지도 화면에 설정 안내가 표시됩니다. 실제 지도 타일을 보려면 등록된 Bundle ID와 유효한 Client ID로 기기 또는 시뮬레이터에서 실행해야 합니다. 서버의 주소 변환에 쓰는 `NAVER_MAP_CLIENT_SECRET`은 앱에 넣지 않습니다.
+
+앱은 현재 위치 또는 위치 권한이 없을 때 서울시청을 기준으로 `/api/v1/bins`에 주변 1km 쓰레기통을 조회합니다. 원본 6,849건에는 좌표가 없어 서버에서 주소 변환·좌표 적재를 마치기 전에는 빈 지도 마커가 정상입니다. 수거함 상세의 길 찾기 버튼은 여전히 Apple Maps를 엽니다.
 
 ## 파일과 검증
 
 - `ContentView.swift`, `CameraCapture.swift`: 홈과 사진 입력
 - `OnDeviceClassifier.swift`: 현재 화면에서 호출하지 않는 기기 내 모델 실험 코드
 - `ScanResultView.swift`: 사진 전송 선택·서버 분석 결과·재질 직접 선택·AI/수동 기록 저장
-- `BinMapView.swift`: 현재 위치와 서울시 쓰레기통 조회·Apple MapKit 지도 마커
+- `BinMapView.swift`: 현재 위치와 서울시 쓰레기통 조회·Naver 지도 마커
 - `EcoCheckAPI.swift`: 서버 통신·Keychain 토큰
 - `HistoryView.swift`: 기록 조회·삭제·서버 설정
 - `shared/recycling-guides.json`(저장소 루트 기준): 앱 번들과 Java 서버가 함께 쓰는 안내 원본

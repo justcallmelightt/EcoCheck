@@ -1,5 +1,6 @@
 import CoreLocation
 import MapKit
+import NMapsMap
 import SwiftUI
 
 @MainActor
@@ -60,8 +61,26 @@ struct BinMapView: View {
     var body: some View {
         GeometryReader { geometry in
             ZStack(alignment: .top) {
-                OpenStreetMapView(center: center, bins: filteredBins, selectedBin: $selectedBin)
-                    .ignoresSafeArea()
+                if Self.hasNaverMapClientID {
+                    NaverBinMapView(center: center, bins: filteredBins, selectedBin: $selectedBin)
+                        .ignoresSafeArea()
+                } else {
+                    Color(red: 235/255, green: 242/255, blue: 231/255)
+                        .ignoresSafeArea()
+                        .overlay {
+                            VStack(spacing: 8) {
+                                Image(systemName: "map")
+                                    .font(.system(size: 27, weight: .light))
+                                Text("지도 설정이 필요해요")
+                                    .font(.custom("Pretendard-SemiBold", size: 17))
+                                Text("Naver 지도 Client ID를 빌드 설정에 추가해 주세요.")
+                                    .font(.custom("Pretendard-Regular", size: 13))
+                            }
+                            .foregroundStyle(Color(red: 31/255, green: 39/255, blue: 36/255))
+                            .multilineTextAlignment(.center)
+                            .padding(.horizontal, 30)
+                        }
+                }
                 LinearGradient(colors: [Color(red: 192/255, green: 251/255, blue: 62/255).opacity(0.45), .clear],
                                startPoint: .top, endPoint: .bottom)
                     .frame(height: 250).allowsHitTesting(false)
@@ -100,16 +119,6 @@ struct BinMapView: View {
                     mapTabBar
                 }
                 .padding(.top, max(60, geometry.safeAreaInsets.top + 10))
-            }
-            .overlay(alignment: .bottomTrailing) {
-                Text("© OpenStreetMap contributors")
-                    .font(.system(size: 9, weight: .medium))
-                    .foregroundStyle(Color.black.opacity(0.72))
-                    .padding(.horizontal, 6).padding(.vertical, 4)
-                    .background(.regularMaterial, in: Capsule())
-                    .padding(.trailing, 8)
-                    .padding(.bottom, panelHeight + 104 + 5)
-                    .allowsHitTesting(false)
             }
             .frame(width: geometry.size.width, height: geometry.size.height)
         }
@@ -275,6 +284,11 @@ struct BinMapView: View {
         return point
     }
 
+    private static var hasNaverMapClientID: Bool {
+        guard let id = Bundle.main.object(forInfoDictionaryKey: "NMFNcpKeyId") as? String else { return false }
+        return !id.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && !id.contains("$(")
+    }
+
     @MainActor private func refresh() async {
         if loading { needsRefresh = true; return }
         loading = true
@@ -315,104 +329,61 @@ struct BinMapView: View {
     }
 }
 
-private struct OpenStreetMapView: UIViewRepresentable {
+private struct NaverBinMapView: UIViewRepresentable {
     let center: CLLocationCoordinate2D
     let bins: [NearbyBin]
     @Binding var selectedBin: NearbyBin?
 
     func makeCoordinator() -> Coordinator { Coordinator(self) }
 
-    final class Coordinator: NSObject, MKMapViewDelegate {
-        var parent: OpenStreetMapView
-        var annotations: [BinAnnotation] = []
+    final class Coordinator: NSObject {
+        var parent: NaverBinMapView
+        var markers: [String: NMFMarker] = [:]
         var lastRequestedCenter: CLLocationCoordinate2D?
-        init(_ parent: OpenStreetMapView) { self.parent = parent }
-        func mapView(_ mapView: MKMapView, didSelect view: MKAnnotationView) {
-            guard let bin = (view.annotation as? BinAnnotation)?.bin else { return }
-            parent.selectedBin = bin
-        }
-        func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
-            guard annotation is BinAnnotation else { return nil }
-            let view = MKMarkerAnnotationView(annotation: annotation, reuseIdentifier: "EcoBin")
-            view.markerTintColor = UIColor(red: 192/255, green: 251/255, blue: 62/255, alpha: 1)
-            view.glyphImage = UIImage(systemName: "leaf.fill")
-            view.glyphTintColor = .black
-            return view
-        }
-        func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
-            guard let tiles = overlay as? MKTileOverlay else { return MKOverlayRenderer(overlay: overlay) }
-            return MKTileOverlayRenderer(tileOverlay: tiles)
-        }
+        init(_ parent: NaverBinMapView) { self.parent = parent }
     }
 
-    func makeUIView(context: Context) -> MKMapView {
-        let map = MKMapView(frame: .zero)
-        map.delegate = context.coordinator
-        map.mapType = .standard
-        map.setRegion(region, animated: false)
+    func makeUIView(context: Context) -> NMFMapView {
+        let map = NMFMapView(frame: .zero)
+        map.moveCamera(NMFCameraUpdate(position: NMFCameraPosition(NMGLatLng(lat: center.latitude, lng: center.longitude), zoom: 14)))
         context.coordinator.lastRequestedCenter = center
-        let tiles = OpenStreetMapTileOverlay()
-        map.addOverlay(tiles, level: .aboveLabels)
         return map
     }
 
-    func updateUIView(_ map: MKMapView, context: Context) {
+    func updateUIView(_ map: NMFMapView, context: Context) {
         context.coordinator.parent = self
         if let previous = context.coordinator.lastRequestedCenter,
            abs(previous.latitude - center.latitude) > 0.00001 || abs(previous.longitude - center.longitude) > 0.00001 {
-            map.setRegion(region, animated: true)
+            map.moveCamera(NMFCameraUpdate(scrollTo: NMGLatLng(lat: center.latitude, lng: center.longitude)))
             context.coordinator.lastRequestedCenter = center
         }
-        let previousIDs = context.coordinator.annotations.map { $0.bin.id }
-        let updatedIDs = bins.map(\.id)
-        if previousIDs != updatedIDs {
-            map.removeAnnotations(context.coordinator.annotations)
-            context.coordinator.annotations = bins.compactMap { item in
-                guard let lat = item.bin.latitude, let lng = item.bin.longitude else { return nil }
-                return BinAnnotation(bin: item, coordinate: CLLocationCoordinate2D(latitude: lat, longitude: lng))
-            }
-            map.addAnnotations(context.coordinator.annotations)
+        let visibleBins = bins.compactMap { item -> (String, NearbyBin, Double, Double)? in
+            guard let lat = item.bin.latitude, let lng = item.bin.longitude else { return nil }
+            return (item.id, item, lat, lng)
         }
-    }
-
-    private var region: MKCoordinateRegion {
-        MKCoordinateRegion(center: center,
-                          latitudinalMeters: 2_500,
-                          longitudinalMeters: 2_500)
-    }
-}
-
-private final class OpenStreetMapTileOverlay: MKTileOverlay {
-    init() {
-        super.init(urlTemplate: "https://tile.openstreetmap.org/{z}/{x}/{y}.png")
-        canReplaceMapContent = true
-    }
-
-    override func loadTile(at path: MKTileOverlayPath, result: @escaping (Data?, Error?) -> Void) {
-        let url = url(forTilePath: path)
-        var request = URLRequest(url: url)
-        request.cachePolicy = .useProtocolCachePolicy
-        request.setValue("EcoCheck-iOS/1.0 (+https://github.com/justcallmelightt/EcoCheck)",
-                         forHTTPHeaderField: "User-Agent")
-        URLSession.shared.dataTask(with: request) { data, response, error in
-            if let error { result(nil, error); return }
-            guard let response = response as? HTTPURLResponse,
-                  (200..<300).contains(response.statusCode), let data else {
-                result(nil, URLError(.badServerResponse))
-                return
+        let visibleIDs = Set(visibleBins.map(\.0))
+        for (id, marker) in context.coordinator.markers where !visibleIDs.contains(id) {
+            marker.mapView = nil
+            context.coordinator.markers.removeValue(forKey: id)
+        }
+        for (id, item, lat, lng) in visibleBins {
+            if let marker = context.coordinator.markers[id] {
+                marker.position = NMGLatLng(lat: lat, lng: lng)
+                marker.captionText = item.bin.address
+                continue
             }
-            result(data, nil)
-        }.resume()
-    }
-}
-
-private final class BinAnnotation: NSObject, MKAnnotation {
-    let bin: NearbyBin
-    let coordinate: CLLocationCoordinate2D
-    var title: String? { bin.bin.address }
-    init(bin: NearbyBin, coordinate: CLLocationCoordinate2D) {
-        self.bin = bin
-        self.coordinate = coordinate
+            let marker = NMFMarker()
+            marker.position = NMGLatLng(lat: lat, lng: lng)
+            marker.iconImage = NMF_MARKER_IMAGE_BLACK
+            marker.iconTintColor = UIColor(red: 192/255, green: 251/255, blue: 62/255, alpha: 1)
+            marker.captionText = item.bin.address
+            marker.touchHandler = { [weak coordinator = context.coordinator] _ in
+                coordinator?.parent.selectedBin = coordinator?.parent.bins.first(where: { $0.id == id })
+                return true
+            }
+            marker.mapView = map
+            context.coordinator.markers[id] = marker
+        }
     }
 }
 
