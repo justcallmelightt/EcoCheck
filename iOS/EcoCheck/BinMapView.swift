@@ -81,9 +81,11 @@ struct BinMapView: View {
                             .padding(.horizontal, 30)
                         }
                 }
-                LinearGradient(colors: [Color(red: 192/255, green: 251/255, blue: 62/255).opacity(0.45), .clear],
-                               startPoint: .top, endPoint: .bottom)
-                    .frame(height: 250).allowsHitTesting(false)
+                if Self.hasNaverMapClientID {
+                    LinearGradient(colors: [Color(red: 192/255, green: 251/255, blue: 62/255).opacity(0.45), .clear],
+                                   startPoint: .top, endPoint: .bottom)
+                        .frame(height: 250).allowsHitTesting(false)
+                }
                 VStack(spacing: 12) {
                     HStack(spacing: 10) {
                         Image(systemName: "magnifyingglass").font(.system(size: 19))
@@ -115,6 +117,7 @@ struct BinMapView: View {
                         .accessibilityLabel("내 위치에서 다시 찾기")
                     }
                     .padding(.trailing, 28).padding(.bottom, 18)
+                    Spacer(minLength: 0)
                     resultPanel
                     mapTabBar
                 }
@@ -198,6 +201,12 @@ struct BinMapView: View {
                     Image(systemName: "chevron.up")
                         .font(.system(size: 12, weight: .semibold)).foregroundStyle(.secondary)
                 }
+                .contentShape(Rectangle())
+                .onTapGesture {
+                    withAnimation(.spring(response: 0.36, dampingFraction: 0.88)) {
+                        panelCollapsed = false
+                    }
+                }
             } else if let selectedBin {
                 Text(locationTitle(for: selectedBin))
                     .font(.custom("Pretendard-Bold", size: 19))
@@ -237,7 +246,8 @@ struct BinMapView: View {
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 29).padding(.top, 10)
-        .frame(maxWidth: .infinity).frame(height: panelHeight, alignment: .topLeading)
+        .frame(maxWidth: .infinity)
+        .frame(height: panelHeight, alignment: .topLeading)
         .background(.white, in: UnevenRoundedRectangle(topLeadingRadius: 30, topTrailingRadius: 30))
         .clipped()
         .shadow(color: .black.opacity(0.1), radius: 10, y: -4)
