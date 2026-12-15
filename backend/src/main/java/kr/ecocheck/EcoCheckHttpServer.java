@@ -122,6 +122,19 @@ final class EcoCheckHttpServer implements AutoCloseable {
           Map.of("clientId", config.naverId(), "platform", "iOS", "service", "Mobile Dynamic Map"));
       return;
     }
+    if (path.equals("/api/v1/bins/viewport")) {
+      method(e, "GET");
+      var q = query(e);
+      var items = bins.inBounds(number(q, "south"), number(q, "west"),
+          number(q, "north"), number(q, "east"), q.getOrDefault("type", "all"));
+      respond(e, 200, Map.of(
+          "items", items,
+          "count", items.size(),
+          "source", "서울열린데이터광장 OA-15069",
+          "sourceDate", "2025-11",
+          "notice", "표시된 좌표는 실제 수거함 위치가 아닌 기준 위치일 수 있습니다. 좌표 종류를 확인해주세요."));
+      return;
+    }
     if (path.equals("/api/v1/bins")) {
       method(e, "GET");
       var q = query(e);

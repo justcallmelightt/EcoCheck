@@ -245,6 +245,16 @@ class ApiIntegrationTest {
   }
 
   @Test
+  void viewportReturnsOnlyBinsInsideVisibleBounds() throws Exception {
+    var inside = call("GET", "/api/v1/bins/viewport?south=37.55&west=126.96&north=37.58&east=126.99", null, null);
+    assertEquals(200, inside.statusCode());
+    assertEquals(1, JsonParser.parseString(inside.body()).getAsJsonObject().get("count").getAsInt());
+    var outside = call("GET", "/api/v1/bins/viewport?south=37.60&west=126.96&north=37.62&east=126.99", null, null);
+    assertEquals(0, JsonParser.parseString(outside.body()).getAsJsonObject().get("count").getAsInt());
+    assertEquals(400, call("GET", "/api/v1/bins/viewport?south=37.58&west=126.96&north=37.55&east=126.99", null, null).statusCode());
+  }
+
+  @Test
   void providerRateLimitAndMalformedOutput() throws Exception {
     upstreamStatus = 429;
     var response =
@@ -350,6 +360,14 @@ class ApiIntegrationTest {
               "서울 버스정류소 위치정보",
               "2026-11-02"),
           new Bin("far-fixture", "중구", "테스트", "", "test", "general", 37.9, 127.5, "2025-11"));
+    }
+
+    public List<Bin> binsInBounds(double south, double west, double north, double east, String type) {
+      return bins(37.5665, 126.978, 1000, type).stream()
+          .filter(bin -> bin.latitude() != null && bin.longitude() != null)
+          .filter(bin -> bin.latitude() >= south && bin.latitude() <= north
+              && bin.longitude() >= west && bin.longitude() <= east)
+          .toList();
     }
   }
 }

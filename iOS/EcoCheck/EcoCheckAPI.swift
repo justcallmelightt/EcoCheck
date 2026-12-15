@@ -211,6 +211,17 @@ actor EcoCheckAPI {
         ])
     }
 
+    func binsInViewport(south: Double, west: Double, north: Double, east: Double,
+                        type: String = "all") async throws -> NearbyBins {
+        try await request("api/v1/bins/viewport", query: [
+            URLQueryItem(name: "south", value: String(south)),
+            URLQueryItem(name: "west", value: String(west)),
+            URLQueryItem(name: "north", value: String(north)),
+            URLQueryItem(name: "east", value: String(east)),
+            URLQueryItem(name: "type", value: type)
+        ])
+    }
+
     func delete(id: String) async throws {
         struct Deleted: Decodable { let deleted: Bool }
         let _: Deleted = try await request("api/v1/scans/\(id)", method: "DELETE")

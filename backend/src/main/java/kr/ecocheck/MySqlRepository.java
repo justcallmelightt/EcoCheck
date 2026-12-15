@@ -143,6 +143,34 @@ final class MySqlRepository implements ScanRepository {
     return list;
   }
 
+  public List<Bin> binsInBounds(double south, double west, double north, double east, String wasteType)
+      throws SQLException {
+    String sql =
+        "SELECT * FROM " + binSourceTable()
+            + " WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND ?"
+            + (wasteType.equals("all") ? "" : " AND waste_type=?")
+            + " ORDER BY id LIMIT 6001";
+    List<Bin> list = new ArrayList<>();
+    try (var c = connect(); var s = c.prepareStatement(sql)) {
+      s.setDouble(1, south);
+      s.setDouble(2, north);
+      s.setDouble(3, west);
+      s.setDouble(4, east);
+      if (!wasteType.equals("all")) s.setString(5, wasteType);
+      try (var r = s.executeQuery()) {
+        while (r.next())
+          list.add(new Bin(
+              r.getString("id"), r.getString("district"), r.getString("address"),
+              r.getString("detail"), r.getString("location_type"), r.getString("waste_type"),
+              r.getDouble("latitude"), r.getDouble("longitude"), r.getString("source_date"),
+              config.binReadMode().equals("verified") ? r.getString("coordinate_kind") : "unverified_legacy",
+              r.getString("source"),
+              config.binReadMode().equals("verified") ? r.getString("source_snapshot") : null));
+      }
+    }
+    return list;
+  }
+
   private String binSourceTable() {
     return config.binReadMode().equals("verified")
         ? "ecocheck_v3_verified_bins" : "ecocheck_v2_bins";
