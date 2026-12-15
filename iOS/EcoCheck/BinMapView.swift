@@ -372,7 +372,7 @@ private struct BinMarkerMapView: UIViewRepresentable {
         let map = MKMapView(frame: .zero)
         map.delegate = context.coordinator
         let style = MKStandardMapConfiguration(emphasisStyle: .muted)
-        style.pointOfInterestFilter = .excludingAll
+        style.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
         map.preferredConfiguration = style
         map.setRegion(region, animated: false)
         context.coordinator.lastRequestedCenter = center
