@@ -42,7 +42,16 @@ final class Models {
       String wasteType,
       Double latitude,
       Double longitude,
-      String sourceDate) {}
+      String sourceDate,
+      String coordinateKind,
+      String coordinateSource,
+      String coordinateSourceSnapshot) {
+    Bin(String id, String district, String address, String detail, String locationType,
+        String wasteType, Double latitude, Double longitude, String sourceDate) {
+      this(id, district, address, detail, locationType, wasteType, latitude, longitude,
+          sourceDate, null, null, null);
+    }
+  }
 
   record NearbyBin(Bin bin, double distanceMeters) {}
 }

@@ -5,12 +5,16 @@ struct ScanResultView: View {
     var onScanAnother: (() -> Void)? = nil
     @State private var analysis: AnalysisResult?
     @State private var analysisError: String?
+    @State private var isNetworkError = false
     @State private var isAnalyzing = false
     @State private var analysisTask: Task<Void, Never>?
     private let lime = Color(red: 192/255, green: 251/255, blue: 62/255)
 
     var body: some View {
         VStack(spacing: 0) {
+            if isNetworkError, analysisError != nil {
+                networkErrorContent
+            } else {
             ScrollView {
                 VStack(alignment: .leading, spacing: 0) {
                     if let result = analysis {
@@ -61,21 +65,23 @@ struct ScanResultView: View {
                             Image("HistoryMascot").resizable().scaledToFit().frame(width: 122, height: 96)
                             Text("?").font(.system(size: 34, weight: .bold)).foregroundStyle(.secondary).offset(x: 55, y: -73)
                                 .frame(height: 0)
-                            Text(multipleItems ? "한 번에 하나씩 찍어주세요" : "인식하지 못했어요")
+                            Text(isNetworkError ? "연결이 끊겼어요" : multipleItems ? "한 번에 하나씩 찍어주세요" : "인식하지 못했어요")
                                 .font(.custom("Pretendard-Bold", size: 24)).padding(.top, 28)
-                            Text(multipleItems ? "여러 개가 한 화면에 있으면 정확하게 분석하기 어려워요." : analysisError)
+                            Text(isNetworkError ? "인터넷 연결을 확인하고 다시 시도해 주세요." : multipleItems ? "여러 개가 한 화면에 있으면 정확하게 분석하기 어려워요." : analysisError)
                                 .font(.custom("Pretendard-Regular", size: 14)).foregroundStyle(.secondary)
                                 .multilineTextAlignment(.center).padding(.top, 8)
-                            VStack(spacing: 0) {
+                            if !isNetworkError { VStack(spacing: 0) {
                                 tipRow("1", "밝은 곳에서 찍어주세요")
                                 Divider()
                                 tipRow("2", "물체를 화면 가운데에 두세요")
                                 Divider()
                                 tipRow("3", multipleItems ? "한 개만 화면 안에 맞춰주세요" : "한 번에 하나씩 촬영해주세요")
                             }
-                            .padding(.horizontal, 16).padding(.top, 42)
+                            .padding(.horizontal, 16).padding(.top, 42) }
                             Spacer(minLength: 38)
-                            Button("다시 찍기") { onScanAnother?() }
+                            Button(isNetworkError ? "다시 시도" : "다시 찍기") {
+                                if isNetworkError { startAnalysis() } else { onScanAnother?() }
+                            }
                                 .font(.custom("Pretendard-SemiBold", size: 16)).foregroundStyle(.white)
                                 .frame(maxWidth: .infinity, minHeight: 56)
                                 .background(Color(red: 34/255, green: 34/255, blue: 34/255), in: Capsule())
@@ -127,6 +133,7 @@ struct ScanResultView: View {
                 .padding(.horizontal, 25).padding(.top, 10).padding(.bottom, 12)
                 .background(.white)
             }
+            }
         }
         .background(.white, ignoresSafeAreaEdges: .all)
         .overlay {
@@ -140,9 +147,53 @@ struct ScanResultView: View {
             }
         }
         .toolbar(isAnalyzing ? .hidden : .visible, for: .navigationBar)
-        .navigationTitle(isAnalyzing ? "" : "인식결과")
+        .navigationTitle(isAnalyzing || isNetworkError ? "" : "인식결과")
         .navigationBarTitleDisplayMode(.inline)
         .onDisappear { analysisTask?.cancel() }
+    }
+
+    private var networkErrorContent: some View {
+        GeometryReader { geometry in
+            VStack(spacing: 0) {
+                Spacer().frame(height: max(76, geometry.size.height * 0.14))
+                Image("NetworkErrorMascot")
+                    .resizable().scaledToFit()
+                    .frame(width: 166, height: 174)
+                    .accessibilityHidden(true)
+                Text("인터넷 연결이 불안정해요")
+                    .font(.custom("Pretendard-ExtraBold", size: 24))
+                    .tracking(-0.48)
+                    .foregroundStyle(Color(red: 20/255, green: 24/255, blue: 22/255))
+                    .padding(.top, 15)
+                Text("연결 상태를 확인하고 다시 시도해주세요.\n저장된 배출 가이드는 오프라인에서도 볼 수 있어요.")
+                    .font(.custom("Pretendard-Regular", size: 14))
+                    .lineSpacing(5)
+                    .foregroundStyle(Color(red: 103/255, green: 103/255, blue: 103/255))
+                    .multilineTextAlignment(.center)
+                    .padding(.top, 14)
+                Spacer(minLength: 32)
+                Button(action: startAnalysis) {
+                    Label("다시 시도", systemImage: "arrow.clockwise")
+                        .font(.custom("Pretendard-Bold", size: 16))
+                        .foregroundStyle(.white)
+                        .frame(maxWidth: .infinity, minHeight: 56)
+                        .background(Color(red: 34/255, green: 34/255, blue: 34/255), in: RoundedRectangle(cornerRadius: 25))
+                }
+                .buttonStyle(.plain)
+                .accessibilityHint("사진 분석을 다시 시도합니다")
+                NavigationLink { GuideListView() } label: {
+                    Text("저장된 가이드 보기")
+                        .font(.custom("Pretendard-Bold", size: 16))
+                        .foregroundStyle(Color(red: 20/255, green: 24/255, blue: 22/255))
+                        .frame(maxWidth: .infinity, minHeight: 56)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .padding(.top, 8)
+            }
+            .padding(.horizontal, 29)
+            .frame(width: geometry.size.width, height: geometry.size.height)
+        }
     }
 
     private func tipRow(_ number: String, _ text: String) -> some View {
@@ -157,6 +208,7 @@ struct ScanResultView: View {
     private func startAnalysis() {
         guard !isAnalyzing else { return }
         analysisError = nil
+        isNetworkError = false
         isAnalyzing = true
         analysisTask = Task {
             do {
@@ -165,7 +217,10 @@ struct ScanResultView: View {
                 try Task.checkCancellation()
                 analysis = result
             } catch is CancellationError { }
-            catch { analysisError = error.localizedDescription }
+            catch {
+                isNetworkError = error is URLError || (error as NSError).domain == NSURLErrorDomain
+                analysisError = error.localizedDescription
+            }
             isAnalyzing = false
         }
     }

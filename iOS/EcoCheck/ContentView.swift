@@ -41,7 +41,6 @@ struct ContentView: View {
             .frame(width: geometry.size.width, height: geometry.size.height)
         }
         .ignoresSafeArea()
-        .statusBarHidden()
         .preferredColorScheme(.light)
         .task { await loadHomeMetrics() }
         .onAppear {

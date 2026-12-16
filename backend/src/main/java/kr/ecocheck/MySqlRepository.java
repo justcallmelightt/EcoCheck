@@ -21,7 +21,7 @@ final class MySqlRepository implements ScanRepository {
         var s = c.createStatement();
         var r = s.executeQuery("SELECT COUNT(*) FROM ecocheck_v2_scans")) {
       r.next();
-      try (var b = s.executeQuery("SELECT COUNT(*) FROM ecocheck_v2_bins")) {
+      try (var b = s.executeQuery("SELECT COUNT(*) FROM " + binSourceTable())) {
         return b.next();
       }
     } catch (SQLException e) {
@@ -109,7 +109,7 @@ final class MySqlRepository implements ScanRepository {
       throws SQLException {
     double dLat = radius / 111_000, dLng = radius / (111_000 * Math.cos(Math.toRadians(lat)));
     String sql =
-        "SELECT * FROM ecocheck_v2_bins WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND"
+        "SELECT * FROM " + binSourceTable() + " WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND"
             + " ?"
             + (wasteType.equals("all") ? "" : " AND waste_type=?");
     List<Bin> list = new ArrayList<>();
@@ -132,10 +132,45 @@ final class MySqlRepository implements ScanRepository {
                   r.getString("waste_type"),
                   r.getDouble("latitude"),
                   r.getDouble("longitude"),
-                  r.getString("source_date")));
+                  r.getString("source_date"),
+                  "unverified_legacy",
+                  r.getString("source"),
+                  null));
       }
     }
     return list;
+  }
+
+  public List<Bin> binsInBounds(double south, double west, double north, double east, String wasteType)
+      throws SQLException {
+    String sql =
+        "SELECT * FROM " + binSourceTable()
+            + " WHERE latitude BETWEEN ? AND ? AND longitude BETWEEN ? AND ?"
+            + (wasteType.equals("all") ? "" : " AND waste_type=?")
+            + " ORDER BY id LIMIT 6001";
+    List<Bin> list = new ArrayList<>();
+    try (var c = connect(); var s = c.prepareStatement(sql)) {
+      s.setDouble(1, south);
+      s.setDouble(2, north);
+      s.setDouble(3, west);
+      s.setDouble(4, east);
+      if (!wasteType.equals("all")) s.setString(5, wasteType);
+      try (var r = s.executeQuery()) {
+        while (r.next())
+          list.add(new Bin(
+              r.getString("id"), r.getString("district"), r.getString("address"),
+              r.getString("detail"), r.getString("location_type"), r.getString("waste_type"),
+              r.getDouble("latitude"), r.getDouble("longitude"), r.getString("source_date"),
+              "unverified_legacy",
+              r.getString("source"),
+              null));
+      }
+    }
+    return list;
+  }
+
+  private String binSourceTable() {
+    return "ecocheck_v2_bins";
   }
 
   void upsertBin(Bin b) throws SQLException {
@@ -143,7 +178,7 @@ final class MySqlRepository implements ScanRepository {
         var s =
             c.prepareStatement(
                 "INSERT INTO ecocheck_v2_bins VALUES (?,?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE"
-                    + " district=VALUES(district),address=VALUES(address),detail=VALUES(detail),location_type=VALUES(location_type),waste_type=VALUES(waste_type),latitude=VALUES(latitude),longitude=VALUES(longitude),source_date=VALUES(source_date)")) {
+                    + " district=VALUES(district),address=VALUES(address),detail=VALUES(detail),location_type=VALUES(location_type),waste_type=VALUES(waste_type),latitude=VALUES(latitude),longitude=VALUES(longitude),source_date=VALUES(source_date),source=VALUES(source)")) {
       s.setString(1, b.id());
       s.setString(2, b.district());
       s.setString(3, b.address());
@@ -155,7 +190,9 @@ final class MySqlRepository implements ScanRepository {
       if (b.longitude() == null) s.setNull(8, Types.DOUBLE);
       else s.setDouble(8, b.longitude());
       s.setString(9, b.sourceDate());
-      s.setString(10, "서울열린데이터광장 OA-15069");
+      s.setString(10, b.latitude() == null
+          ? "서울열린데이터광장 OA-15069"
+          : "서울열린데이터광장 OA-15069; 행정안전부 위치정보요약DB 2026-09 건물 출입구 대리 좌표");
       s.executeUpdate();
     }
   }

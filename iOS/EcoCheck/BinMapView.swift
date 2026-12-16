@@ -18,8 +18,8 @@ final class MapLocation: NSObject, ObservableObject, @preconcurrency CLLocationM
         switch manager.authorizationStatus {
         case .authorizedAlways, .authorizedWhenInUse: manager.requestLocation()
         case .notDetermined: manager.requestWhenInUseAuthorization()
-        default: message = "위치 권한이 없어 서울시청 주변을 보여줘요."
-        }
+        default: message = "위치 권한이 없습니다."
+            }
     }
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
@@ -35,7 +35,7 @@ final class MapLocation: NSObject, ObservableObject, @preconcurrency CLLocationM
     }
 
     func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
-        message = "현재 위치를 가져오지 못해 서울시청 주변을 보여줘요."
+        message = "현재 위치를 가져오지 못해 신림역 주변에 표시합니다."
     }
 }
 
@@ -49,9 +49,14 @@ struct BinMapView: View {
     @State private var needsRefresh = false
     @State private var searchText = ""
     @State private var selectedBin: NearbyBin?
-    @State private var panelCollapsed = false
+    @State private var panelCollapsed = true
+    @State private var centerOnNextLocation = false
+    @State private var viewportRefreshTask: Task<Void, Never>?
     @GestureState private var panelDragTranslation: CGFloat = 0
-    private let seoulCityHall = CLLocationCoordinate2D(latitude: 37.579, longitude: 126.973)
+    @State private var cameraCenter = CLLocationCoordinate2D(latitude: 37.484335, longitude: 126.92964)
+    @State private var viewport = MKCoordinateRegion(
+        center: CLLocationCoordinate2D(latitude: 37.484335, longitude: 126.92964),
+        latitudinalMeters: 1_200, longitudinalMeters: 1_200)
 
     private var panelHeight: CGFloat {
         min(300, max(76, (panelCollapsed ? 82 : 230) - panelDragTranslation))
@@ -60,11 +65,21 @@ struct BinMapView: View {
     var body: some View {
         GeometryReader { geometry in
             ZStack(alignment: .top) {
-                OpenStreetMapView(center: center, bins: filteredBins, selectedBin: $selectedBin)
+                BinMarkerMapView(center: cameraCenter, bins: filteredBins, selectedBin: $selectedBin) { region in
+                    viewport = region
+                    viewportRefreshTask?.cancel()
+                    viewportRefreshTask = Task {
+                        try? await Task.sleep(for: .milliseconds(350))
+                        guard !Task.isCancelled else { return }
+                        await refresh()
+                    }
+                }
                     .ignoresSafeArea()
-                LinearGradient(colors: [Color(red: 192/255, green: 251/255, blue: 62/255).opacity(0.45), .clear],
+                LinearGradient(colors: [Color(red: 192/255, green: 251/255, blue: 62/255).opacity(0.26), .clear],
                                startPoint: .top, endPoint: .bottom)
-                    .frame(height: 250).allowsHitTesting(false)
+                    .frame(height: 210)
+                    .ignoresSafeArea(edges: .top)
+                    .allowsHitTesting(false)
                 VStack(spacing: 12) {
                     HStack(spacing: 10) {
                         Image(systemName: "magnifyingglass").font(.system(size: 19))
@@ -84,10 +99,15 @@ struct BinMapView: View {
                         }
                         .padding(.horizontal, 24)
                     }
-                    Spacer()
+                }
+                .padding(.top, max(60, geometry.safeAreaInsets.top + 10))
+                VStack(spacing: 0) {
                     HStack {
                         Spacer()
-                        Button { location.start(); Task { await refresh() } } label: {
+                        Button {
+                            if let coordinate = location.coordinate { cameraCenter = coordinate }
+                            else { centerOnNextLocation = true; location.start() }
+                        } label: {
                             Image(systemName: "location").font(.system(size: 22))
                                 .frame(width: 48, height: 48)
                                 .background(.white, in: Circle())
@@ -99,17 +119,7 @@ struct BinMapView: View {
                     resultPanel
                     mapTabBar
                 }
-                .padding(.top, max(60, geometry.safeAreaInsets.top + 10))
-            }
-            .overlay(alignment: .bottomTrailing) {
-                Text("© OpenStreetMap contributors")
-                    .font(.system(size: 9, weight: .medium))
-                    .foregroundStyle(Color.black.opacity(0.72))
-                    .padding(.horizontal, 6).padding(.vertical, 4)
-                    .background(.regularMaterial, in: Capsule())
-                    .padding(.trailing, 8)
-                    .padding(.bottom, panelHeight + 104 + 5)
-                    .allowsHitTesting(false)
+                .frame(maxHeight: .infinity, alignment: .bottom)
             }
             .frame(width: geometry.size.width, height: geometry.size.height)
         }
@@ -119,9 +129,17 @@ struct BinMapView: View {
             location.start()
             await refresh()
         }
-        .onChange(of: location.coordinate?.latitude) { _, _ in Task { await refresh() } }
-        .onChange(of: location.coordinate?.longitude) { _, _ in Task { await refresh() } }
+        .onChange(of: location.coordinate?.latitude) { _, _ in
+            if centerOnNextLocation, let coordinate = location.coordinate {
+                centerOnNextLocation = false
+                cameraCenter = coordinate
+            }
+        }
         .onChange(of: selectedType) { _, _ in Task { await refresh() } }
+        .onChange(of: selectedBin?.id) { _, id in
+            if id != nil { panelCollapsed = false }
+        }
+        .onDisappear { viewportRefreshTask?.cancel() }
     }
 
     private var mapTabBar: some View {
@@ -184,18 +202,24 @@ struct BinMapView: View {
                         .font(.custom("Pretendard-Bold", size: 16))
                         .lineLimit(1)
                     Spacer(minLength: 4)
-                    Text("\(filteredBins.count)개")
+                    Text(loading ? "조회 중" : errorMessage != nil ? "조회 실패" : "\(filteredBins.count)개")
                         .font(.custom("Pretendard-Medium", size: 13)).foregroundStyle(.secondary)
                     Image(systemName: "chevron.up")
                         .font(.system(size: 12, weight: .semibold)).foregroundStyle(.secondary)
                 }
+                .contentShape(Rectangle())
+                .onTapGesture {
+                    withAnimation(.spring(response: 0.36, dampingFraction: 0.88)) {
+                        panelCollapsed = false
+                    }
+                }
             } else if let selectedBin {
-                Text(bins?.source == "local-estimate" ? "주소 기준 추정 위치" : "수거함 위치")
+                Text(locationTitle(for: selectedBin))
                     .font(.custom("Pretendard-Bold", size: 19))
                 Text(selectedBin.bin.address)
                     .font(.custom("Pretendard-Regular", size: 13)).foregroundStyle(.secondary)
-                if bins?.source == "local-estimate" {
-                    Text("실제 설치 지점은 확인되지 않았어요.")
+                if selectedBin.bin.coordinateKind != "actual_bin_location" {
+                    Text("표시된 점은 실제 수거함 위치로 확인되지 않았어요. 현장에서 주소와 주변 설명을 확인해 주세요.")
                         .font(.custom("Pretendard-Regular", size: 12)).foregroundStyle(.secondary)
                 }
                 if let latitude = selectedBin.bin.latitude, let longitude = selectedBin.bin.longitude {
@@ -204,20 +228,19 @@ struct BinMapView: View {
                         destination.name = selectedBin.bin.address
                         destination.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeWalking])
                     } label: {
-                        Label("길 찾기", systemImage: "location.north.fill")
+                        Label(selectedBin.bin.coordinateKind == "actual_bin_location" ? "길 찾기" : "기준 위치로 길 찾기", systemImage: "location.north.fill")
                             .font(.custom("Pretendard-SemiBold", size: 16))
                             .frame(maxWidth: .infinity).frame(height: 52)
                             .foregroundStyle(.white)
                             .background(Color(red: 31/255, green: 39/255, blue: 36/255), in: Capsule())
                     }
                     .buttonStyle(MapPressStyle())
-                    .disabled(bins?.source == "local-estimate")
                 }
             } else {
-                Text(bins?.source == "local-estimate" ? "주소 기준 위치 샘플" : "주변 수거함")
+                Text("주변 수거함")
                     .font(.custom("Pretendard-Bold", size: 19))
                 if loading { ProgressView("주변 수거함을 불러오는 중…") }
-                else if let errorMessage { Text(errorMessage).font(.custom("Pretendard-Regular", size: 13)).foregroundStyle(.red) }
+                else if let errorMessage { Text(errorMessage).font(.custom("Pretendard-Regular", size: 13)).foregroundStyle(.secondary) }
                 else { Text("표시된 핀을 눌러 위치를 확인하세요 · \(filteredBins.count)개")
                     .font(.custom("Pretendard-Regular", size: 13)).foregroundStyle(.secondary) }
                 if let message = location.message { Text(message).font(.caption).foregroundStyle(.secondary) }
@@ -254,14 +277,17 @@ struct BinMapView: View {
     }
 
     private func panelTitle(for bin: NearbyBin) -> String {
-        bins?.source == "local-estimate" ? "주소 기준 위치" : "주변 수거함"
+        locationTitle(for: bin)
     }
 
-    private var center: CLLocationCoordinate2D {
-        let point = location.coordinate ?? seoulCityHall
-        // The server currently supports Seoul and nearby coordinates only.
-        guard (37...38).contains(point.latitude), (126...128).contains(point.longitude) else { return seoulCityHall }
-        return point
+    private func locationTitle(for bin: NearbyBin) -> String {
+        switch bin.bin.coordinateKind {
+        case "actual_bin_location": return "확인된 수거함 위치"
+        case "bus_stop_proxy": return "버스정류소 기준 위치"
+        case "subway_exit_proxy": return "지하철 출구 기준 위치"
+        case "building_entrance_proxy": return "건물 출입구 기준 위치"
+        default: return "확인되지 않은 기준 위치"
+        }
     }
 
     @MainActor private func refresh() async {
@@ -276,70 +302,80 @@ struct BinMapView: View {
             }
         }
         do {
-            bins = try await EcoCheckAPI.shared.nearbyBins(
-                latitude: center.latitude, longitude: center.longitude, type: selectedType)
+            let south = max(37, viewport.center.latitude - viewport.span.latitudeDelta / 2)
+            let north = min(38, viewport.center.latitude + viewport.span.latitudeDelta / 2)
+            let west = max(126, viewport.center.longitude - viewport.span.longitudeDelta / 2)
+            let east = min(128, viewport.center.longitude + viewport.span.longitudeDelta / 2)
+            guard south < north, west < east else {
+                bins = nil
+                selectedBin = nil
+                errorMessage = "서울 지역에서 지도를 이동해 조회해 주세요."
+                return
+            }
+            bins = try await EcoCheckAPI.shared.binsInViewport(
+                south: south, west: west, north: north, east: east, type: selectedType)
+            if let selectedBin, !(bins?.items.contains(where: { $0.id == selectedBin.id }) ?? false) {
+                self.selectedBin = nil
+            }
         } catch {
-            bins = Self.offlineSample(type: selectedType, center: center)
-            errorMessage = nil
+            bins = nil
+            selectedBin = nil
+            panelCollapsed = false
+            errorMessage = "위치를 불러오지 못했어요. 서버 연결을 확인하고 다시 조회해 주세요."
         }
-        if selectedBin == nil { selectedBin = bins?.items.first }
-    }
-
-    private static func offlineSample(type: String, center: CLLocationCoordinate2D) -> NearbyBins {
-        let samples: [(String, String, Double, Double)] = [
-            ("seoul-202511-3", "자하문로4길 6", 37.5771689, 126.9726386),
-            ("seoul-202511-7", "효자로13길 45", 37.582559, 126.9729401)
-        ]
-        let items = type == "recycling" ? [] : samples.map { id, address, lat, lng in
-            NearbyBin(bin: .init(id: id, district: "종로구", address: "\(address) · 추정 위치",
-                                  wasteType: "general", latitude: lat, longitude: lng),
-                      distanceMeters: CLLocation(latitude: center.latitude, longitude: center.longitude)
-                        .distance(from: CLLocation(latitude: lat, longitude: lng)))
-        }
-        return NearbyBins(items: items, count: items.count, source: "local-estimate",
-                          sourceDate: "2025-11",
-                          notice: "2025년 서울시 자료의 주소 일치 추정 좌표 2개입니다. 실제 쓰레기통 위치가 아니므로 현장에서 확인하세요.")
     }
 }
 
-private struct OpenStreetMapView: UIViewRepresentable {
+private struct BinMarkerMapView: UIViewRepresentable {
     let center: CLLocationCoordinate2D
     let bins: [NearbyBin]
     @Binding var selectedBin: NearbyBin?
+    let onRegionChange: (MKCoordinateRegion) -> Void
 
     func makeCoordinator() -> Coordinator { Coordinator(self) }
 
     final class Coordinator: NSObject, MKMapViewDelegate {
-        var parent: OpenStreetMapView
+        var parent: BinMarkerMapView
         var annotations: [BinAnnotation] = []
         var lastRequestedCenter: CLLocationCoordinate2D?
-        init(_ parent: OpenStreetMapView) { self.parent = parent }
+        init(_ parent: BinMarkerMapView) { self.parent = parent }
         func mapView(_ mapView: MKMapView, didSelect view: MKAnnotationView) {
             guard let bin = (view.annotation as? BinAnnotation)?.bin else { return }
             parent.selectedBin = bin
         }
+        func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+            parent.onRegionChange(mapView.region)
+        }
         func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
+            if let cluster = annotation as? MKClusterAnnotation {
+                let view = MKMarkerAnnotationView(annotation: cluster, reuseIdentifier: "EcoBinCluster")
+                view.markerTintColor = UIColor(red: 31/255, green: 39/255, blue: 36/255, alpha: 1)
+                view.glyphText = "\(cluster.memberAnnotations.count)"
+                view.glyphTintColor = .white
+                view.titleVisibility = .hidden
+                view.subtitleVisibility = .hidden
+                return view
+            }
             guard annotation is BinAnnotation else { return nil }
             let view = MKMarkerAnnotationView(annotation: annotation, reuseIdentifier: "EcoBin")
             view.markerTintColor = UIColor(red: 192/255, green: 251/255, blue: 62/255, alpha: 1)
-            view.glyphImage = UIImage(systemName: "leaf.fill")
+            view.glyphImage = UIImage(systemName: "trash.fill")
             view.glyphTintColor = .black
+            view.titleVisibility = .hidden
+            view.subtitleVisibility = .hidden
+            view.clusteringIdentifier = "EcoBinCluster"
             return view
-        }
-        func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
-            guard let tiles = overlay as? MKTileOverlay else { return MKOverlayRenderer(overlay: overlay) }
-            return MKTileOverlayRenderer(tileOverlay: tiles)
         }
     }
 
     func makeUIView(context: Context) -> MKMapView {
         let map = MKMapView(frame: .zero)
         map.delegate = context.coordinator
-        map.mapType = .standard
+        let style = MKStandardMapConfiguration(emphasisStyle: .muted)
+        style.pointOfInterestFilter = MKPointOfInterestFilter(including: [.publicTransport])
+        map.preferredConfiguration = style
         map.setRegion(region, animated: false)
         context.coordinator.lastRequestedCenter = center
-        let tiles = OpenStreetMapTileOverlay()
-        map.addOverlay(tiles, level: .aboveLabels)
         return map
     }
 
@@ -364,32 +400,8 @@ private struct OpenStreetMapView: UIViewRepresentable {
 
     private var region: MKCoordinateRegion {
         MKCoordinateRegion(center: center,
-                          latitudinalMeters: 2_500,
-                          longitudinalMeters: 2_500)
-    }
-}
-
-private final class OpenStreetMapTileOverlay: MKTileOverlay {
-    init() {
-        super.init(urlTemplate: "https://tile.openstreetmap.org/{z}/{x}/{y}.png")
-        canReplaceMapContent = true
-    }
-
-    override func loadTile(at path: MKTileOverlayPath, result: @escaping (Data?, Error?) -> Void) {
-        let url = url(forTilePath: path)
-        var request = URLRequest(url: url)
-        request.cachePolicy = .useProtocolCachePolicy
-        request.setValue("EcoCheck-iOS/1.0 (+https://github.com/justcallmelightt/EcoCheck)",
-                         forHTTPHeaderField: "User-Agent")
-        URLSession.shared.dataTask(with: request) { data, response, error in
-            if let error { result(nil, error); return }
-            guard let response = response as? HTTPURLResponse,
-                  (200..<300).contains(response.statusCode), let data else {
-                result(nil, URLError(.badServerResponse))
-                return
-            }
-            result(data, nil)
-        }.resume()
+                          latitudinalMeters: 1_200,
+                          longitudinalMeters: 1_200)
     }
 }
 
