@@ -1,0 +1,328 @@
+{
+  "purpose": "Offline validation only; no operating or service DB changes",
+  "reference": {
+    "sourceUrl": "https://data.seoul.go.kr/dataList/OA-15067/A/1/datasetView.do",
+    "file": "seoul-bus-stops-20261102.xlsx",
+    "sha256": "0de717f98670070f9152bd89a024591e46ca908ab837c989c91440f8bb370420",
+    "rows": 11223,
+    "columns": [
+      "NODE_ID",
+      "ARS_ID",
+      "정류소명",
+      "X좌표",
+      "Y좌표",
+      "정류소타입"
+    ],
+    "uniqueArsCodes": 11223,
+    "duplicateArsCodes": 0,
+    "duplicateArsExamples": {},
+    "coordinateBounds": {
+      "minX": 126.7974938496,
+      "maxX": 127.181785,
+      "minY": 37.4305199435,
+      "maxY": 37.690177
+    },
+    "invalidCoordinateRows": [],
+    "invalidCoordinateRowCount": 0
+  },
+  "binSource": {
+    "file": "seoul-bins-202511.json",
+    "rows": 6849
+  },
+  "counts": {
+    "noExtractableArs": 4775,
+    "withExtractableArs": 2074,
+    "newCandidateForUnmatched": 1098,
+    "uniqueArsMatch": 2062,
+    "candidateForPreviouslyMatched": 964,
+    "arsNotInReference": 11,
+    "multipleArsInDetail": 1
+  },
+  "matchedDistinctArsCodes": 1267,
+  "examples": {
+    "uniqueArsMatch": [
+      {
+        "id": "seoul-202511-25",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "ars": [
+          "01009"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-26",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "ars": [
+          "01009"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-27",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "ars": [
+          "01009"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-28",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "ars": [
+          "01009"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-34",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "ars": [
+          "01012"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-35",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "ars": [
+          "01012"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-36",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "ars": [
+          "01012"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-37",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "ars": [
+          "01012"
+        ],
+        "oldHasCoordinate": false
+      }
+    ],
+    "arsNotInReference": [
+      {
+        "id": "seoul-202511-507",
+        "address": "청파동2가 90-2",
+        "detail": "숙대입구역,청파동주민센터버스정류장(13-129) 뚜레주르 앞",
+        "ars": [
+          "13129"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-886",
+        "address": "무학로 8-1",
+        "detail": "무학로 8-1 앞 버스정류장(04-598)",
+        "ars": [
+          "04598"
+        ],
+        "oldHasCoordinate": true
+      },
+      {
+        "id": "seoul-202511-3023",
+        "address": "대현동 60-11(신촌로)",
+        "detail": "신촌로 버스정류장(13-061)",
+        "ars": [
+          "13061"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-3693",
+        "address": "강서로307",
+        "detail": "명덕고등학교16-916",
+        "ars": [
+          "16916"
+        ],
+        "oldHasCoordinate": true
+      },
+      {
+        "id": "seoul-202511-4275",
+        "address": "(구)시흥동 1001-42",
+        "detail": "석수역 중앙차로 버스정류장 18-777(안양 방면)",
+        "ars": [
+          "18777"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-4276",
+        "address": "(구)시흥동 1001-42",
+        "detail": "석수역 중앙차로 버스정류장 18-777(안양 방면)",
+        "ars": [
+          "18777"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-4762",
+        "address": "여의대방로",
+        "detail": "22길 77(동작우체국, ID20-828)",
+        "ars": [
+          "20828"
+        ],
+        "oldHasCoordinate": false
+      },
+      {
+        "id": "seoul-202511-4763",
+        "address": "여의대방로",
+        "detail": "22길 77(동작우체국, ID20-828)",
+        "ars": [
+          "20828"
+        ],
+        "oldHasCoordinate": false
+      }
+    ],
+    "multipleArsInDetail": [
+      {
+        "id": "seoul-202511-531",
+        "address": "이촌동 399-1 서쪽 끝 횡단보도",
+        "detail": "이촌동두산위브아파트앞 버스정류장(03-215,03-733)",
+        "ars": [
+          "03215",
+          "03733"
+        ],
+        "oldHasCoordinate": false
+      }
+    ]
+  },
+  "distanceToExistingBuildingEntranceProxyMeters": {
+    "count": 964,
+    "median": 32.1,
+    "over50m": 330,
+    "over100m": 151,
+    "over500m": 21,
+    "smallest": [
+      {
+        "id": "seoul-202511-1797",
+        "meters": 1.2,
+        "ars": "09595",
+        "detail": "수유역3번출구 마을버스정류장(09-595)",
+        "stopName": "수유역"
+      },
+      {
+        "id": "seoul-202511-1798",
+        "meters": 1.2,
+        "ars": "09595",
+        "detail": "수유역3번출구 마을버스정류장(09-595)",
+        "stopName": "수유역"
+      },
+      {
+        "id": "seoul-202511-1220",
+        "meters": 2.2,
+        "ars": "06146",
+        "detail": "버스정류소 06-146",
+        "stopName": "전곡시장앞"
+      },
+      {
+        "id": "seoul-202511-1909",
+        "meters": 2.6,
+        "ars": "09994",
+        "detail": "창문여고앞 버스정류장(09-994)",
+        "stopName": "창문여고앞"
+      },
+      {
+        "id": "seoul-202511-3832",
+        "meters": 2.9,
+        "ars": "16182",
+        "detail": "서울신정초등학교버스정류장(16-182)",
+        "stopName": "서울신정초등학교"
+      },
+      {
+        "id": "seoul-202511-3048",
+        "meters": 3.0,
+        "ars": "13174",
+        "detail": "응암로 버스정류장(13-174)",
+        "stopName": "북가좌오거리"
+      },
+      {
+        "id": "seoul-202511-3989",
+        "meters": 3.1,
+        "ars": "16431",
+        "detail": "신방화사거리(16-431)",
+        "stopName": "신방화사거리"
+      },
+      {
+        "id": "seoul-202511-1218",
+        "meters": 3.3,
+        "ars": "06235",
+        "detail": "버스정류소 06-235",
+        "stopName": "장평초.장안삼성래미안2차아파트"
+      }
+    ],
+    "largest": [
+      {
+        "id": "seoul-202511-3878",
+        "meters": 905.5,
+        "ars": "16019",
+        "detail": "마곡역(중)(16-019)",
+        "stopName": "마곡역"
+      },
+      {
+        "id": "seoul-202511-3736",
+        "meters": 1026.9,
+        "ars": "16176",
+        "detail": "대일고등학교16-176",
+        "stopName": "대일고교.임광아파트.배광교회"
+      },
+      {
+        "id": "seoul-202511-3737",
+        "meters": 1026.9,
+        "ars": "16176",
+        "detail": "대일고등학교16-176",
+        "stopName": "대일고교.임광아파트.배광교회"
+      },
+      {
+        "id": "seoul-202511-6655",
+        "meters": 1608.5,
+        "ars": "24498",
+        "detail": "오륜사거리 버스정류장(24-498)",
+        "stopName": "파크데일아파트입구"
+      },
+      {
+        "id": "seoul-202511-6238",
+        "meters": 2994.4,
+        "ars": "23507",
+        "detail": "벤츠전시장앞버스정류장(23-507)",
+        "stopName": "영동고등학교.현대아파트"
+      },
+      {
+        "id": "seoul-202511-6239",
+        "meters": 2994.4,
+        "ars": "23507",
+        "detail": "벤츠전시장앞버스정류장(23-507)",
+        "stopName": "영동고등학교.현대아파트"
+      },
+      {
+        "id": "seoul-202511-880",
+        "meters": 3545.1,
+        "ars": "04759",
+        "detail": "성동노인종합복지관 앞(04-759)",
+        "stopName": "극동아파트4동"
+      },
+      {
+        "id": "seoul-202511-881",
+        "meters": 3545.1,
+        "ars": "04759",
+        "detail": "성동노인종합복지관 앞(04-759)",
+        "stopName": "극동아파트4동"
+      }
+    ]
+  },
+  "caveat": "Exact ARS code identifies a stop, not the physical bin. Name, district and conflicting-location checks must precede service promotion."
+}

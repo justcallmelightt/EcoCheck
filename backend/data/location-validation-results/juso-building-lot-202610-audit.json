@@ -1,0 +1,7034 @@
+{
+  "purpose": "Offline candidate audit, not approved service coordinates",
+  "buildingSource": "https://business.juso.go.kr/jst/jstAddressDownload?menu=7",
+  "buildingFile": "juso-building-202610-full.zip",
+  "buildingSha256": "85b830a39273c5ad713b48532d6077ec1e18a538d8e34dfca58e38e3d42c8e0e",
+  "entranceFile": "entrc_seoul.txt",
+  "entranceSha256": "2d14a4a6854c9d37df9caf0c940fc902be2fbc4189804b93c1a7fdac8db82a03",
+  "sourcePeriodDifference": "Building 2026-10 versus entrance coordinates 2026-09; bin source 2025-11",
+  "statistics": {
+    "buildingRows": 592909,
+    "relatedLotRows": 89720
+  },
+  "parsedLotBins": 1208,
+  "uniqueLotKeys": 715,
+  "categories": {
+    "lotNotInBuildingDB": 643,
+    "lotNotInBuildingDB:previouslyUnmatched": 643,
+    "multipleBuildingsOrCoordinates": 191,
+    "multipleBuildingsOrCoordinates:previouslyUnmatched": 191,
+    "uniqueBuildingEntranceProxyCandidate": 367,
+    "uniqueBuildingEntranceProxyCandidate:previouslyUnmatched": 367,
+    "buildingWithoutEntranceCoordinate": 7,
+    "buildingWithoutEntranceCoordinate:previouslyUnmatched": 7
+  },
+  "byBinStatus": {
+    "seoul-202511-25": "lotNotInBuildingDB",
+    "seoul-202511-26": "lotNotInBuildingDB",
+    "seoul-202511-27": "lotNotInBuildingDB",
+    "seoul-202511-28": "lotNotInBuildingDB",
+    "seoul-202511-183": "lotNotInBuildingDB",
+    "seoul-202511-184": "lotNotInBuildingDB",
+    "seoul-202511-267": "lotNotInBuildingDB",
+    "seoul-202511-34": "multipleBuildingsOrCoordinates",
+    "seoul-202511-35": "multipleBuildingsOrCoordinates",
+    "seoul-202511-36": "multipleBuildingsOrCoordinates",
+    "seoul-202511-37": "multipleBuildingsOrCoordinates",
+    "seoul-202511-185": "multipleBuildingsOrCoordinates",
+    "seoul-202511-186": "multipleBuildingsOrCoordinates",
+    "seoul-202511-268": "multipleBuildingsOrCoordinates",
+    "seoul-202511-38": "lotNotInBuildingDB",
+    "seoul-202511-39": "lotNotInBuildingDB",
+    "seoul-202511-187": "lotNotInBuildingDB",
+    "seoul-202511-188": "lotNotInBuildingDB",
+    "seoul-202511-269": "lotNotInBuildingDB",
+    "seoul-202511-40": "lotNotInBuildingDB",
+    "seoul-202511-41": "lotNotInBuildingDB",
+    "seoul-202511-42": "lotNotInBuildingDB",
+    "seoul-202511-43": "lotNotInBuildingDB",
+    "seoul-202511-189": "lotNotInBuildingDB",
+    "seoul-202511-190": "lotNotInBuildingDB",
+    "seoul-202511-270": "lotNotInBuildingDB",
+    "seoul-202511-57": "lotNotInBuildingDB",
+    "seoul-202511-58": "lotNotInBuildingDB",
+    "seoul-202511-59": "lotNotInBuildingDB",
+    "seoul-202511-60": "lotNotInBuildingDB",
+    "seoul-202511-191": "lotNotInBuildingDB",
+    "seoul-202511-192": "lotNotInBuildingDB",
+    "seoul-202511-271": "lotNotInBuildingDB",
+    "seoul-202511-76": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-77": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-276": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-88": "lotNotInBuildingDB",
+    "seoul-202511-89": "lotNotInBuildingDB",
+    "seoul-202511-108": "multipleBuildingsOrCoordinates",
+    "seoul-202511-109": "multipleBuildingsOrCoordinates",
+    "seoul-202511-211": "multipleBuildingsOrCoordinates",
+    "seoul-202511-212": "multipleBuildingsOrCoordinates",
+    "seoul-202511-213": "multipleBuildingsOrCoordinates",
+    "seoul-202511-214": "multipleBuildingsOrCoordinates",
+    "seoul-202511-112": "lotNotInBuildingDB",
+    "seoul-202511-113": "lotNotInBuildingDB",
+    "seoul-202511-116": "multipleBuildingsOrCoordinates",
+    "seoul-202511-117": "multipleBuildingsOrCoordinates",
+    "seoul-202511-118": "multipleBuildingsOrCoordinates",
+    "seoul-202511-119": "multipleBuildingsOrCoordinates",
+    "seoul-202511-201": "multipleBuildingsOrCoordinates",
+    "seoul-202511-202": "multipleBuildingsOrCoordinates",
+    "seoul-202511-120": "multipleBuildingsOrCoordinates",
+    "seoul-202511-121": "multipleBuildingsOrCoordinates",
+    "seoul-202511-219": "multipleBuildingsOrCoordinates",
+    "seoul-202511-220": "multipleBuildingsOrCoordinates",
+    "seoul-202511-233": "multipleBuildingsOrCoordinates",
+    "seoul-202511-234": "multipleBuildingsOrCoordinates",
+    "seoul-202511-122": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-123": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-150": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-151": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-152": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-153": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-241": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-242": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-245": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-246": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-132": "multipleBuildingsOrCoordinates",
+    "seoul-202511-133": "lotNotInBuildingDB",
+    "seoul-202511-143": "lotNotInBuildingDB",
+    "seoul-202511-144": "lotNotInBuildingDB",
+    "seoul-202511-147": "multipleBuildingsOrCoordinates",
+    "seoul-202511-243": "multipleBuildingsOrCoordinates",
+    "seoul-202511-244": "multipleBuildingsOrCoordinates",
+    "seoul-202511-148": "multipleBuildingsOrCoordinates",
+    "seoul-202511-193": "multipleBuildingsOrCoordinates",
+    "seoul-202511-194": "multipleBuildingsOrCoordinates",
+    "seoul-202511-272": "multipleBuildingsOrCoordinates",
+    "seoul-202511-149": "lotNotInBuildingDB",
+    "seoul-202511-195": "lotNotInBuildingDB",
+    "seoul-202511-196": "lotNotInBuildingDB",
+    "seoul-202511-273": "lotNotInBuildingDB",
+    "seoul-202511-154": "multipleBuildingsOrCoordinates",
+    "seoul-202511-155": "multipleBuildingsOrCoordinates",
+    "seoul-202511-156": "multipleBuildingsOrCoordinates",
+    "seoul-202511-157": "multipleBuildingsOrCoordinates",
+    "seoul-202511-239": "multipleBuildingsOrCoordinates",
+    "seoul-202511-240": "multipleBuildingsOrCoordinates",
+    "seoul-202511-181": "lotNotInBuildingDB",
+    "seoul-202511-182": "lotNotInBuildingDB",
+    "seoul-202511-281": "lotNotInBuildingDB",
+    "seoul-202511-282": "lotNotInBuildingDB",
+    "seoul-202511-283": "lotNotInBuildingDB",
+    "seoul-202511-284": "lotNotInBuildingDB",
+    "seoul-202511-289": "lotNotInBuildingDB",
+    "seoul-202511-290": "lotNotInBuildingDB",
+    "seoul-202511-291": "lotNotInBuildingDB",
+    "seoul-202511-292": "lotNotInBuildingDB",
+    "seoul-202511-323": "lotNotInBuildingDB",
+    "seoul-202511-324": "lotNotInBuildingDB",
+    "seoul-202511-295": "lotNotInBuildingDB",
+    "seoul-202511-296": "lotNotInBuildingDB",
+    "seoul-202511-353": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-354": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-494": "multipleBuildingsOrCoordinates",
+    "seoul-202511-495": "multipleBuildingsOrCoordinates",
+    "seoul-202511-496": "lotNotInBuildingDB",
+    "seoul-202511-497": "lotNotInBuildingDB",
+    "seoul-202511-498": "multipleBuildingsOrCoordinates",
+    "seoul-202511-499": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-500": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-501": "lotNotInBuildingDB",
+    "seoul-202511-502": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-503": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-504": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-505": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-506": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-507": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-508": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-509": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-510": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-511": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-512": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-513": "multipleBuildingsOrCoordinates",
+    "seoul-202511-514": "multipleBuildingsOrCoordinates",
+    "seoul-202511-515": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-516": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-517": "lotNotInBuildingDB",
+    "seoul-202511-518": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-519": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-520": "multipleBuildingsOrCoordinates",
+    "seoul-202511-521": "multipleBuildingsOrCoordinates",
+    "seoul-202511-522": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-523": "lotNotInBuildingDB",
+    "seoul-202511-722": "lotNotInBuildingDB",
+    "seoul-202511-524": "lotNotInBuildingDB",
+    "seoul-202511-525": "lotNotInBuildingDB",
+    "seoul-202511-526": "multipleBuildingsOrCoordinates",
+    "seoul-202511-527": "multipleBuildingsOrCoordinates",
+    "seoul-202511-528": "multipleBuildingsOrCoordinates",
+    "seoul-202511-529": "multipleBuildingsOrCoordinates",
+    "seoul-202511-530": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-531": "multipleBuildingsOrCoordinates",
+    "seoul-202511-532": "multipleBuildingsOrCoordinates",
+    "seoul-202511-533": "multipleBuildingsOrCoordinates",
+    "seoul-202511-534": "lotNotInBuildingDB",
+    "seoul-202511-535": "lotNotInBuildingDB",
+    "seoul-202511-536": "lotNotInBuildingDB",
+    "seoul-202511-537": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-538": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-539": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-540": "lotNotInBuildingDB",
+    "seoul-202511-541": "lotNotInBuildingDB",
+    "seoul-202511-542": "multipleBuildingsOrCoordinates",
+    "seoul-202511-543": "lotNotInBuildingDB",
+    "seoul-202511-544": "lotNotInBuildingDB",
+    "seoul-202511-545": "multipleBuildingsOrCoordinates",
+    "seoul-202511-546": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-547": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-548": "multipleBuildingsOrCoordinates",
+    "seoul-202511-549": "lotNotInBuildingDB",
+    "seoul-202511-550": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-551": "lotNotInBuildingDB",
+    "seoul-202511-552": "lotNotInBuildingDB",
+    "seoul-202511-553": "lotNotInBuildingDB",
+    "seoul-202511-554": "lotNotInBuildingDB",
+    "seoul-202511-744": "lotNotInBuildingDB",
+    "seoul-202511-555": "lotNotInBuildingDB",
+    "seoul-202511-556": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-557": "lotNotInBuildingDB",
+    "seoul-202511-605": "lotNotInBuildingDB",
+    "seoul-202511-760": "lotNotInBuildingDB",
+    "seoul-202511-558": "lotNotInBuildingDB",
+    "seoul-202511-559": "lotNotInBuildingDB",
+    "seoul-202511-560": "multipleBuildingsOrCoordinates",
+    "seoul-202511-561": "multipleBuildingsOrCoordinates",
+    "seoul-202511-562": "lotNotInBuildingDB",
+    "seoul-202511-563": "lotNotInBuildingDB",
+    "seoul-202511-564": "lotNotInBuildingDB",
+    "seoul-202511-565": "lotNotInBuildingDB",
+    "seoul-202511-566": "lotNotInBuildingDB",
+    "seoul-202511-567": "lotNotInBuildingDB",
+    "seoul-202511-568": "lotNotInBuildingDB",
+    "seoul-202511-569": "lotNotInBuildingDB",
+    "seoul-202511-570": "lotNotInBuildingDB",
+    "seoul-202511-571": "multipleBuildingsOrCoordinates",
+    "seoul-202511-572": "lotNotInBuildingDB",
+    "seoul-202511-573": "multipleBuildingsOrCoordinates",
+    "seoul-202511-574": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-575": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-576": "lotNotInBuildingDB",
+    "seoul-202511-577": "multipleBuildingsOrCoordinates",
+    "seoul-202511-578": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-579": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-580": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-581": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-582": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-583": "lotNotInBuildingDB",
+    "seoul-202511-584": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-585": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-586": "lotNotInBuildingDB",
+    "seoul-202511-587": "lotNotInBuildingDB",
+    "seoul-202511-588": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-589": "lotNotInBuildingDB",
+    "seoul-202511-590": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-591": "lotNotInBuildingDB",
+    "seoul-202511-592": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-593": "lotNotInBuildingDB",
+    "seoul-202511-607": "lotNotInBuildingDB",
+    "seoul-202511-594": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-595": "lotNotInBuildingDB",
+    "seoul-202511-596": "multipleBuildingsOrCoordinates",
+    "seoul-202511-597": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-598": "lotNotInBuildingDB",
+    "seoul-202511-599": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-600": "multipleBuildingsOrCoordinates",
+    "seoul-202511-601": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-602": "lotNotInBuildingDB",
+    "seoul-202511-612": "lotNotInBuildingDB",
+    "seoul-202511-603": "lotNotInBuildingDB",
+    "seoul-202511-604": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-606": "multipleBuildingsOrCoordinates",
+    "seoul-202511-608": "lotNotInBuildingDB",
+    "seoul-202511-609": "multipleBuildingsOrCoordinates",
+    "seoul-202511-610": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-613": "lotNotInBuildingDB",
+    "seoul-202511-614": "lotNotInBuildingDB",
+    "seoul-202511-785": "lotNotInBuildingDB",
+    "seoul-202511-786": "lotNotInBuildingDB",
+    "seoul-202511-615": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-616": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-787": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-788": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-617": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-618": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-789": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-790": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-619": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-620": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-791": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-792": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-621": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-622": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-793": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-794": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-623": "multipleBuildingsOrCoordinates",
+    "seoul-202511-624": "multipleBuildingsOrCoordinates",
+    "seoul-202511-795": "multipleBuildingsOrCoordinates",
+    "seoul-202511-796": "multipleBuildingsOrCoordinates",
+    "seoul-202511-625": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-626": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-797": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-798": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-627": "multipleBuildingsOrCoordinates",
+    "seoul-202511-628": "multipleBuildingsOrCoordinates",
+    "seoul-202511-799": "multipleBuildingsOrCoordinates",
+    "seoul-202511-800": "multipleBuildingsOrCoordinates",
+    "seoul-202511-629": "multipleBuildingsOrCoordinates",
+    "seoul-202511-630": "multipleBuildingsOrCoordinates",
+    "seoul-202511-631": "multipleBuildingsOrCoordinates",
+    "seoul-202511-632": "multipleBuildingsOrCoordinates",
+    "seoul-202511-801": "multipleBuildingsOrCoordinates",
+    "seoul-202511-802": "multipleBuildingsOrCoordinates",
+    "seoul-202511-633": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-634": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-803": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-804": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-635": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-636": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-807": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-808": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-637": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-638": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-639": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-640": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-641": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-642": "multipleBuildingsOrCoordinates",
+    "seoul-202511-749": "multipleBuildingsOrCoordinates",
+    "seoul-202511-643": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-644": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-645": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-646": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-647": "multipleBuildingsOrCoordinates",
+    "seoul-202511-648": "multipleBuildingsOrCoordinates",
+    "seoul-202511-649": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-650": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-651": "multipleBuildingsOrCoordinates",
+    "seoul-202511-652": "multipleBuildingsOrCoordinates",
+    "seoul-202511-653": "lotNotInBuildingDB",
+    "seoul-202511-654": "lotNotInBuildingDB",
+    "seoul-202511-655": "lotNotInBuildingDB",
+    "seoul-202511-656": "lotNotInBuildingDB",
+    "seoul-202511-657": "lotNotInBuildingDB",
+    "seoul-202511-658": "lotNotInBuildingDB",
+    "seoul-202511-659": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-660": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-661": "lotNotInBuildingDB",
+    "seoul-202511-662": "lotNotInBuildingDB",
+    "seoul-202511-663": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-664": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-665": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-666": "lotNotInBuildingDB",
+    "seoul-202511-667": "lotNotInBuildingDB",
+    "seoul-202511-668": "lotNotInBuildingDB",
+    "seoul-202511-669": "lotNotInBuildingDB",
+    "seoul-202511-670": "lotNotInBuildingDB",
+    "seoul-202511-671": "lotNotInBuildingDB",
+    "seoul-202511-672": "lotNotInBuildingDB",
+    "seoul-202511-673": "lotNotInBuildingDB",
+    "seoul-202511-674": "lotNotInBuildingDB",
+    "seoul-202511-675": "lotNotInBuildingDB",
+    "seoul-202511-676": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-677": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-678": "lotNotInBuildingDB",
+    "seoul-202511-679": "lotNotInBuildingDB",
+    "seoul-202511-779": "lotNotInBuildingDB",
+    "seoul-202511-780": "lotNotInBuildingDB",
+    "seoul-202511-680": "lotNotInBuildingDB",
+    "seoul-202511-681": "lotNotInBuildingDB",
+    "seoul-202511-682": "lotNotInBuildingDB",
+    "seoul-202511-683": "lotNotInBuildingDB",
+    "seoul-202511-781": "lotNotInBuildingDB",
+    "seoul-202511-782": "lotNotInBuildingDB",
+    "seoul-202511-684": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-685": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-783": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-784": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-686": "multipleBuildingsOrCoordinates",
+    "seoul-202511-687": "multipleBuildingsOrCoordinates",
+    "seoul-202511-688": "lotNotInBuildingDB",
+    "seoul-202511-689": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-775": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-776": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-690": "lotNotInBuildingDB",
+    "seoul-202511-691": "lotNotInBuildingDB",
+    "seoul-202511-692": "multipleBuildingsOrCoordinates",
+    "seoul-202511-693": "lotNotInBuildingDB",
+    "seoul-202511-694": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-695": "multipleBuildingsOrCoordinates",
+    "seoul-202511-696": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-697": "multipleBuildingsOrCoordinates",
+    "seoul-202511-698": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-699": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-700": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-701": "lotNotInBuildingDB",
+    "seoul-202511-702": "lotNotInBuildingDB",
+    "seoul-202511-703": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-704": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-705": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-706": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-707": "lotNotInBuildingDB",
+    "seoul-202511-708": "lotNotInBuildingDB",
+    "seoul-202511-709": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-710": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-711": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-712": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-713": "lotNotInBuildingDB",
+    "seoul-202511-714": "lotNotInBuildingDB",
+    "seoul-202511-715": "lotNotInBuildingDB",
+    "seoul-202511-716": "lotNotInBuildingDB",
+    "seoul-202511-717": "lotNotInBuildingDB",
+    "seoul-202511-718": "lotNotInBuildingDB",
+    "seoul-202511-719": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-720": "lotNotInBuildingDB",
+    "seoul-202511-721": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-723": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-724": "lotNotInBuildingDB",
+    "seoul-202511-725": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-726": "lotNotInBuildingDB",
+    "seoul-202511-727": "lotNotInBuildingDB",
+    "seoul-202511-728": "lotNotInBuildingDB",
+    "seoul-202511-729": "lotNotInBuildingDB",
+    "seoul-202511-730": "lotNotInBuildingDB",
+    "seoul-202511-758": "lotNotInBuildingDB",
+    "seoul-202511-731": "multipleBuildingsOrCoordinates",
+    "seoul-202511-732": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-733": "lotNotInBuildingDB",
+    "seoul-202511-734": "multipleBuildingsOrCoordinates",
+    "seoul-202511-735": "lotNotInBuildingDB",
+    "seoul-202511-736": "lotNotInBuildingDB",
+    "seoul-202511-737": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-738": "lotNotInBuildingDB",
+    "seoul-202511-739": "lotNotInBuildingDB",
+    "seoul-202511-740": "lotNotInBuildingDB",
+    "seoul-202511-741": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-742": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-743": "lotNotInBuildingDB",
+    "seoul-202511-745": "lotNotInBuildingDB",
+    "seoul-202511-746": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-747": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-809": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-810": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-748": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-811": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-750": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-751": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-752": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-753": "multipleBuildingsOrCoordinates",
+    "seoul-202511-754": "lotNotInBuildingDB",
+    "seoul-202511-755": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-756": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-805": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-806": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-757": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-759": "multipleBuildingsOrCoordinates",
+    "seoul-202511-761": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-762": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-763": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-764": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-765": "lotNotInBuildingDB",
+    "seoul-202511-766": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-767": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-768": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-769": "multipleBuildingsOrCoordinates",
+    "seoul-202511-770": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-771": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-772": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-773": "lotNotInBuildingDB",
+    "seoul-202511-774": "lotNotInBuildingDB",
+    "seoul-202511-777": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-778": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-843": "lotNotInBuildingDB",
+    "seoul-202511-855": "lotNotInBuildingDB",
+    "seoul-202511-856": "lotNotInBuildingDB",
+    "seoul-202511-860": "lotNotInBuildingDB",
+    "seoul-202511-873": "lotNotInBuildingDB",
+    "seoul-202511-879": "lotNotInBuildingDB",
+    "seoul-202511-897": "multipleBuildingsOrCoordinates",
+    "seoul-202511-913": "lotNotInBuildingDB",
+    "seoul-202511-914": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-915": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-917": "lotNotInBuildingDB",
+    "seoul-202511-918": "lotNotInBuildingDB",
+    "seoul-202511-919": "lotNotInBuildingDB",
+    "seoul-202511-920": "lotNotInBuildingDB",
+    "seoul-202511-929": "multipleBuildingsOrCoordinates",
+    "seoul-202511-931": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-953": "lotNotInBuildingDB",
+    "seoul-202511-954": "lotNotInBuildingDB",
+    "seoul-202511-1230": "lotNotInBuildingDB",
+    "seoul-202511-1236": "lotNotInBuildingDB",
+    "seoul-202511-1261": "lotNotInBuildingDB",
+    "seoul-202511-1279": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1318": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1321": "lotNotInBuildingDB",
+    "seoul-202511-1335": "lotNotInBuildingDB",
+    "seoul-202511-1404": "lotNotInBuildingDB",
+    "seoul-202511-1450": "lotNotInBuildingDB",
+    "seoul-202511-1451": "lotNotInBuildingDB",
+    "seoul-202511-1341": "lotNotInBuildingDB",
+    "seoul-202511-1344": "lotNotInBuildingDB",
+    "seoul-202511-1345": "lotNotInBuildingDB",
+    "seoul-202511-1438": "lotNotInBuildingDB",
+    "seoul-202511-1439": "lotNotInBuildingDB",
+    "seoul-202511-1343": "lotNotInBuildingDB",
+    "seoul-202511-1349": "lotNotInBuildingDB",
+    "seoul-202511-1350": "lotNotInBuildingDB",
+    "seoul-202511-1353": "lotNotInBuildingDB",
+    "seoul-202511-1385": "lotNotInBuildingDB",
+    "seoul-202511-1386": "lotNotInBuildingDB",
+    "seoul-202511-1387": "lotNotInBuildingDB",
+    "seoul-202511-1388": "lotNotInBuildingDB",
+    "seoul-202511-1432": "lotNotInBuildingDB",
+    "seoul-202511-1433": "lotNotInBuildingDB",
+    "seoul-202511-1434": "lotNotInBuildingDB",
+    "seoul-202511-1435": "lotNotInBuildingDB",
+    "seoul-202511-1373": "lotNotInBuildingDB",
+    "seoul-202511-1397": "lotNotInBuildingDB",
+    "seoul-202511-1398": "lotNotInBuildingDB",
+    "seoul-202511-1436": "lotNotInBuildingDB",
+    "seoul-202511-1437": "lotNotInBuildingDB",
+    "seoul-202511-1405": "lotNotInBuildingDB",
+    "seoul-202511-1407": "lotNotInBuildingDB",
+    "seoul-202511-1408": "lotNotInBuildingDB",
+    "seoul-202511-1409": "lotNotInBuildingDB",
+    "seoul-202511-1413": "lotNotInBuildingDB",
+    "seoul-202511-1414": "lotNotInBuildingDB",
+    "seoul-202511-1416": "lotNotInBuildingDB",
+    "seoul-202511-1418": "lotNotInBuildingDB",
+    "seoul-202511-1420": "lotNotInBuildingDB",
+    "seoul-202511-1452": "lotNotInBuildingDB",
+    "seoul-202511-1453": "lotNotInBuildingDB",
+    "seoul-202511-1454": "lotNotInBuildingDB",
+    "seoul-202511-1458": "lotNotInBuildingDB",
+    "seoul-202511-1455": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1456": "lotNotInBuildingDB",
+    "seoul-202511-1457": "lotNotInBuildingDB",
+    "seoul-202511-1459": "lotNotInBuildingDB",
+    "seoul-202511-1460": "lotNotInBuildingDB",
+    "seoul-202511-1461": "lotNotInBuildingDB",
+    "seoul-202511-1462": "lotNotInBuildingDB",
+    "seoul-202511-1463": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1464": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1465": "lotNotInBuildingDB",
+    "seoul-202511-1466": "lotNotInBuildingDB",
+    "seoul-202511-1467": "lotNotInBuildingDB",
+    "seoul-202511-1468": "lotNotInBuildingDB",
+    "seoul-202511-1469": "lotNotInBuildingDB",
+    "seoul-202511-1470": "lotNotInBuildingDB",
+    "seoul-202511-1471": "lotNotInBuildingDB",
+    "seoul-202511-1472": "lotNotInBuildingDB",
+    "seoul-202511-1473": "lotNotInBuildingDB",
+    "seoul-202511-1474": "lotNotInBuildingDB",
+    "seoul-202511-1475": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1476": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1477": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1478": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1479": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1480": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1481": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1482": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1483": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1484": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1485": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1486": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1487": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1488": "lotNotInBuildingDB",
+    "seoul-202511-1489": "lotNotInBuildingDB",
+    "seoul-202511-1490": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1491": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1492": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1493": "lotNotInBuildingDB",
+    "seoul-202511-1494": "lotNotInBuildingDB",
+    "seoul-202511-1495": "lotNotInBuildingDB",
+    "seoul-202511-1496": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1497": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1498": "lotNotInBuildingDB",
+    "seoul-202511-1499": "lotNotInBuildingDB",
+    "seoul-202511-1500": "lotNotInBuildingDB",
+    "seoul-202511-1501": "lotNotInBuildingDB",
+    "seoul-202511-1502": "lotNotInBuildingDB",
+    "seoul-202511-1503": "lotNotInBuildingDB",
+    "seoul-202511-1504": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1506": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1507": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1508": "lotNotInBuildingDB",
+    "seoul-202511-1509": "lotNotInBuildingDB",
+    "seoul-202511-1510": "lotNotInBuildingDB",
+    "seoul-202511-1511": "lotNotInBuildingDB",
+    "seoul-202511-1512": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1513": "lotNotInBuildingDB",
+    "seoul-202511-1514": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1515": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1516": "lotNotInBuildingDB",
+    "seoul-202511-1517": "lotNotInBuildingDB",
+    "seoul-202511-1518": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1519": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1520": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1521": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1522": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1523": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1524": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1525": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1526": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1527": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1528": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1529": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1530": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1531": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1532": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1533": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1534": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1535": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1536": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1537": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1538": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1539": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1540": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1603": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1541": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1542": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1543": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1544": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1645": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1545": "lotNotInBuildingDB",
+    "seoul-202511-1546": "lotNotInBuildingDB",
+    "seoul-202511-1547": "lotNotInBuildingDB",
+    "seoul-202511-1548": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1549": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1550": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1551": "lotNotInBuildingDB",
+    "seoul-202511-1552": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1553": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1554": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1555": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1556": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1557": "lotNotInBuildingDB",
+    "seoul-202511-1558": "lotNotInBuildingDB",
+    "seoul-202511-1559": "lotNotInBuildingDB",
+    "seoul-202511-1560": "lotNotInBuildingDB",
+    "seoul-202511-1561": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1562": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1563": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1564": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1565": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1566": "lotNotInBuildingDB",
+    "seoul-202511-1567": "lotNotInBuildingDB",
+    "seoul-202511-1568": "lotNotInBuildingDB",
+    "seoul-202511-1569": "lotNotInBuildingDB",
+    "seoul-202511-1570": "lotNotInBuildingDB",
+    "seoul-202511-1571": "lotNotInBuildingDB",
+    "seoul-202511-1572": "lotNotInBuildingDB",
+    "seoul-202511-1573": "lotNotInBuildingDB",
+    "seoul-202511-1574": "lotNotInBuildingDB",
+    "seoul-202511-1575": "lotNotInBuildingDB",
+    "seoul-202511-1576": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1577": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1578": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1579": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1580": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1581": "lotNotInBuildingDB",
+    "seoul-202511-1582": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1583": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1584": "lotNotInBuildingDB",
+    "seoul-202511-1585": "lotNotInBuildingDB",
+    "seoul-202511-1586": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1587": "lotNotInBuildingDB",
+    "seoul-202511-1588": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1589": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1590": "lotNotInBuildingDB",
+    "seoul-202511-1591": "lotNotInBuildingDB",
+    "seoul-202511-1592": "lotNotInBuildingDB",
+    "seoul-202511-1593": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1594": "lotNotInBuildingDB",
+    "seoul-202511-1595": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1596": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1597": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1598": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1620": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1621": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1599": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1600": "lotNotInBuildingDB",
+    "seoul-202511-1601": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1602": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1604": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1605": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1606": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1607": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1608": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1609": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1610": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1611": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1612": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1613": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1614": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1615": "lotNotInBuildingDB",
+    "seoul-202511-1616": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1617": "lotNotInBuildingDB",
+    "seoul-202511-1618": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1619": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1622": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1623": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1624": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1625": "lotNotInBuildingDB",
+    "seoul-202511-1626": "lotNotInBuildingDB",
+    "seoul-202511-1627": "lotNotInBuildingDB",
+    "seoul-202511-1628": "lotNotInBuildingDB",
+    "seoul-202511-1629": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1630": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1631": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1632": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1633": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1634": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1635": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1636": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1637": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1638": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1639": "lotNotInBuildingDB",
+    "seoul-202511-1640": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1641": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1642": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1643": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1644": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1647": "lotNotInBuildingDB",
+    "seoul-202511-1648": "lotNotInBuildingDB",
+    "seoul-202511-1669": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-1684": "lotNotInBuildingDB",
+    "seoul-202511-1691": "lotNotInBuildingDB",
+    "seoul-202511-1707": "lotNotInBuildingDB",
+    "seoul-202511-1708": "lotNotInBuildingDB",
+    "seoul-202511-1795": "lotNotInBuildingDB",
+    "seoul-202511-1942": "lotNotInBuildingDB",
+    "seoul-202511-1943": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1944": "lotNotInBuildingDB",
+    "seoul-202511-1945": "lotNotInBuildingDB",
+    "seoul-202511-1946": "lotNotInBuildingDB",
+    "seoul-202511-1947": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1948": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1949": "multipleBuildingsOrCoordinates",
+    "seoul-202511-1985": "lotNotInBuildingDB",
+    "seoul-202511-1995": "lotNotInBuildingDB",
+    "seoul-202511-2209": "lotNotInBuildingDB",
+    "seoul-202511-2012": "lotNotInBuildingDB",
+    "seoul-202511-2013": "lotNotInBuildingDB",
+    "seoul-202511-2014": "lotNotInBuildingDB",
+    "seoul-202511-2015": "lotNotInBuildingDB",
+    "seoul-202511-2048": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2079": "lotNotInBuildingDB",
+    "seoul-202511-2097": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2098": "lotNotInBuildingDB",
+    "seoul-202511-2124": "multipleBuildingsOrCoordinates",
+    "seoul-202511-2125": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2126": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2127": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2128": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2129": "lotNotInBuildingDB",
+    "seoul-202511-2130": "lotNotInBuildingDB",
+    "seoul-202511-2152": "lotNotInBuildingDB",
+    "seoul-202511-2193": "lotNotInBuildingDB",
+    "seoul-202511-2194": "lotNotInBuildingDB",
+    "seoul-202511-2195": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2196": "lotNotInBuildingDB",
+    "seoul-202511-2200": "lotNotInBuildingDB",
+    "seoul-202511-2201": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2202": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2203": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2205": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2204": "multipleBuildingsOrCoordinates",
+    "seoul-202511-2206": "multipleBuildingsOrCoordinates",
+    "seoul-202511-2210": "lotNotInBuildingDB",
+    "seoul-202511-2211": "lotNotInBuildingDB",
+    "seoul-202511-2212": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2213": "lotNotInBuildingDB",
+    "seoul-202511-2227": "lotNotInBuildingDB",
+    "seoul-202511-2262": "lotNotInBuildingDB",
+    "seoul-202511-2725": "lotNotInBuildingDB",
+    "seoul-202511-2726": "lotNotInBuildingDB",
+    "seoul-202511-2727": "lotNotInBuildingDB",
+    "seoul-202511-2728": "lotNotInBuildingDB",
+    "seoul-202511-2791": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-2792": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-2798": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-2872": "lotNotInBuildingDB",
+    "seoul-202511-2943": "lotNotInBuildingDB",
+    "seoul-202511-2966": "lotNotInBuildingDB",
+    "seoul-202511-2969": "lotNotInBuildingDB",
+    "seoul-202511-2983": "lotNotInBuildingDB",
+    "seoul-202511-2995": "lotNotInBuildingDB",
+    "seoul-202511-3001": "lotNotInBuildingDB",
+    "seoul-202511-3002": "lotNotInBuildingDB",
+    "seoul-202511-3003": "lotNotInBuildingDB",
+    "seoul-202511-3004": "lotNotInBuildingDB",
+    "seoul-202511-3007": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3008": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3009": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3010": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3011": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3104": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3105": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3115": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3014": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3015": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3022": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3023": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3024": "lotNotInBuildingDB",
+    "seoul-202511-3221": "lotNotInBuildingDB",
+    "seoul-202511-3025": "lotNotInBuildingDB",
+    "seoul-202511-3026": "lotNotInBuildingDB",
+    "seoul-202511-3027": "lotNotInBuildingDB",
+    "seoul-202511-3028": "lotNotInBuildingDB",
+    "seoul-202511-3029": "lotNotInBuildingDB",
+    "seoul-202511-3158": "lotNotInBuildingDB",
+    "seoul-202511-3032": "lotNotInBuildingDB",
+    "seoul-202511-3033": "lotNotInBuildingDB",
+    "seoul-202511-3035": "lotNotInBuildingDB",
+    "seoul-202511-3036": "lotNotInBuildingDB",
+    "seoul-202511-3043": "lotNotInBuildingDB",
+    "seoul-202511-3044": "lotNotInBuildingDB",
+    "seoul-202511-3045": "lotNotInBuildingDB",
+    "seoul-202511-3047": "lotNotInBuildingDB",
+    "seoul-202511-3053": "lotNotInBuildingDB",
+    "seoul-202511-3055": "lotNotInBuildingDB",
+    "seoul-202511-3059": "lotNotInBuildingDB",
+    "seoul-202511-3060": "lotNotInBuildingDB",
+    "seoul-202511-3061": "lotNotInBuildingDB",
+    "seoul-202511-3062": "lotNotInBuildingDB",
+    "seoul-202511-3063": "lotNotInBuildingDB",
+    "seoul-202511-3148": "lotNotInBuildingDB",
+    "seoul-202511-3149": "lotNotInBuildingDB",
+    "seoul-202511-3064": "lotNotInBuildingDB",
+    "seoul-202511-3065": "lotNotInBuildingDB",
+    "seoul-202511-3074": "lotNotInBuildingDB",
+    "seoul-202511-3150": "lotNotInBuildingDB",
+    "seoul-202511-3151": "lotNotInBuildingDB",
+    "seoul-202511-3066": "lotNotInBuildingDB",
+    "seoul-202511-3067": "lotNotInBuildingDB",
+    "seoul-202511-3152": "lotNotInBuildingDB",
+    "seoul-202511-3153": "lotNotInBuildingDB",
+    "seoul-202511-3068": "lotNotInBuildingDB",
+    "seoul-202511-3082": "lotNotInBuildingDB",
+    "seoul-202511-3083": "lotNotInBuildingDB",
+    "seoul-202511-3084": "lotNotInBuildingDB",
+    "seoul-202511-3085": "lotNotInBuildingDB",
+    "seoul-202511-3086": "lotNotInBuildingDB",
+    "seoul-202511-3087": "lotNotInBuildingDB",
+    "seoul-202511-3088": "lotNotInBuildingDB",
+    "seoul-202511-3127": "lotNotInBuildingDB",
+    "seoul-202511-3128": "lotNotInBuildingDB",
+    "seoul-202511-3192": "lotNotInBuildingDB",
+    "seoul-202511-3193": "lotNotInBuildingDB",
+    "seoul-202511-3129": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3131": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3194": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3195": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3196": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3197": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3130": "lotNotInBuildingDB",
+    "seoul-202511-3198": "lotNotInBuildingDB",
+    "seoul-202511-3132": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3133": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3199": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3200": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3134": "lotNotInBuildingDB",
+    "seoul-202511-3201": "lotNotInBuildingDB",
+    "seoul-202511-3135": "lotNotInBuildingDB",
+    "seoul-202511-3202": "lotNotInBuildingDB",
+    "seoul-202511-3136": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3203": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3137": "lotNotInBuildingDB",
+    "seoul-202511-3204": "lotNotInBuildingDB",
+    "seoul-202511-3138": "lotNotInBuildingDB",
+    "seoul-202511-3205": "lotNotInBuildingDB",
+    "seoul-202511-3139": "lotNotInBuildingDB",
+    "seoul-202511-3206": "lotNotInBuildingDB",
+    "seoul-202511-3140": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3142": "lotNotInBuildingDB",
+    "seoul-202511-3214": "lotNotInBuildingDB",
+    "seoul-202511-3143": "lotNotInBuildingDB",
+    "seoul-202511-3218": "lotNotInBuildingDB",
+    "seoul-202511-3144": "lotNotInBuildingDB",
+    "seoul-202511-3215": "lotNotInBuildingDB",
+    "seoul-202511-3145": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3146": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3147": "lotNotInBuildingDB",
+    "seoul-202511-3217": "lotNotInBuildingDB",
+    "seoul-202511-3154": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3220": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3155": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3156": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3157": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3159": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3160": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3161": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3162": "lotNotInBuildingDB",
+    "seoul-202511-3164": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3209": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3165": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3168": "lotNotInBuildingDB",
+    "seoul-202511-3187": "lotNotInBuildingDB",
+    "seoul-202511-3207": "lotNotInBuildingDB",
+    "seoul-202511-3208": "lotNotInBuildingDB",
+    "seoul-202511-3210": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3211": "lotNotInBuildingDB",
+    "seoul-202511-3212": "lotNotInBuildingDB",
+    "seoul-202511-3222": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3223": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3224": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3225": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3226": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3227": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3230": "lotNotInBuildingDB",
+    "seoul-202511-3231": "lotNotInBuildingDB",
+    "seoul-202511-3232": "lotNotInBuildingDB",
+    "seoul-202511-3235": "lotNotInBuildingDB",
+    "seoul-202511-3239": "lotNotInBuildingDB",
+    "seoul-202511-3244": "lotNotInBuildingDB",
+    "seoul-202511-3292": "lotNotInBuildingDB",
+    "seoul-202511-3326": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3360": "lotNotInBuildingDB",
+    "seoul-202511-3361": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-3466": "lotNotInBuildingDB",
+    "seoul-202511-3468": "lotNotInBuildingDB",
+    "seoul-202511-3498": "multipleBuildingsOrCoordinates",
+    "seoul-202511-3540": "lotNotInBuildingDB",
+    "seoul-202511-3541": "lotNotInBuildingDB",
+    "seoul-202511-3634": "lotNotInBuildingDB",
+    "seoul-202511-3635": "lotNotInBuildingDB",
+    "seoul-202511-3636": "lotNotInBuildingDB",
+    "seoul-202511-3637": "lotNotInBuildingDB",
+    "seoul-202511-4049": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4050": "lotNotInBuildingDB",
+    "seoul-202511-4051": "lotNotInBuildingDB",
+    "seoul-202511-4052": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4092": "lotNotInBuildingDB",
+    "seoul-202511-4093": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4106": "lotNotInBuildingDB",
+    "seoul-202511-4107": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4108": "lotNotInBuildingDB",
+    "seoul-202511-4109": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4110": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4111": "lotNotInBuildingDB",
+    "seoul-202511-4112": "lotNotInBuildingDB",
+    "seoul-202511-4155": "lotNotInBuildingDB",
+    "seoul-202511-4206": "lotNotInBuildingDB",
+    "seoul-202511-4207": "lotNotInBuildingDB",
+    "seoul-202511-4208": "lotNotInBuildingDB",
+    "seoul-202511-4209": "lotNotInBuildingDB",
+    "seoul-202511-4210": "lotNotInBuildingDB",
+    "seoul-202511-4211": "lotNotInBuildingDB",
+    "seoul-202511-4212": "lotNotInBuildingDB",
+    "seoul-202511-4213": "lotNotInBuildingDB",
+    "seoul-202511-4214": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4234": "lotNotInBuildingDB",
+    "seoul-202511-4235": "lotNotInBuildingDB",
+    "seoul-202511-4248": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4254": "lotNotInBuildingDB",
+    "seoul-202511-4255": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4261": "lotNotInBuildingDB",
+    "seoul-202511-4262": "lotNotInBuildingDB",
+    "seoul-202511-4263": "lotNotInBuildingDB",
+    "seoul-202511-4264": "lotNotInBuildingDB",
+    "seoul-202511-4265": "lotNotInBuildingDB",
+    "seoul-202511-4266": "lotNotInBuildingDB",
+    "seoul-202511-4283": "lotNotInBuildingDB",
+    "seoul-202511-4284": "lotNotInBuildingDB",
+    "seoul-202511-4267": "lotNotInBuildingDB",
+    "seoul-202511-4268": "lotNotInBuildingDB",
+    "seoul-202511-4269": "lotNotInBuildingDB",
+    "seoul-202511-4270": "lotNotInBuildingDB",
+    "seoul-202511-4271": "lotNotInBuildingDB",
+    "seoul-202511-4272": "lotNotInBuildingDB",
+    "seoul-202511-4291": "lotNotInBuildingDB",
+    "seoul-202511-4292": "lotNotInBuildingDB",
+    "seoul-202511-4273": "lotNotInBuildingDB",
+    "seoul-202511-4274": "lotNotInBuildingDB",
+    "seoul-202511-4275": "lotNotInBuildingDB",
+    "seoul-202511-4276": "lotNotInBuildingDB",
+    "seoul-202511-4277": "lotNotInBuildingDB",
+    "seoul-202511-4278": "lotNotInBuildingDB",
+    "seoul-202511-4279": "lotNotInBuildingDB",
+    "seoul-202511-4280": "lotNotInBuildingDB",
+    "seoul-202511-4281": "lotNotInBuildingDB",
+    "seoul-202511-4282": "lotNotInBuildingDB",
+    "seoul-202511-4285": "lotNotInBuildingDB",
+    "seoul-202511-4286": "lotNotInBuildingDB",
+    "seoul-202511-4287": "lotNotInBuildingDB",
+    "seoul-202511-4288": "lotNotInBuildingDB",
+    "seoul-202511-4289": "lotNotInBuildingDB",
+    "seoul-202511-4290": "lotNotInBuildingDB",
+    "seoul-202511-4293": "lotNotInBuildingDB",
+    "seoul-202511-4294": "lotNotInBuildingDB",
+    "seoul-202511-4351": "lotNotInBuildingDB",
+    "seoul-202511-4352": "lotNotInBuildingDB",
+    "seoul-202511-4353": "lotNotInBuildingDB",
+    "seoul-202511-4354": "lotNotInBuildingDB",
+    "seoul-202511-4355": "lotNotInBuildingDB",
+    "seoul-202511-4356": "lotNotInBuildingDB",
+    "seoul-202511-4357": "lotNotInBuildingDB",
+    "seoul-202511-4358": "lotNotInBuildingDB",
+    "seoul-202511-4359": "lotNotInBuildingDB",
+    "seoul-202511-4360": "lotNotInBuildingDB",
+    "seoul-202511-4361": "lotNotInBuildingDB",
+    "seoul-202511-4362": "lotNotInBuildingDB",
+    "seoul-202511-4365": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4366": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4371": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4372": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4493": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4494": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4495": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4496": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4497": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4498": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4499": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4500": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4557": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4558": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4375": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-4376": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-4377": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-4378": "buildingWithoutEntranceCoordinate",
+    "seoul-202511-4395": "lotNotInBuildingDB",
+    "seoul-202511-4396": "lotNotInBuildingDB",
+    "seoul-202511-4406": "lotNotInBuildingDB",
+    "seoul-202511-4407": "lotNotInBuildingDB",
+    "seoul-202511-4419": "lotNotInBuildingDB",
+    "seoul-202511-4420": "lotNotInBuildingDB",
+    "seoul-202511-4453": "lotNotInBuildingDB",
+    "seoul-202511-4454": "lotNotInBuildingDB",
+    "seoul-202511-4455": "lotNotInBuildingDB",
+    "seoul-202511-4456": "lotNotInBuildingDB",
+    "seoul-202511-4457": "lotNotInBuildingDB",
+    "seoul-202511-4458": "lotNotInBuildingDB",
+    "seoul-202511-4459": "lotNotInBuildingDB",
+    "seoul-202511-4460": "lotNotInBuildingDB",
+    "seoul-202511-4461": "lotNotInBuildingDB",
+    "seoul-202511-4462": "lotNotInBuildingDB",
+    "seoul-202511-4463": "lotNotInBuildingDB",
+    "seoul-202511-4464": "lotNotInBuildingDB",
+    "seoul-202511-4487": "lotNotInBuildingDB",
+    "seoul-202511-4488": "lotNotInBuildingDB",
+    "seoul-202511-4501": "lotNotInBuildingDB",
+    "seoul-202511-4502": "lotNotInBuildingDB",
+    "seoul-202511-4503": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4504": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4505": "lotNotInBuildingDB",
+    "seoul-202511-4506": "lotNotInBuildingDB",
+    "seoul-202511-4509": "lotNotInBuildingDB",
+    "seoul-202511-4510": "lotNotInBuildingDB",
+    "seoul-202511-4513": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4514": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4515": "lotNotInBuildingDB",
+    "seoul-202511-4516": "lotNotInBuildingDB",
+    "seoul-202511-4517": "lotNotInBuildingDB",
+    "seoul-202511-4518": "lotNotInBuildingDB",
+    "seoul-202511-4519": "lotNotInBuildingDB",
+    "seoul-202511-4520": "lotNotInBuildingDB",
+    "seoul-202511-4529": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4530": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4531": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4532": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4539": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4540": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4533": "lotNotInBuildingDB",
+    "seoul-202511-4534": "lotNotInBuildingDB",
+    "seoul-202511-4547": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4548": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4559": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4560": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4561": "lotNotInBuildingDB",
+    "seoul-202511-4562": "lotNotInBuildingDB",
+    "seoul-202511-4829": "lotNotInBuildingDB",
+    "seoul-202511-4830": "lotNotInBuildingDB",
+    "seoul-202511-4831": "lotNotInBuildingDB",
+    "seoul-202511-4832": "lotNotInBuildingDB",
+    "seoul-202511-4833": "lotNotInBuildingDB",
+    "seoul-202511-4834": "lotNotInBuildingDB",
+    "seoul-202511-4837": "lotNotInBuildingDB",
+    "seoul-202511-4838": "lotNotInBuildingDB",
+    "seoul-202511-4862": "lotNotInBuildingDB",
+    "seoul-202511-4863": "lotNotInBuildingDB",
+    "seoul-202511-4871": "lotNotInBuildingDB",
+    "seoul-202511-4872": "lotNotInBuildingDB",
+    "seoul-202511-4899": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4900": "multipleBuildingsOrCoordinates",
+    "seoul-202511-4945": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4946": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-4955": "lotNotInBuildingDB",
+    "seoul-202511-4956": "lotNotInBuildingDB",
+    "seoul-202511-5040": "lotNotInBuildingDB",
+    "seoul-202511-5041": "lotNotInBuildingDB",
+    "seoul-202511-5245": "lotNotInBuildingDB",
+    "seoul-202511-5251": "lotNotInBuildingDB",
+    "seoul-202511-5305": "lotNotInBuildingDB",
+    "seoul-202511-5306": "lotNotInBuildingDB",
+    "seoul-202511-5443": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5444": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5445": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5446": "lotNotInBuildingDB",
+    "seoul-202511-5447": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5448": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5449": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5475": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5476": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5450": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5451": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5452": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5472": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5473": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5474": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5453": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5454": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5470": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5471": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5455": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5456": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5457": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5467": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5468": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5469": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5458": "lotNotInBuildingDB",
+    "seoul-202511-5459": "lotNotInBuildingDB",
+    "seoul-202511-5460": "lotNotInBuildingDB",
+    "seoul-202511-5465": "lotNotInBuildingDB",
+    "seoul-202511-5466": "lotNotInBuildingDB",
+    "seoul-202511-5461": "lotNotInBuildingDB",
+    "seoul-202511-5462": "lotNotInBuildingDB",
+    "seoul-202511-5463": "lotNotInBuildingDB",
+    "seoul-202511-5464": "lotNotInBuildingDB",
+    "seoul-202511-5477": "multipleBuildingsOrCoordinates",
+    "seoul-202511-5478": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5479": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5480": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5484": "lotNotInBuildingDB",
+    "seoul-202511-5485": "lotNotInBuildingDB",
+    "seoul-202511-5488": "lotNotInBuildingDB",
+    "seoul-202511-5489": "lotNotInBuildingDB",
+    "seoul-202511-5490": "lotNotInBuildingDB",
+    "seoul-202511-5501": "lotNotInBuildingDB",
+    "seoul-202511-5502": "lotNotInBuildingDB",
+    "seoul-202511-5503": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5504": "multipleBuildingsOrCoordinates",
+    "seoul-202511-5506": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-5706": "lotNotInBuildingDB",
+    "seoul-202511-5707": "lotNotInBuildingDB",
+    "seoul-202511-6518": "lotNotInBuildingDB",
+    "seoul-202511-6528": "lotNotInBuildingDB",
+    "seoul-202511-6575": "lotNotInBuildingDB",
+    "seoul-202511-6584": "lotNotInBuildingDB",
+    "seoul-202511-6586": "lotNotInBuildingDB",
+    "seoul-202511-6587": "lotNotInBuildingDB",
+    "seoul-202511-6588": "lotNotInBuildingDB",
+    "seoul-202511-6605": "lotNotInBuildingDB",
+    "seoul-202511-6608": "lotNotInBuildingDB",
+    "seoul-202511-6609": "lotNotInBuildingDB",
+    "seoul-202511-6610": "lotNotInBuildingDB",
+    "seoul-202511-6626": "lotNotInBuildingDB",
+    "seoul-202511-6627": "lotNotInBuildingDB",
+    "seoul-202511-6630": "lotNotInBuildingDB",
+    "seoul-202511-6631": "lotNotInBuildingDB",
+    "seoul-202511-6632": "lotNotInBuildingDB",
+    "seoul-202511-6633": "lotNotInBuildingDB",
+    "seoul-202511-6634": "lotNotInBuildingDB",
+    "seoul-202511-6635": "lotNotInBuildingDB",
+    "seoul-202511-6636": "lotNotInBuildingDB",
+    "seoul-202511-6637": "lotNotInBuildingDB",
+    "seoul-202511-6638": "lotNotInBuildingDB",
+    "seoul-202511-6639": "lotNotInBuildingDB",
+    "seoul-202511-6643": "lotNotInBuildingDB",
+    "seoul-202511-6646": "lotNotInBuildingDB",
+    "seoul-202511-6654": "lotNotInBuildingDB",
+    "seoul-202511-6657": "lotNotInBuildingDB",
+    "seoul-202511-6659": "lotNotInBuildingDB",
+    "seoul-202511-6664": "lotNotInBuildingDB",
+    "seoul-202511-6692": "lotNotInBuildingDB",
+    "seoul-202511-6709": "lotNotInBuildingDB",
+    "seoul-202511-6721": "lotNotInBuildingDB",
+    "seoul-202511-6724": "lotNotInBuildingDB",
+    "seoul-202511-6726": "lotNotInBuildingDB",
+    "seoul-202511-6728": "lotNotInBuildingDB",
+    "seoul-202511-6731": "lotNotInBuildingDB",
+    "seoul-202511-6733": "lotNotInBuildingDB",
+    "seoul-202511-6741": "lotNotInBuildingDB",
+    "seoul-202511-6793": "lotNotInBuildingDB",
+    "seoul-202511-6801": "lotNotInBuildingDB",
+    "seoul-202511-6735": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6743": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6795": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6803": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6738": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6798": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6744": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6804": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6745": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6805": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6747": "lotNotInBuildingDB",
+    "seoul-202511-6807": "lotNotInBuildingDB",
+    "seoul-202511-6751": "lotNotInBuildingDB",
+    "seoul-202511-6811": "lotNotInBuildingDB",
+    "seoul-202511-6753": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6813": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6755": "lotNotInBuildingDB",
+    "seoul-202511-6815": "lotNotInBuildingDB",
+    "seoul-202511-6756": "lotNotInBuildingDB",
+    "seoul-202511-6816": "lotNotInBuildingDB",
+    "seoul-202511-6757": "lotNotInBuildingDB",
+    "seoul-202511-6817": "lotNotInBuildingDB",
+    "seoul-202511-6758": "lotNotInBuildingDB",
+    "seoul-202511-6818": "lotNotInBuildingDB",
+    "seoul-202511-6759": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6819": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6760": "lotNotInBuildingDB",
+    "seoul-202511-6820": "lotNotInBuildingDB",
+    "seoul-202511-6762": "lotNotInBuildingDB",
+    "seoul-202511-6822": "lotNotInBuildingDB",
+    "seoul-202511-6763": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6823": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6765": "lotNotInBuildingDB",
+    "seoul-202511-6825": "lotNotInBuildingDB",
+    "seoul-202511-6766": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6826": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6767": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6827": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6771": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6831": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6772": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6832": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6775": "lotNotInBuildingDB",
+    "seoul-202511-6835": "lotNotInBuildingDB",
+    "seoul-202511-6776": "lotNotInBuildingDB",
+    "seoul-202511-6836": "lotNotInBuildingDB",
+    "seoul-202511-6777": "lotNotInBuildingDB",
+    "seoul-202511-6837": "lotNotInBuildingDB",
+    "seoul-202511-6778": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6838": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6779": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6839": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6780": "lotNotInBuildingDB",
+    "seoul-202511-6840": "lotNotInBuildingDB",
+    "seoul-202511-6783": "lotNotInBuildingDB",
+    "seoul-202511-6843": "lotNotInBuildingDB",
+    "seoul-202511-6784": "lotNotInBuildingDB",
+    "seoul-202511-6844": "lotNotInBuildingDB",
+    "seoul-202511-6785": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6845": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6786": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6846": "multipleBuildingsOrCoordinates",
+    "seoul-202511-6787": "lotNotInBuildingDB",
+    "seoul-202511-6847": "lotNotInBuildingDB",
+    "seoul-202511-6788": "lotNotInBuildingDB",
+    "seoul-202511-6848": "lotNotInBuildingDB",
+    "seoul-202511-6789": "lotNotInBuildingDB",
+    "seoul-202511-6849": "lotNotInBuildingDB",
+    "seoul-202511-6790": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6850": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6791": "uniqueBuildingEntranceProxyCandidate",
+    "seoul-202511-6851": "uniqueBuildingEntranceProxyCandidate"
+  },
+  "examples": {
+    "lotNotInBuildingDB": [
+      {
+        "id": "seoul-202511-25",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-26",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-27",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-28",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-183",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-184",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-267",
+        "district": "종로구",
+        "address": "신문로1가 141",
+        "detail": "광화문(중)(01-009)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-38",
+        "district": "종로구",
+        "address": "종로1가 82-2",
+        "detail": "종로1가(중)(01-011)",
+        "buildingCount": 0,
+        "roadCount": 0,
+        "coordinateCount": 0
+      }
+    ],
+    "multipleBuildingsOrCoordinates": [
+      {
+        "id": "seoul-202511-34",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-35",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-36",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-37",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-185",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-186",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가(중)(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-268",
+        "district": "종로구",
+        "address": "종로1가 54",
+        "detail": "종로1가 버스정류장(01-012)",
+        "buildingCount": 4,
+        "roadCount": 4,
+        "coordinateCount": 4
+      },
+      {
+        "id": "seoul-202511-108",
+        "district": "종로구",
+        "address": "연건동 28-2",
+        "detail": "창경궁, 서울대병원 버스정류장(01-002)",
+        "buildingCount": 86,
+        "roadCount": 4,
+        "coordinateCount": 4
+      }
+    ],
+    "uniqueBuildingEntranceProxyCandidate": [
+      {
+        "id": "seoul-202511-76",
+        "district": "종로구",
+        "address": "종로2가 34-2",
+        "detail": "탑골공원 앞",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-77",
+        "district": "종로구",
+        "address": "종로2가 34-2",
+        "detail": "탑골공원 앞",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-276",
+        "district": "종로구",
+        "address": "종로2가 34-2",
+        "detail": "탑골공원 앞",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-122",
+        "district": "종로구",
+        "address": "종로5가 11-2",
+        "detail": "종로6가.동대문종합시장(01-021)",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-123",
+        "district": "종로구",
+        "address": "종로5가 11-2",
+        "detail": "종로6가.동대문종합시장(01-021)",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-150",
+        "district": "종로구",
+        "address": "종로5가 11-2",
+        "detail": "종로6가.동대문종합시장(01-022)",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-151",
+        "district": "종로구",
+        "address": "종로5가 11-2",
+        "detail": "종로6가.동대문종합시장(01-022)",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      },
+      {
+        "id": "seoul-202511-152",
+        "district": "종로구",
+        "address": "종로5가 11-2",
+        "detail": "종로6가.동대문종합시장(01-022)",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 1
+      }
+    ],
+    "buildingWithoutEntranceCoordinate": [
+      {
+        "id": "seoul-202511-757",
+        "district": "용산구",
+        "address": "서빙고동 235-11 북서쪽",
+        "detail": "이태원 지샥 패션잡화점 횡단보도앞",
+        "buildingCount": 6,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-2791",
+        "district": "은평구",
+        "address": "증산동 238-4",
+        "detail": "증산 빗물펌프장",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-2792",
+        "district": "은평구",
+        "address": "증산동 238-4",
+        "detail": "증산 빗물펌프장",
+        "buildingCount": 1,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-4375",
+        "district": "영등포구",
+        "address": "양화동 10-8",
+        "detail": "안양천입구(19217)",
+        "buildingCount": 3,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-4376",
+        "district": "영등포구",
+        "address": "양화동 10-8",
+        "detail": "안양천입구(19217)",
+        "buildingCount": 3,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-4377",
+        "district": "영등포구",
+        "address": "양화동 10-8",
+        "detail": "영등포아리수정수센터(19215)",
+        "buildingCount": 3,
+        "roadCount": 1,
+        "coordinateCount": 0
+      },
+      {
+        "id": "seoul-202511-4378",
+        "district": "영등포구",
+        "address": "양화동 10-8",
+        "detail": "영등포아리수정수센터(19215)",
+        "buildingCount": 3,
+        "roadCount": 1,
+        "coordinateCount": 0
+      }
+    ]
+  },
+  "candidateBinIds": [
+    "seoul-202511-122",
+    "seoul-202511-123",
+    "seoul-202511-1279",
+    "seoul-202511-1318",
+    "seoul-202511-1455",
+    "seoul-202511-1463",
+    "seoul-202511-1464",
+    "seoul-202511-1475",
+    "seoul-202511-1476",
+    "seoul-202511-1477",
+    "seoul-202511-1478",
+    "seoul-202511-1479",
+    "seoul-202511-1484",
+    "seoul-202511-1485",
+    "seoul-202511-1486",
+    "seoul-202511-1487",
+    "seoul-202511-1490",
+    "seoul-202511-1491",
+    "seoul-202511-1492",
+    "seoul-202511-1496",
+    "seoul-202511-1497",
+    "seoul-202511-150",
+    "seoul-202511-151",
+    "seoul-202511-1512",
+    "seoul-202511-1515",
+    "seoul-202511-1518",
+    "seoul-202511-152",
+    "seoul-202511-1520",
+    "seoul-202511-1521",
+    "seoul-202511-1522",
+    "seoul-202511-1523",
+    "seoul-202511-1524",
+    "seoul-202511-1525",
+    "seoul-202511-1526",
+    "seoul-202511-1527",
+    "seoul-202511-1528",
+    "seoul-202511-1529",
+    "seoul-202511-153",
+    "seoul-202511-1530",
+    "seoul-202511-1531",
+    "seoul-202511-1532",
+    "seoul-202511-1533",
+    "seoul-202511-1534",
+    "seoul-202511-1537",
+    "seoul-202511-1538",
+    "seoul-202511-1539",
+    "seoul-202511-1541",
+    "seoul-202511-1542",
+    "seoul-202511-1543",
+    "seoul-202511-1548",
+    "seoul-202511-1549",
+    "seoul-202511-1550",
+    "seoul-202511-1552",
+    "seoul-202511-1561",
+    "seoul-202511-1562",
+    "seoul-202511-1563",
+    "seoul-202511-1564",
+    "seoul-202511-1565",
+    "seoul-202511-1576",
+    "seoul-202511-1577",
+    "seoul-202511-1578",
+    "seoul-202511-1580",
+    "seoul-202511-1582",
+    "seoul-202511-1583",
+    "seoul-202511-1586",
+    "seoul-202511-1588",
+    "seoul-202511-1589",
+    "seoul-202511-1593",
+    "seoul-202511-1597",
+    "seoul-202511-1598",
+    "seoul-202511-1599",
+    "seoul-202511-1601",
+    "seoul-202511-1602",
+    "seoul-202511-1605",
+    "seoul-202511-1611",
+    "seoul-202511-1612",
+    "seoul-202511-1613",
+    "seoul-202511-1614",
+    "seoul-202511-1618",
+    "seoul-202511-1619",
+    "seoul-202511-1620",
+    "seoul-202511-1621",
+    "seoul-202511-1622",
+    "seoul-202511-1629",
+    "seoul-202511-1630",
+    "seoul-202511-1631",
+    "seoul-202511-1632",
+    "seoul-202511-1633",
+    "seoul-202511-1634",
+    "seoul-202511-1635",
+    "seoul-202511-1636",
+    "seoul-202511-1637",
+    "seoul-202511-1638",
+    "seoul-202511-1640",
+    "seoul-202511-1641",
+    "seoul-202511-1644",
+    "seoul-202511-1669",
+    "seoul-202511-2048",
+    "seoul-202511-2097",
+    "seoul-202511-2125",
+    "seoul-202511-2126",
+    "seoul-202511-2127",
+    "seoul-202511-2128",
+    "seoul-202511-2195",
+    "seoul-202511-2201",
+    "seoul-202511-2202",
+    "seoul-202511-2203",
+    "seoul-202511-2205",
+    "seoul-202511-2212",
+    "seoul-202511-241",
+    "seoul-202511-242",
+    "seoul-202511-245",
+    "seoul-202511-246",
+    "seoul-202511-276",
+    "seoul-202511-2798",
+    "seoul-202511-3007",
+    "seoul-202511-3008",
+    "seoul-202511-3009",
+    "seoul-202511-3014",
+    "seoul-202511-3015",
+    "seoul-202511-3140",
+    "seoul-202511-3154",
+    "seoul-202511-3155",
+    "seoul-202511-3156",
+    "seoul-202511-3157",
+    "seoul-202511-3159",
+    "seoul-202511-3160",
+    "seoul-202511-3161",
+    "seoul-202511-3164",
+    "seoul-202511-3165",
+    "seoul-202511-3209",
+    "seoul-202511-3210",
+    "seoul-202511-3220",
+    "seoul-202511-3223",
+    "seoul-202511-3225",
+    "seoul-202511-3226",
+    "seoul-202511-3227",
+    "seoul-202511-3326",
+    "seoul-202511-3361",
+    "seoul-202511-353",
+    "seoul-202511-354",
+    "seoul-202511-4093",
+    "seoul-202511-4214",
+    "seoul-202511-4255",
+    "seoul-202511-4365",
+    "seoul-202511-4366",
+    "seoul-202511-4371",
+    "seoul-202511-4372",
+    "seoul-202511-4493",
+    "seoul-202511-4494",
+    "seoul-202511-4495",
+    "seoul-202511-4496",
+    "seoul-202511-4497",
+    "seoul-202511-4498",
+    "seoul-202511-4499",
+    "seoul-202511-4500",
+    "seoul-202511-4531",
+    "seoul-202511-4532",
+    "seoul-202511-4539",
+    "seoul-202511-4540",
+    "seoul-202511-4547",
+    "seoul-202511-4548",
+    "seoul-202511-4557",
+    "seoul-202511-4558",
+    "seoul-202511-4945",
+    "seoul-202511-4946",
+    "seoul-202511-499",
+    "seoul-202511-500",
+    "seoul-202511-502",
+    "seoul-202511-503",
+    "seoul-202511-504",
+    "seoul-202511-505",
+    "seoul-202511-506",
+    "seoul-202511-507",
+    "seoul-202511-508",
+    "seoul-202511-509",
+    "seoul-202511-510",
+    "seoul-202511-511",
+    "seoul-202511-512",
+    "seoul-202511-515",
+    "seoul-202511-516",
+    "seoul-202511-518",
+    "seoul-202511-519",
+    "seoul-202511-522",
+    "seoul-202511-530",
+    "seoul-202511-537",
+    "seoul-202511-538",
+    "seoul-202511-539",
+    "seoul-202511-5443",
+    "seoul-202511-5444",
+    "seoul-202511-5445",
+    "seoul-202511-5447",
+    "seoul-202511-5448",
+    "seoul-202511-5449",
+    "seoul-202511-5450",
+    "seoul-202511-5451",
+    "seoul-202511-5452",
+    "seoul-202511-5453",
+    "seoul-202511-5454",
+    "seoul-202511-5455",
+    "seoul-202511-5456",
+    "seoul-202511-5457",
+    "seoul-202511-546",
+    "seoul-202511-5467",
+    "seoul-202511-5468",
+    "seoul-202511-5469",
+    "seoul-202511-547",
+    "seoul-202511-5470",
+    "seoul-202511-5471",
+    "seoul-202511-5472",
+    "seoul-202511-5473",
+    "seoul-202511-5474",
+    "seoul-202511-5475",
+    "seoul-202511-5476",
+    "seoul-202511-5478",
+    "seoul-202511-5479",
+    "seoul-202511-5480",
+    "seoul-202511-550",
+    "seoul-202511-5503",
+    "seoul-202511-5506",
+    "seoul-202511-556",
+    "seoul-202511-574",
+    "seoul-202511-575",
+    "seoul-202511-578",
+    "seoul-202511-579",
+    "seoul-202511-580",
+    "seoul-202511-581",
+    "seoul-202511-582",
+    "seoul-202511-584",
+    "seoul-202511-585",
+    "seoul-202511-588",
+    "seoul-202511-590",
+    "seoul-202511-592",
+    "seoul-202511-594",
+    "seoul-202511-597",
+    "seoul-202511-599",
+    "seoul-202511-601",
+    "seoul-202511-604",
+    "seoul-202511-610",
+    "seoul-202511-615",
+    "seoul-202511-616",
+    "seoul-202511-617",
+    "seoul-202511-618",
+    "seoul-202511-619",
+    "seoul-202511-620",
+    "seoul-202511-621",
+    "seoul-202511-622",
+    "seoul-202511-625",
+    "seoul-202511-626",
+    "seoul-202511-633",
+    "seoul-202511-634",
+    "seoul-202511-635",
+    "seoul-202511-636",
+    "seoul-202511-637",
+    "seoul-202511-638",
+    "seoul-202511-639",
+    "seoul-202511-640",
+    "seoul-202511-641",
+    "seoul-202511-643",
+    "seoul-202511-644",
+    "seoul-202511-645",
+    "seoul-202511-646",
+    "seoul-202511-649",
+    "seoul-202511-650",
+    "seoul-202511-659",
+    "seoul-202511-660",
+    "seoul-202511-663",
+    "seoul-202511-664",
+    "seoul-202511-665",
+    "seoul-202511-6744",
+    "seoul-202511-6745",
+    "seoul-202511-6753",
+    "seoul-202511-6759",
+    "seoul-202511-676",
+    "seoul-202511-6763",
+    "seoul-202511-6767",
+    "seoul-202511-677",
+    "seoul-202511-6771",
+    "seoul-202511-6772",
+    "seoul-202511-6778",
+    "seoul-202511-6785",
+    "seoul-202511-6790",
+    "seoul-202511-6791",
+    "seoul-202511-6804",
+    "seoul-202511-6805",
+    "seoul-202511-6813",
+    "seoul-202511-6819",
+    "seoul-202511-6823",
+    "seoul-202511-6827",
+    "seoul-202511-6831",
+    "seoul-202511-6832",
+    "seoul-202511-6838",
+    "seoul-202511-684",
+    "seoul-202511-6845",
+    "seoul-202511-685",
+    "seoul-202511-6850",
+    "seoul-202511-6851",
+    "seoul-202511-689",
+    "seoul-202511-694",
+    "seoul-202511-696",
+    "seoul-202511-698",
+    "seoul-202511-699",
+    "seoul-202511-700",
+    "seoul-202511-703",
+    "seoul-202511-704",
+    "seoul-202511-705",
+    "seoul-202511-706",
+    "seoul-202511-709",
+    "seoul-202511-710",
+    "seoul-202511-711",
+    "seoul-202511-712",
+    "seoul-202511-719",
+    "seoul-202511-721",
+    "seoul-202511-723",
+    "seoul-202511-725",
+    "seoul-202511-732",
+    "seoul-202511-737",
+    "seoul-202511-741",
+    "seoul-202511-742",
+    "seoul-202511-746",
+    "seoul-202511-747",
+    "seoul-202511-748",
+    "seoul-202511-750",
+    "seoul-202511-751",
+    "seoul-202511-752",
+    "seoul-202511-755",
+    "seoul-202511-756",
+    "seoul-202511-76",
+    "seoul-202511-761",
+    "seoul-202511-762",
+    "seoul-202511-763",
+    "seoul-202511-764",
+    "seoul-202511-766",
+    "seoul-202511-767",
+    "seoul-202511-768",
+    "seoul-202511-77",
+    "seoul-202511-770",
+    "seoul-202511-771",
+    "seoul-202511-772",
+    "seoul-202511-775",
+    "seoul-202511-776",
+    "seoul-202511-777",
+    "seoul-202511-778",
+    "seoul-202511-783",
+    "seoul-202511-784",
+    "seoul-202511-787",
+    "seoul-202511-788",
+    "seoul-202511-789",
+    "seoul-202511-790",
+    "seoul-202511-791",
+    "seoul-202511-792",
+    "seoul-202511-793",
+    "seoul-202511-794",
+    "seoul-202511-797",
+    "seoul-202511-798",
+    "seoul-202511-803",
+    "seoul-202511-804",
+    "seoul-202511-805",
+    "seoul-202511-806",
+    "seoul-202511-807",
+    "seoul-202511-808",
+    "seoul-202511-809",
+    "seoul-202511-810",
+    "seoul-202511-811",
+    "seoul-202511-914",
+    "seoul-202511-915",
+    "seoul-202511-931"
+  ],
+  "candidatePoints": {
+    "seoul-202511-76": {
+      "x": 954886.894584,
+      "y": 1952465.392923,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "103",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-77": {
+      "x": 954886.894584,
+      "y": 1952465.392923,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "103",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-276": {
+      "x": 954886.894584,
+      "y": 1952465.392923,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "103",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-122": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-123": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-150": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-151": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-152": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-153": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-241": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-242": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-245": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-246": {
+      "x": 956225.75503,
+      "y": 1952540.149572,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "237",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-353": {
+      "x": 957694.335571,
+      "y": 1952881.246201,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "392",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-354": {
+      "x": 957694.335571,
+      "y": 1952881.246201,
+      "roadKey": [
+        "종로구",
+        "111103100013",
+        "0",
+        "392",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-499": {
+      "x": 952415.708604,
+      "y": 1948554.415432,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "166",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-500": {
+      "x": 952450.269226,
+      "y": 1948611.233339,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "171",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-502": {
+      "x": 953087.04948,
+      "y": 1949140.154391,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "255",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-503": {
+      "x": 953219.74692,
+      "y": 1949292.1668,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "247",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-504": {
+      "x": 952855.777059,
+      "y": 1948850.643164,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "220",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-505": {
+      "x": 953078.003977,
+      "y": 1950623.110063,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "383",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-506": {
+      "x": 953202.178886,
+      "y": 1950090.165767,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "330",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-507": {
+      "x": 953211.622017,
+      "y": 1949661.018749,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "285",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-508": {
+      "x": 953250.577847,
+      "y": 1949713.704595,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "290",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-509": {
+      "x": 953620.682371,
+      "y": 1949715.64931,
+      "roadKey": [
+        "용산구",
+        "111703102002",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-510": {
+      "x": 953922.677998,
+      "y": 1949737.53284,
+      "roadKey": [
+        "용산구",
+        "111703102002",
+        "0",
+        "54",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-511": {
+      "x": 953925.290854,
+      "y": 1949823.564305,
+      "roadKey": [
+        "용산구",
+        "111703101024",
+        "0",
+        "8",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-512": {
+      "x": 953847.819808,
+      "y": 1950199.544809,
+      "roadKey": [
+        "용산구",
+        "111703101024",
+        "0",
+        "46",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-515": {
+      "x": 953863.95935,
+      "y": 1950020.753017,
+      "roadKey": [
+        "용산구",
+        "111703101024",
+        "0",
+        "27",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-516": {
+      "x": 953904.224671,
+      "y": 1949995.570601,
+      "roadKey": [
+        "용산구",
+        "111704106571",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-518": {
+      "x": 952620.338359,
+      "y": 1948282.1172,
+      "roadKey": [
+        "용산구",
+        "111703005018",
+        "0",
+        "174",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-519": {
+      "x": 951980.22575,
+      "y": 1948218.845507,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "46",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-522": {
+      "x": 952458.29984,
+      "y": 1949023.401733,
+      "roadKey": [
+        "용산구",
+        "111703005016",
+        "0",
+        "293",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-530": {
+      "x": 953163.377844,
+      "y": 1946984.308609,
+      "roadKey": [
+        "용산구",
+        "111703102008",
+        "0",
+        "206",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-537": {
+      "x": 952264.578064,
+      "y": 1947258.20161,
+      "roadKey": [
+        "용산구",
+        "111703102008",
+        "0",
+        "112",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-538": {
+      "x": 952256.265323,
+      "y": 1947308.904258,
+      "roadKey": [
+        "용산구",
+        "111703102008",
+        "0",
+        "105",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-539": {
+      "x": 952832.498526,
+      "y": 1947487.843014,
+      "roadKey": [
+        "용산구",
+        "111704106409",
+        "0",
+        "35",
+        "29"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-546": {
+      "x": 953893.608836,
+      "y": 1949871.700626,
+      "roadKey": [
+        "용산구",
+        "111703101024",
+        "0",
+        "11",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-547": {
+      "x": 953834.944307,
+      "y": 1950255.13964,
+      "roadKey": [
+        "용산구",
+        "111703101024",
+        "0",
+        "50",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-550": {
+      "x": 955960.755039,
+      "y": 1948944.112878,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "271",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-556": {
+      "x": 954677.95699,
+      "y": 1948777.892312,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "0",
+        "220",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-574": {
+      "x": 953214.292039,
+      "y": 1948230.693752,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "143",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-575": {
+      "x": 953258.322023,
+      "y": 1949588.053484,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "278",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-578": {
+      "x": 953415.627601,
+      "y": 1949481.219399,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "282",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-579": {
+      "x": 953366.980608,
+      "y": 1950113.277992,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "346",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-580": {
+      "x": 953351.67975,
+      "y": 1949583.911857,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "293",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-581": {
+      "x": 953368.489163,
+      "y": 1949486.733427,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "283",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-582": {
+      "x": 953405.578033,
+      "y": 1949299.892568,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "263",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-584": {
+      "x": 953345.906495,
+      "y": 1949327.41376,
+      "roadKey": [
+        "용산구",
+        "111704106450",
+        "0",
+        "12",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-585": {
+      "x": 953336.964316,
+      "y": 1949286.210622,
+      "roadKey": [
+        "용산구",
+        "111704106450",
+        "0",
+        "15",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-588": {
+      "x": 952480.329439,
+      "y": 1947294.857728,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "23",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-590": {
+      "x": 952955.018216,
+      "y": 1948012.939017,
+      "roadKey": [
+        "용산구",
+        "111703005018",
+        "0",
+        "217",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-592": {
+      "x": 956405.030199,
+      "y": 1948120.901169,
+      "roadKey": [
+        "용산구",
+        "111704106039",
+        "0",
+        "16",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-594": {
+      "x": 951538.30246,
+      "y": 1948482.531964,
+      "roadKey": [
+        "용산구",
+        "111704106560",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-597": {
+      "x": 956467.118955,
+      "y": 1947963.894428,
+      "roadKey": [
+        "용산구",
+        "111703005014",
+        "0",
+        "18",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-599": {
+      "x": 954684.211119,
+      "y": 1948881.922453,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "0",
+        "230",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-601": {
+      "x": 955977.870952,
+      "y": 1949105.384372,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "1",
+        "287",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-604": {
+      "x": 956114.429006,
+      "y": 1949289.162065,
+      "roadKey": [
+        "용산구",
+        "111702102003",
+        "0",
+        "152",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-610": {
+      "x": 953168.5739,
+      "y": 1948171.297986,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "135",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-615": {
+      "x": 954835.948515,
+      "y": 1948453.166079,
+      "roadKey": [
+        "용산구",
+        "111704106009",
+        "0",
+        "56",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-616": {
+      "x": 954835.948515,
+      "y": 1948453.166079,
+      "roadKey": [
+        "용산구",
+        "111704106009",
+        "0",
+        "56",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-787": {
+      "x": 954835.948515,
+      "y": 1948453.166079,
+      "roadKey": [
+        "용산구",
+        "111704106009",
+        "0",
+        "56",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-788": {
+      "x": 954835.948515,
+      "y": 1948453.166079,
+      "roadKey": [
+        "용산구",
+        "111704106009",
+        "0",
+        "56",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-617": {
+      "x": 954945.387973,
+      "y": 1948434.034367,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "144",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-618": {
+      "x": 954945.387973,
+      "y": 1948434.034367,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "144",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-789": {
+      "x": 954945.387973,
+      "y": 1948434.034367,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "144",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-790": {
+      "x": 954945.387973,
+      "y": 1948434.034367,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "144",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-619": {
+      "x": 955018.353268,
+      "y": 1948469.229786,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-620": {
+      "x": 955018.353268,
+      "y": 1948469.229786,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-791": {
+      "x": 955018.353268,
+      "y": 1948469.229786,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-792": {
+      "x": 955018.353268,
+      "y": 1948469.229786,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-621": {
+      "x": 954989.286156,
+      "y": 1948433.412293,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-622": {
+      "x": 954989.286156,
+      "y": 1948433.412293,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-793": {
+      "x": 954989.286156,
+      "y": 1948433.412293,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-794": {
+      "x": 954989.286156,
+      "y": 1948433.412293,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-625": {
+      "x": 955123.394367,
+      "y": 1948447.091875,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "164",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-626": {
+      "x": 955123.394367,
+      "y": 1948447.091875,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "164",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-797": {
+      "x": 955123.394367,
+      "y": 1948447.091875,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "164",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-798": {
+      "x": 955123.394367,
+      "y": 1948447.091875,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "164",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-633": {
+      "x": 955400.512808,
+      "y": 1948500.857747,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "191",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-634": {
+      "x": 955400.512808,
+      "y": 1948500.857747,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "191",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-803": {
+      "x": 955400.512808,
+      "y": 1948500.857747,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "191",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-804": {
+      "x": 955400.512808,
+      "y": 1948500.857747,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "191",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-635": {
+      "x": 955519.470289,
+      "y": 1948509.671484,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "203",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-636": {
+      "x": 955519.470289,
+      "y": 1948509.671484,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "203",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-807": {
+      "x": 955519.470289,
+      "y": 1948509.671484,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "203",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-808": {
+      "x": 955519.470289,
+      "y": 1948509.671484,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "203",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-637": {
+      "x": 955715.653585,
+      "y": 1948525.434644,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "222",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-638": {
+      "x": 955715.653585,
+      "y": 1948525.434644,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "222",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-639": {
+      "x": 955922.10187,
+      "y": 1948774.684529,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "254",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-640": {
+      "x": 955922.10187,
+      "y": 1948774.684529,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "254",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-641": {
+      "x": 955933.752941,
+      "y": 1948856.90412,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "261",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-643": {
+      "x": 954841.712427,
+      "y": 1948417.907533,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "134",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-644": {
+      "x": 954841.712427,
+      "y": 1948417.907533,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "134",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-645": {
+      "x": 954964.905454,
+      "y": 1948219.171492,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-646": {
+      "x": 954964.905454,
+      "y": 1948219.171492,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "0",
+        "150",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-649": {
+      "x": 956027.893979,
+      "y": 1949163.889703,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "294",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-650": {
+      "x": 956027.893979,
+      "y": 1949163.889703,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "294",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-659": {
+      "x": 956452.02141,
+      "y": 1948345.828579,
+      "roadKey": [
+        "용산구",
+        "111702102003",
+        "0",
+        "51",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-660": {
+      "x": 956452.02141,
+      "y": 1948345.828579,
+      "roadKey": [
+        "용산구",
+        "111702102003",
+        "0",
+        "51",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-663": {
+      "x": 952863.069491,
+      "y": 1947710.670335,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "80",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-664": {
+      "x": 952866.597371,
+      "y": 1947715.180668,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "82",
+        "3"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-665": {
+      "x": 952866.597371,
+      "y": 1947715.180668,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "82",
+        "3"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-676": {
+      "x": 953550.160821,
+      "y": 1948542.100334,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-677": {
+      "x": 953550.160821,
+      "y": 1948542.100334,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-684": {
+      "x": 954665.913517,
+      "y": 1948529.025706,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "1",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-685": {
+      "x": 954665.913517,
+      "y": 1948529.025706,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "1",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-783": {
+      "x": 954665.913517,
+      "y": 1948529.025706,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "1",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-784": {
+      "x": 954665.913517,
+      "y": 1948529.025706,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "1",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-689": {
+      "x": 953584.118126,
+      "y": 1948683.68619,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "200",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-775": {
+      "x": 953584.118126,
+      "y": 1948683.68619,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "200",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-776": {
+      "x": 953584.118126,
+      "y": 1948683.68619,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "200",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-694": {
+      "x": 953398.574066,
+      "y": 1949571.194815,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "292",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-696": {
+      "x": 953322.372722,
+      "y": 1949782.78004,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "313",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-698": {
+      "x": 951844.343619,
+      "y": 1948623.772813,
+      "roadKey": [
+        "용산구",
+        "111703005022",
+        "0",
+        "52",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-699": {
+      "x": 952460.195947,
+      "y": 1948507.768632,
+      "roadKey": [
+        "용산구",
+        "111703005018",
+        "0",
+        "146",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-700": {
+      "x": 952728.949855,
+      "y": 1948931.777958,
+      "roadKey": [
+        "용산구",
+        "111703005016",
+        "0",
+        "323",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-703": {
+      "x": 953500.060434,
+      "y": 1949160.088737,
+      "roadKey": [
+        "용산구",
+        "111704106448",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-704": {
+      "x": 953500.060434,
+      "y": 1949160.088737,
+      "roadKey": [
+        "용산구",
+        "111704106448",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-705": {
+      "x": 953412.454475,
+      "y": 1949687.999253,
+      "roadKey": [
+        "용산구",
+        "111704106057",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-706": {
+      "x": 953412.454475,
+      "y": 1949687.999253,
+      "roadKey": [
+        "용산구",
+        "111704106057",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-709": {
+      "x": 953389.253103,
+      "y": 1949345.80511,
+      "roadKey": [
+        "용산구",
+        "111704106450",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-710": {
+      "x": 953389.253103,
+      "y": 1949345.80511,
+      "roadKey": [
+        "용산구",
+        "111704106450",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-711": {
+      "x": 953034.655325,
+      "y": 1947951.4328,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "1",
+        "112",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-712": {
+      "x": 953034.655325,
+      "y": 1947951.4328,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "1",
+        "112",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-719": {
+      "x": 954724.544969,
+      "y": 1949072.51422,
+      "roadKey": [
+        "용산구",
+        "111702005002",
+        "0",
+        "250",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-721": {
+      "x": 951461.875579,
+      "y": 1948374.29214,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "59",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-723": {
+      "x": 953235.475313,
+      "y": 1949231.116477,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "241",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-725": {
+      "x": 954516.055829,
+      "y": 1946607.915933,
+      "roadKey": [
+        "용산구",
+        "111703102008",
+        "0",
+        "352",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-732": {
+      "x": 952235.013908,
+      "y": 1948325.864333,
+      "roadKey": [
+        "용산구",
+        "111703101023",
+        "0",
+        "74",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-737": {
+      "x": 952496.465981,
+      "y": 1949285.874007,
+      "roadKey": [
+        "용산구",
+        "111703005022",
+        "0",
+        "154",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-741": {
+      "x": 953277.586913,
+      "y": 1947216.360036,
+      "roadKey": [
+        "용산구",
+        "111703102004",
+        "0",
+        "64",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-742": {
+      "x": 955012.287749,
+      "y": 1946931.8391,
+      "roadKey": [
+        "용산구",
+        "111704106151",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-746": {
+      "x": 952535.039358,
+      "y": 1947351.57274,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "31",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-747": {
+      "x": 955567.44071,
+      "y": 1948480.039358,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "208",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-809": {
+      "x": 955567.44071,
+      "y": 1948480.039358,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "208",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-810": {
+      "x": 955567.44071,
+      "y": 1948480.039358,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "208",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-748": {
+      "x": 955651.209692,
+      "y": 1948497.195816,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "216",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-811": {
+      "x": 955651.209692,
+      "y": 1948497.195816,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "216",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-750": {
+      "x": 955731.123591,
+      "y": 1948594.928509,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "227",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-751": {
+      "x": 953798.896287,
+      "y": 1949742.476554,
+      "roadKey": [
+        "용산구",
+        "111703102002",
+        "0",
+        "43",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-752": {
+      "x": 951784.641341,
+      "y": 1947947.084241,
+      "roadKey": [
+        "용산구",
+        "111703102008",
+        "0",
+        "24",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-755": {
+      "x": 953357.280065,
+      "y": 1950341.43617,
+      "roadKey": [
+        "용산구",
+        "111702005005",
+        "0",
+        "367",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-756": {
+      "x": 955451.966537,
+      "y": 1948501.652061,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-805": {
+      "x": 955451.966537,
+      "y": 1948501.652061,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-806": {
+      "x": 955451.966537,
+      "y": 1948501.652061,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "195",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-761": {
+      "x": 955226.864313,
+      "y": 1948453.953934,
+      "roadKey": [
+        "용산구",
+        "111703102009",
+        "0",
+        "174",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-762": {
+      "x": 955869.006056,
+      "y": 1947574.916456,
+      "roadKey": [
+        "용산구",
+        "111703102003",
+        "0",
+        "21",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-763": {
+      "x": 956579.692318,
+      "y": 1948414.43719,
+      "roadKey": [
+        "용산구",
+        "111703005014",
+        "0",
+        "71",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-764": {
+      "x": 956492.632408,
+      "y": 1947993.536936,
+      "roadKey": [
+        "용산구",
+        "111703005014",
+        "0",
+        "22",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-766": {
+      "x": 953531.948762,
+      "y": 1946898.733298,
+      "roadKey": [
+        "용산구",
+        "111704106292",
+        "0",
+        "6",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-767": {
+      "x": 952615.930514,
+      "y": 1948693.647652,
+      "roadKey": [
+        "용산구",
+        "111703102007",
+        "0",
+        "190",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-768": {
+      "x": 954151.706622,
+      "y": 1949846.02811,
+      "roadKey": [
+        "용산구",
+        "111703102002",
+        "0",
+        "81",
+        "3"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-770": {
+      "x": 952557.230008,
+      "y": 1950396.097013,
+      "roadKey": [
+        "용산구",
+        "111703101016",
+        "0",
+        "138",
+        "2"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-771": {
+      "x": 952400.247552,
+      "y": 1949035.710996,
+      "roadKey": [
+        "용산구",
+        "111703005016",
+        "1",
+        "287",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-772": {
+      "x": 952880.14378,
+      "y": 1949634.413245,
+      "roadKey": [
+        "용산구",
+        "111704106365",
+        "0",
+        "67",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-777": {
+      "x": 953465.305941,
+      "y": 1948623.769284,
+      "roadKey": [
+        "용산구",
+        "111703005016",
+        "0",
+        "404",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-778": {
+      "x": 953465.305941,
+      "y": 1948623.769284,
+      "roadKey": [
+        "용산구",
+        "111703005016",
+        "0",
+        "404",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-914": {
+      "x": 959753.647787,
+      "y": 1949769.062934,
+      "roadKey": [
+        "성동구",
+        "112004109454",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-915": {
+      "x": 959753.647787,
+      "y": 1949769.062934,
+      "roadKey": [
+        "성동구",
+        "112004109454",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-931": {
+      "x": 959020.65133,
+      "y": 1949697.618028,
+      "roadKey": [
+        "성동구",
+        "112003005030",
+        "0",
+        "71",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1279": {
+      "x": 959165.510374,
+      "y": 1953322.769694,
+      "roadKey": [
+        "동대문구",
+        "112303105008",
+        "0",
+        "127",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1318": {
+      "x": 959270.434764,
+      "y": 1954121.077206,
+      "roadKey": [
+        "동대문구",
+        "112303005030",
+        "0",
+        "514",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1455": {
+      "x": 956517.059134,
+      "y": 1954502.512396,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "12",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1463": {
+      "x": 956351.472607,
+      "y": 1954472.940047,
+      "roadKey": [
+        "성북구",
+        "112903107008",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1464": {
+      "x": 956351.472607,
+      "y": 1954472.940047,
+      "roadKey": [
+        "성북구",
+        "112903107008",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1475": {
+      "x": 957333.415203,
+      "y": 1955010.899839,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "8",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1476": {
+      "x": 957286.891617,
+      "y": 1955007.70551,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "7",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1477": {
+      "x": 957286.891617,
+      "y": 1955007.70551,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "7",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1478": {
+      "x": 958025.08293,
+      "y": 1955934.843951,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "372",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1479": {
+      "x": 958025.08293,
+      "y": 1955934.843951,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "372",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1484": {
+      "x": 957800.528819,
+      "y": 1955551.214811,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "184",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1485": {
+      "x": 957800.528819,
+      "y": 1955551.214811,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "184",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1486": {
+      "x": 957800.528819,
+      "y": 1955551.214811,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "184",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1487": {
+      "x": 957800.528819,
+      "y": 1955551.214811,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "184",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1490": {
+      "x": 957223.015974,
+      "y": 1956159.550423,
+      "roadKey": [
+        "성북구",
+        "112904121620",
+        "0",
+        "30",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1491": {
+      "x": 957141.815971,
+      "y": 1956088.444534,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "282",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1492": {
+      "x": 957141.815971,
+      "y": 1956088.444534,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "282",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1496": {
+      "x": 956069.133666,
+      "y": 1956621.219968,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "153",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1497": {
+      "x": 956069.133666,
+      "y": 1956621.219968,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "153",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1512": {
+      "x": 960825.660613,
+      "y": 1956891.861237,
+      "roadKey": [
+        "성북구",
+        "112903005046",
+        "0",
+        "241",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1515": {
+      "x": 959528.359449,
+      "y": 1955889.653342,
+      "roadKey": [
+        "성북구",
+        "112903107010",
+        "0",
+        "108",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1518": {
+      "x": 958812.027369,
+      "y": 1955930.334649,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "132",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1520": {
+      "x": 958701.955478,
+      "y": 1956799.305801,
+      "roadKey": [
+        "성북구",
+        "112904121681",
+        "0",
+        "37",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1521": {
+      "x": 958701.955478,
+      "y": 1956799.305801,
+      "roadKey": [
+        "성북구",
+        "112904121681",
+        "0",
+        "37",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1522": {
+      "x": 958654.397441,
+      "y": 1956378.276855,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "180",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1523": {
+      "x": 957777.715422,
+      "y": 1953557.952598,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "55",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1524": {
+      "x": 957685.029405,
+      "y": 1953775.639948,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "79",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1525": {
+      "x": 957550.663685,
+      "y": 1954183.061231,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "124",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1526": {
+      "x": 958515.70176,
+      "y": 1954230.346066,
+      "roadKey": [
+        "성북구",
+        "112904856606",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1527": {
+      "x": 958547.027002,
+      "y": 1954195.240738,
+      "roadKey": [
+        "성북구",
+        "112903352207",
+        "0",
+        "100",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1528": {
+      "x": 960176.973147,
+      "y": 1957254.423777,
+      "roadKey": [
+        "성북구",
+        "112903107012",
+        "0",
+        "89",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1529": {
+      "x": 960082.617369,
+      "y": 1957673.332384,
+      "roadKey": [
+        "성북구",
+        "112903107002",
+        "0",
+        "197",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1530": {
+      "x": 960082.617369,
+      "y": 1957673.332384,
+      "roadKey": [
+        "성북구",
+        "112903107002",
+        "0",
+        "197",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1531": {
+      "x": 960140.392322,
+      "y": 1958254.500067,
+      "roadKey": [
+        "성북구",
+        "112904121456",
+        "0",
+        "7",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1532": {
+      "x": 960140.392322,
+      "y": 1958254.500067,
+      "roadKey": [
+        "성북구",
+        "112904121456",
+        "0",
+        "7",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1533": {
+      "x": 957078.353405,
+      "y": 1955709.448983,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "82",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1534": {
+      "x": 957078.353405,
+      "y": 1955709.448983,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "82",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1537": {
+      "x": 956104.305833,
+      "y": 1954903.798128,
+      "roadKey": [
+        "성북구",
+        "112903107008",
+        "0",
+        "52",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1538": {
+      "x": 955990.356932,
+      "y": 1955008.236498,
+      "roadKey": [
+        "성북구",
+        "112903107008",
+        "0",
+        "68",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1539": {
+      "x": 958445.757254,
+      "y": 1956564.707269,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "312",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1541": {
+      "x": 959053.031487,
+      "y": 1954662.697891,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "1",
+        "1",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1542": {
+      "x": 958763.186889,
+      "y": 1955888.326692,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "129",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1543": {
+      "x": 958763.186889,
+      "y": 1955888.326692,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "129",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1548": {
+      "x": 957524.349699,
+      "y": 1954157.726863,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "121",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1549": {
+      "x": 958637.829545,
+      "y": 1954072.560618,
+      "roadKey": [
+        "성북구",
+        "112903005035",
+        "0",
+        "105",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1550": {
+      "x": 959057.487535,
+      "y": 1955076.274433,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "42",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1552": {
+      "x": 959045.222203,
+      "y": 1957023.056142,
+      "roadKey": [
+        "성북구",
+        "112903005044",
+        "0",
+        "98",
+        "23"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1561": {
+      "x": 958326.583987,
+      "y": 1956475.289324,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "295",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1562": {
+      "x": 958326.583987,
+      "y": 1956475.289324,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "295",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1563": {
+      "x": 958326.583987,
+      "y": 1956475.289324,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "295",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1564": {
+      "x": 958326.583987,
+      "y": 1956475.289324,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "295",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1565": {
+      "x": 958326.583987,
+      "y": 1956475.289324,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "295",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1576": {
+      "x": 959508.297582,
+      "y": 1955996.204705,
+      "roadKey": [
+        "성북구",
+        "112903005046",
+        "0",
+        "79",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-1577": {
+      "x": 957554.860544,
+      "y": 1955972.381688,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "324",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1578": {
+      "x": 958872.442428,
+      "y": 1955651.474647,
+      "roadKey": [
+        "성북구",
+        "112903005036",
+        "0",
+        "103",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1580": {
+      "x": 956315.691815,
+      "y": 1954566.530828,
+      "roadKey": [
+        "성북구",
+        "112903107008",
+        "0",
+        "14",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1582": {
+      "x": 957077.91042,
+      "y": 1956056.274443,
+      "roadKey": [
+        "성북구",
+        "112903107014",
+        "0",
+        "272",
+        "8"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1583": {
+      "x": 959187.132393,
+      "y": 1956186.468414,
+      "roadKey": [
+        "성북구",
+        "112903005044",
+        "0",
+        "22",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1586": {
+      "x": 957257.760649,
+      "y": 1955336.175743,
+      "roadKey": [
+        "성북구",
+        "112904121097",
+        "0",
+        "73",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1588": {
+      "x": 957287.282706,
+      "y": 1955181.895016,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "26",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1589": {
+      "x": 957565.957497,
+      "y": 1954069.263019,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "113",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1593": {
+      "x": 956495.109555,
+      "y": 1957169.687489,
+      "roadKey": [
+        "성북구",
+        "112903107004",
+        "0",
+        "101",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1597": {
+      "x": 960278.604228,
+      "y": 1957695.427434,
+      "roadKey": [
+        "성북구",
+        "112904121525",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1598": {
+      "x": 957326.843718,
+      "y": 1954532.941985,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "168",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1620": {
+      "x": 957326.843718,
+      "y": 1954532.941985,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "168",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1621": {
+      "x": 957326.843718,
+      "y": 1954532.941985,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "168",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1599": {
+      "x": 957856.263042,
+      "y": 1956138.429136,
+      "roadKey": [
+        "성북구",
+        "112904121009",
+        "0",
+        "20",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1601": {
+      "x": 958743.910578,
+      "y": 1955520.116048,
+      "roadKey": [
+        "성북구",
+        "112904121664",
+        "0",
+        "36",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1602": {
+      "x": 959503.510872,
+      "y": 1955900.158049,
+      "roadKey": [
+        "성북구",
+        "112903107010",
+        "1",
+        "107",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1605": {
+      "x": 956630.723983,
+      "y": 1957080.971034,
+      "roadKey": [
+        "성북구",
+        "112904121152",
+        "0",
+        "8",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1611": {
+      "x": 961730.004496,
+      "y": 1956447.149459,
+      "roadKey": [
+        "성북구",
+        "112903005038",
+        "0",
+        "518",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1612": {
+      "x": 956334.042931,
+      "y": 1956888.173467,
+      "roadKey": [
+        "성북구",
+        "112903005042",
+        "0",
+        "32",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1613": {
+      "x": 956334.042931,
+      "y": 1956888.173467,
+      "roadKey": [
+        "성북구",
+        "112903005042",
+        "0",
+        "32",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1614": {
+      "x": 957226.905851,
+      "y": 1956742.669007,
+      "roadKey": [
+        "성북구",
+        "112903107006",
+        "0",
+        "63",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1618": {
+      "x": 957309.247437,
+      "y": 1955040.135602,
+      "roadKey": [
+        "성북구",
+        "112903107009",
+        "0",
+        "10",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1619": {
+      "x": 958355.769026,
+      "y": 1956453.243944,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "298",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1622": {
+      "x": 958443.807669,
+      "y": 1956545.558017,
+      "roadKey": [
+        "성북구",
+        "112903107003",
+        "0",
+        "310",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1629": {
+      "x": 957380.945189,
+      "y": 1954470.831814,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "156",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1630": {
+      "x": 957380.945189,
+      "y": 1954470.831814,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "156",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1631": {
+      "x": 957383.291345,
+      "y": 1954420.870963,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1632": {
+      "x": 957383.291345,
+      "y": 1954420.870963,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "151",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1633": {
+      "x": 956672.748871,
+      "y": 1954424.836938,
+      "roadKey": [
+        "성북구",
+        "112903107005",
+        "0",
+        "29",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1634": {
+      "x": 956672.748871,
+      "y": 1954424.836938,
+      "roadKey": [
+        "성북구",
+        "112903107005",
+        "0",
+        "29",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1635": {
+      "x": 957637.885488,
+      "y": 1954760.789367,
+      "roadKey": [
+        "성북구",
+        "112904121219",
+        "0",
+        "88",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1636": {
+      "x": 957637.885488,
+      "y": 1954760.789367,
+      "roadKey": [
+        "성북구",
+        "112904121219",
+        "0",
+        "88",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1637": {
+      "x": 957358.793791,
+      "y": 1954691.838217,
+      "roadKey": [
+        "성북구",
+        "112904121093",
+        "0",
+        "43",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1638": {
+      "x": 957358.793791,
+      "y": 1954691.838217,
+      "roadKey": [
+        "성북구",
+        "112904121093",
+        "0",
+        "43",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1640": {
+      "x": 957842.684935,
+      "y": 1953532.019817,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "52",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1641": {
+      "x": 957723.732208,
+      "y": 1953767.133748,
+      "roadKey": [
+        "성북구",
+        "112903005003",
+        "0",
+        "78",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1644": {
+      "x": 957028.935993,
+      "y": 1954776.894927,
+      "roadKey": [
+        "성북구",
+        "112904121226",
+        "0",
+        "4",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-1669": {
+      "x": 957386.338458,
+      "y": 1954858.13012,
+      "roadKey": [
+        "성북구",
+        "112904121094",
+        "0",
+        "11",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2048": {
+      "x": 960523.847784,
+      "y": 1961129.285452,
+      "roadKey": [
+        "도봉구",
+        "113204127033",
+        "0",
+        "81",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2097": {
+      "x": 959943.845236,
+      "y": 1964635.875972,
+      "roadKey": [
+        "도봉구",
+        "113204127172",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2125": {
+      "x": 959943.845236,
+      "y": 1964635.875972,
+      "roadKey": [
+        "도봉구",
+        "113204127172",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-2126": {
+      "x": 959943.845236,
+      "y": 1964635.875972,
+      "roadKey": [
+        "도봉구",
+        "113204127172",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-2127": {
+      "x": 959943.845236,
+      "y": 1964635.875972,
+      "roadKey": [
+        "도봉구",
+        "113204127172",
+        "0",
+        "2",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-2128": {
+      "x": 959742.030797,
+      "y": 1963609.937425,
+      "roadKey": [
+        "도봉구",
+        "113203109002",
+        "0",
+        "310",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2195": {
+      "x": 959739.928335,
+      "y": 1964215.667395,
+      "roadKey": [
+        "도봉구",
+        "113204127170",
+        "0",
+        "3",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2201": {
+      "x": 959597.379604,
+      "y": 1963161.913998,
+      "roadKey": [
+        "도봉구",
+        "113203109001",
+        "0",
+        "140",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2202": {
+      "x": 959746.430114,
+      "y": 1963029.217224,
+      "roadKey": [
+        "도봉구",
+        "113204127143",
+        "0",
+        "8",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2203": {
+      "x": 959235.427165,
+      "y": 1961765.099407,
+      "roadKey": [
+        "도봉구",
+        "113203005039",
+        "0",
+        "551",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2205": {
+      "x": 959235.427165,
+      "y": 1961765.099407,
+      "roadKey": [
+        "도봉구",
+        "113203005039",
+        "0",
+        "551",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2212": {
+      "x": 959767.471313,
+      "y": 1963392.754756,
+      "roadKey": [
+        "도봉구",
+        "113203005039",
+        "0",
+        "726",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-2798": {
+      "x": 950952.558394,
+      "y": 1961513.590427,
+      "roadKey": [
+        "은평구",
+        "113804133249",
+        "0",
+        "56",
+        "16"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3007": {
+      "x": 952699.076398,
+      "y": 1951671.225326,
+      "roadKey": [
+        "서대문구",
+        "114103112011",
+        "0",
+        "47",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3008": {
+      "x": 951572.270684,
+      "y": 1951031.091286,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "231",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3009": {
+      "x": 949432.609359,
+      "y": 1951190.885832,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "3",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3014": {
+      "x": 950405.429774,
+      "y": 1950872.424613,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "113",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-3015": {
+      "x": 950405.429774,
+      "y": 1950872.424613,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "113",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-3140": {
+      "x": 952688.396584,
+      "y": 1952204.977174,
+      "roadKey": [
+        "서대문구",
+        "114103000008",
+        "0",
+        "155",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3154": {
+      "x": 950157.207567,
+      "y": 1950868.916756,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "83",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3220": {
+      "x": 950157.207567,
+      "y": 1950868.916756,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "83",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3155": {
+      "x": 949690.06655,
+      "y": 1953379.028272,
+      "roadKey": [
+        "서대문구",
+        "114103005053",
+        "0",
+        "52",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3156": {
+      "x": 949103.571971,
+      "y": 1954077.817668,
+      "roadKey": [
+        "서대문구",
+        "114103005053",
+        "0",
+        "143",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3157": {
+      "x": 949147.142264,
+      "y": 1954075.954044,
+      "roadKey": [
+        "서대문구",
+        "114103005053",
+        "0",
+        "142",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3159": {
+      "x": 949457.576821,
+      "y": 1953194.163482,
+      "roadKey": [
+        "서대문구",
+        "114103112015",
+        "0",
+        "265",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3160": {
+      "x": 950148.575701,
+      "y": 1953718.315005,
+      "roadKey": [
+        "서대문구",
+        "114103112015",
+        "0",
+        "353",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3161": {
+      "x": 949241.834184,
+      "y": 1953040.800274,
+      "roadKey": [
+        "서대문구",
+        "114103112015",
+        "0",
+        "239",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3164": {
+      "x": 953077.767124,
+      "y": 1951634.609425,
+      "roadKey": [
+        "서대문구",
+        "114103000008",
+        "0",
+        "87",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3209": {
+      "x": 953077.767124,
+      "y": 1951634.609425,
+      "roadKey": [
+        "서대문구",
+        "114103000008",
+        "0",
+        "87",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3165": {
+      "x": 952676.441124,
+      "y": 1951301.712989,
+      "roadKey": [
+        "서대문구",
+        "114103005010",
+        "0",
+        "21",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3210": {
+      "x": 952634.485382,
+      "y": 1951478.10089,
+      "roadKey": [
+        "서대문구",
+        "114103112011",
+        "1",
+        "28",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3223": {
+      "x": 950758.248878,
+      "y": 1950979.433022,
+      "roadKey": [
+        "서대문구",
+        "114103005057",
+        "0",
+        "149",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3225": {
+      "x": 952860.996744,
+      "y": 1951850.028538,
+      "roadKey": [
+        "서대문구",
+        "114103112011",
+        "0",
+        "70",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-3226": {
+      "x": 950862.897862,
+      "y": 1954613.722453,
+      "roadKey": [
+        "서대문구",
+        "114103000008",
+        "0",
+        "460",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-3227": {
+      "x": 950829.667518,
+      "y": 1954590.264186,
+      "roadKey": [
+        "서대문구",
+        "114103000008",
+        "0",
+        "461",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3326": {
+      "x": 949100.886393,
+      "y": 1950948.810737,
+      "roadKey": [
+        "마포구",
+        "114403113014",
+        "0",
+        "162",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-3361": {
+      "x": 949829.680364,
+      "y": 1949966.059787,
+      "roadKey": [
+        "마포구",
+        "114403113005",
+        "0",
+        "165",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4093": {
+      "x": 944072.154022,
+      "y": 1944688.926529,
+      "roadKey": [
+        "구로구",
+        "115303000028",
+        "0",
+        "435",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4214": {
+      "x": 945542.029257,
+      "y": 1945425.386141,
+      "roadKey": [
+        "구로구",
+        "115303000028",
+        "0",
+        "611",
+        "7"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4255": {
+      "x": 940192.284182,
+      "y": 1942734.338757,
+      "roadKey": [
+        "구로구",
+        "115303000021",
+        "0",
+        "240",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-4365": {
+      "x": 949322.304978,
+      "y": 1946215.629543,
+      "roadKey": [
+        "영등포구",
+        "115603118028",
+        "0",
+        "308",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4366": {
+      "x": 949322.304978,
+      "y": 1946215.629543,
+      "roadKey": [
+        "영등포구",
+        "115603118028",
+        "0",
+        "308",
+        "2"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4371": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4372": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4493": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4494": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4495": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4496": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4497": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4498": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4499": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4500": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4557": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4558": {
+      "x": 949130.057783,
+      "y": 1947500.879975,
+      "roadKey": [
+        "영등포구",
+        "115602118001",
+        "1",
+        "76",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4531": {
+      "x": 946504.648827,
+      "y": 1946612.508318,
+      "roadKey": [
+        "영등포구",
+        "115603118004",
+        "1",
+        "28",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4532": {
+      "x": 946504.648827,
+      "y": 1946612.508318,
+      "roadKey": [
+        "영등포구",
+        "115603118004",
+        "1",
+        "28",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4539": {
+      "x": 946504.648827,
+      "y": 1946612.508318,
+      "roadKey": [
+        "영등포구",
+        "115603118004",
+        "1",
+        "28",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4540": {
+      "x": 946504.648827,
+      "y": 1946612.508318,
+      "roadKey": [
+        "영등포구",
+        "115603118004",
+        "1",
+        "28",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4547": {
+      "x": 949429.208008,
+      "y": 1947509.094332,
+      "roadKey": [
+        "영등포구",
+        "115603118002",
+        "1",
+        "15",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4548": {
+      "x": 949429.208008,
+      "y": 1947509.094332,
+      "roadKey": [
+        "영등포구",
+        "115603118002",
+        "1",
+        "15",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-4945": {
+      "x": 952130.777692,
+      "y": 1941226.3656,
+      "roadKey": [
+        "관악구",
+        "116202120001",
+        "0",
+        "101",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-4946": {
+      "x": 952130.777692,
+      "y": 1941226.3656,
+      "roadKey": [
+        "관악구",
+        "116202120001",
+        "0",
+        "101",
+        "0"
+      ],
+      "matchKinds": [
+        "related"
+      ]
+    },
+    "seoul-202511-5443": {
+      "x": 959248.922762,
+      "y": 1942167.58797,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "148",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5444": {
+      "x": 959248.922762,
+      "y": 1942167.58797,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "148",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5445": {
+      "x": 959248.922762,
+      "y": 1942167.58797,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "148",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5447": {
+      "x": 958480.824355,
+      "y": 1943353.050942,
+      "roadKey": [
+        "서초구",
+        "116504163022",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5448": {
+      "x": 958480.824355,
+      "y": 1943353.050942,
+      "roadKey": [
+        "서초구",
+        "116504163022",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5449": {
+      "x": 958480.824355,
+      "y": 1943353.050942,
+      "roadKey": [
+        "서초구",
+        "116504163022",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5475": {
+      "x": 958480.824355,
+      "y": 1943353.050942,
+      "roadKey": [
+        "서초구",
+        "116504163022",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5476": {
+      "x": 958480.824355,
+      "y": 1943353.050942,
+      "roadKey": [
+        "서초구",
+        "116504163022",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5450": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5451": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5452": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5472": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5473": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5474": {
+      "x": 958276.260644,
+      "y": 1944195.336429,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "373",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5453": {
+      "x": 958053.251686,
+      "y": 1944831.753746,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "441",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5454": {
+      "x": 958053.251686,
+      "y": 1944831.753746,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "441",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5470": {
+      "x": 958053.251686,
+      "y": 1944831.753746,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "441",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5471": {
+      "x": 958053.251686,
+      "y": 1944831.753746,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "441",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5455": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5456": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5457": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5467": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5468": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5469": {
+      "x": 957771.949399,
+      "y": 1945451.660565,
+      "roadKey": [
+        "서초구",
+        "116504163034",
+        "0",
+        "9",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5478": {
+      "x": 959148.071078,
+      "y": 1942305.3492,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "163",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5479": {
+      "x": 959148.071078,
+      "y": 1942305.3492,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "163",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5480": {
+      "x": 959148.071078,
+      "y": 1942305.3492,
+      "roadKey": [
+        "서초구",
+        "116502102001",
+        "0",
+        "163",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5503": {
+      "x": 954269.969727,
+      "y": 1942583.802673,
+      "roadKey": [
+        "서초구",
+        "116503121012",
+        "0",
+        "54",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-5506": {
+      "x": 956096.659406,
+      "y": 1944722.197218,
+      "roadKey": [
+        "서초구",
+        "116502121003",
+        "0",
+        "235",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6744": {
+      "x": 968098.776513,
+      "y": 1948547.435186,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1453",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6804": {
+      "x": 968098.776513,
+      "y": 1948547.435186,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1453",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6745": {
+      "x": 967845.351903,
+      "y": 1947726.877503,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1367",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6805": {
+      "x": 967845.351903,
+      "y": 1947726.877503,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1367",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6753": {
+      "x": 966545.302707,
+      "y": 1948010.459749,
+      "roadKey": [
+        "강동구",
+        "117404172415",
+        "0",
+        "14",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6813": {
+      "x": 966545.302707,
+      "y": 1948010.459749,
+      "roadKey": [
+        "강동구",
+        "117404172415",
+        "0",
+        "14",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6759": {
+      "x": 967716.687238,
+      "y": 1947340.393726,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1325",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6819": {
+      "x": 967716.687238,
+      "y": 1947340.393726,
+      "roadKey": [
+        "강동구",
+        "117402000006",
+        "0",
+        "1325",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6763": {
+      "x": 967495.834981,
+      "y": 1947098.782049,
+      "roadKey": [
+        "강동구",
+        "117402123001",
+        "0",
+        "235",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6823": {
+      "x": 967495.834981,
+      "y": 1947098.782049,
+      "roadKey": [
+        "강동구",
+        "117402123001",
+        "0",
+        "235",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6767": {
+      "x": 967146.771517,
+      "y": 1948055.58658,
+      "roadKey": [
+        "강동구",
+        "117403123024",
+        "0",
+        "145",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6827": {
+      "x": 967146.771517,
+      "y": 1948055.58658,
+      "roadKey": [
+        "강동구",
+        "117403123024",
+        "0",
+        "145",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6771": {
+      "x": 967258.633721,
+      "y": 1947357.77237,
+      "roadKey": [
+        "강동구",
+        "117403124007",
+        "0",
+        "12",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6831": {
+      "x": 967258.633721,
+      "y": 1947357.77237,
+      "roadKey": [
+        "강동구",
+        "117403124007",
+        "0",
+        "12",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6772": {
+      "x": 966751.069795,
+      "y": 1948815.11331,
+      "roadKey": [
+        "강동구",
+        "117402000008",
+        "0",
+        "1006",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6832": {
+      "x": 966751.069795,
+      "y": 1948815.11331,
+      "roadKey": [
+        "강동구",
+        "117402000008",
+        "0",
+        "1006",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6778": {
+      "x": 966951.911476,
+      "y": 1948776.092687,
+      "roadKey": [
+        "강동구",
+        "117402000008",
+        "0",
+        "1026",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6838": {
+      "x": 966951.911476,
+      "y": 1948776.092687,
+      "roadKey": [
+        "강동구",
+        "117402000008",
+        "0",
+        "1026",
+        "1"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6785": {
+      "x": 966600.66643,
+      "y": 1947597.181049,
+      "roadKey": [
+        "강동구",
+        "117402123001",
+        "0",
+        "143",
+        "22"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6845": {
+      "x": 966600.66643,
+      "y": 1947597.181049,
+      "roadKey": [
+        "강동구",
+        "117402123001",
+        "0",
+        "143",
+        "22"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6790": {
+      "x": 969989.978487,
+      "y": 1952034.362399,
+      "roadKey": [
+        "강동구",
+        "117404860970",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6850": {
+      "x": 969989.978487,
+      "y": 1952034.362399,
+      "roadKey": [
+        "강동구",
+        "117404860970",
+        "0",
+        "25",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6791": {
+      "x": 970014.708601,
+      "y": 1951904.282033,
+      "roadKey": [
+        "강동구",
+        "117404860968",
+        "0",
+        "21",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    },
+    "seoul-202511-6851": {
+      "x": 970014.708601,
+      "y": 1951904.282033,
+      "roadKey": [
+        "강동구",
+        "117404860968",
+        "0",
+        "21",
+        "0"
+      ],
+      "matchKinds": [
+        "primary"
+      ]
+    }
+  },
+  "caveat": "Building entrance is a proxy; one road key can cover several buildings and one lot can map to multiple buildings. Do not auto-promote."
+}
