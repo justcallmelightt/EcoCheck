@@ -32,6 +32,22 @@ final class BinService {
         .toList();
   }
 
+  List<NearbyBin> inBounds(double south, double west, double north, double east, String type)
+      throws SQLException {
+    if (!Double.isFinite(south) || !Double.isFinite(west) || !Double.isFinite(north)
+        || !Double.isFinite(east) || south < 37 || north > 38 || west < 126 || east > 128
+        || south >= north || west >= east || !Set.of("all", "general", "recycling", "unknown").contains(type))
+      throw new ApiException(400, "INVALID_BOUNDS", "서울 주변의 올바른 지도 범위와 type을 입력해주세요.");
+    var matches = db.binsInBounds(south, west, north, east, type);
+    if (matches.size() > 6000)
+      throw new ApiException(400, "MAP_TOO_WIDE", "표시할 위치가 너무 많습니다. 지도를 확대해주세요.");
+    double centerLat = (south + north) / 2, centerLng = (west + east) / 2;
+    return matches.stream()
+        .filter(b -> b.latitude() != null && b.longitude() != null)
+        .map(b -> new NearbyBin(b, distance(centerLat, centerLng, b.latitude(), b.longitude())))
+        .toList();
+  }
+
   static double distance(double lat1, double lng1, double lat2, double lng2) {
     double a =
         Math.pow(Math.sin(Math.toRadians(lat2 - lat1) / 2), 2)

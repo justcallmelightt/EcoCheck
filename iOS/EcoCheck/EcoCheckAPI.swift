@@ -96,6 +96,9 @@ struct NearbyBin: Decodable, Identifiable, Sendable {
         let wasteType: String
         let latitude: Double?
         let longitude: Double?
+        let coordinateKind: String?
+        let coordinateSource: String?
+        let coordinateSourceSnapshot: String?
     }
     let bin: Bin
     let distanceMeters: Double
@@ -204,6 +207,17 @@ actor EcoCheckAPI {
             URLQueryItem(name: "lat", value: String(latitude)),
             URLQueryItem(name: "lng", value: String(longitude)),
             URLQueryItem(name: "radius", value: "1000"),
+            URLQueryItem(name: "type", value: type)
+        ])
+    }
+
+    func binsInViewport(south: Double, west: Double, north: Double, east: Double,
+                        type: String = "all") async throws -> NearbyBins {
+        try await request("api/v1/bins/viewport", query: [
+            URLQueryItem(name: "south", value: String(south)),
+            URLQueryItem(name: "west", value: String(west)),
+            URLQueryItem(name: "north", value: String(north)),
+            URLQueryItem(name: "east", value: String(east)),
             URLQueryItem(name: "type", value: type)
         ])
     }

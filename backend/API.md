@@ -8,6 +8,7 @@
 | GET | /api/v1/categories | 공통 분리배출 안내 7종 |
 | GET | /api/v1/map-config | 지도 SDK의 공개 Client ID |
 | GET | /api/v1/bins?lat=37.5665&lng=126.978&radius=1000&type=all | 주변 쓰레기통 최대 100개, 거리순 |
+| GET | /api/v1/bins/viewport?south=37.47&west=126.92&north=37.50&east=126.94&type=all | 현재 지도 화면에 포함된 좌표 조회. 6,000건 초과 시 확대 요청 |
 | POST | /api/v1/analyze | Gemini 사진 분석, DB 저장 없음 |
 | POST | /api/v1/scans | 확인한 분석 결과 저장 |
 | POST | /api/v1/scans/manual | 직접 선택한 공통 분류를 기록으로 저장 |
