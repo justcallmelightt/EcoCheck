@@ -1,6 +1,8 @@
 ![EcoCheck](./assets/EcoCheck.png)
 
 # EcoCheck
+> ## 🏆 미림마이스터고등학교 제10회 소프트웨어 챌린지 2026 - 3위 수상작
+
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-007ACC?style=for-the-badge&logo=swift&logoColor=white)
@@ -9,20 +11,32 @@
 
 스마트폰 카메라로 쓰레기를 스캔하면 인공지능이 물체를 인식하여, 재질별 분리배출 방법과 세척/라벨 제거 등의 구체적인 행동 지침을 즉각적으로 알려주는 사용자 맞춤형 에코 가이드 서비스.
 
-> ### 2026 미림마이스터고등학교 '소프트웨어 챌린지' 일정
-> **참가신청서 및 제안서 제출 마감**: 5월 1일<br>
-> **예선통과 작품공고**: 5월 15일 (EcoCheck 팀 예선통과)<br>
-> **해커톤 진행**: 10월 23일 오후 7:00 ~ 10월 24일 오후 12시<br>
-> **데모데이 (발표 및 시연)**: 12월 16일<br>
-> **작품제출 마감**: 12월 18일<br>
+<details>
+<summary>2026 미림마이스터고등학교 소프트웨어 챌린지 진행 일정</summary>
+
+- **5월 1일** — 참가신청서 및 제안서 제출 마감
+- **5월 15일** — 예선 통과
+- **10월 23~24일** — 해커톤 (미톤)
+- **12월 16일** — 데모데이 (발표 및 시연)
+- **12월 18일** — 최종 작품 제출 마감
+- **12월 21일** — 🥉 우수작품 선정 (3위)
+</details>
+
+<details>
+<summary>소프트웨어 챌린지 개요</summary>
+  
+- 미림마이스터고등학교에서 매년 개최하는 교내 소프트웨어 개발 경진대회로, 아이디어 기획부터 예선 심사, 무박 2일 해커톤(MITHON), 제품 개발 및 데모데이까지 이어지는 실전형 프로젝트 대회입니다.
+
+- 1·2학년 소프트웨어과 학생은 필수로 참가하며, 참가 팀을 대상으로 예선 심사를 진행합니다. 2026년에는 총 20팀 73명이 예선을 통과해 본선에 진출했습니다. EcoCheck는 최종 심사에서 3위를 수상했습니다.
+</details>
 
 ## 기여자
 
 | 프로필 | GitHub | 역할 | 담당 |
 | :---: | :---: | :---: | :--- |
-| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** [N%] | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 |
-| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** [N%] | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 |
-| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** [N%] | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 |
+| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 |
+| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 |
+| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 |
 
 
 ## 현재 개발 구조
