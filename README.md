@@ -32,12 +32,13 @@
 
 ## 기여자
 
-| 프로필 | GitHub | 역할 | 담당 |
-| :---: | :---: | :---: | :--- |
-| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 |
-| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 |
-| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 |
+| 프로필 | GitHub | 역할 | 담당 | 코드 |
+| :---: | :---: | :---: | :--- | :---: |
+| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 | <img src="./assets/code-justcallmelightt.svg" width="84" alt="+563,394 -17,356"> |
+| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 | <img src="./assets/code-ksm524923.svg" width="84" alt="+123,298 -1,925"> |
+| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 | — |
 
+<sub>2026년 12월 22일 기준. JSON 데이터와 문서까지 모든 파일을 포함하고, 머지 커밋은 제외했습니다. 디자인과 기획은 줄 수로 집계되지 않습니다.</sub>
 
 ## 현재 개발 구조
 
