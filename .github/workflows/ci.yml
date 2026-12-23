@@ -1,9 +1,20 @@
 name: EcoCheck checks
 on:
   push:
+    branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - 'assets/**'
   pull_request:
+    paths-ignore:
+      - '**/*.md'
+      - 'assets/**'
 permissions:
   contents: read
+# 같은 PR에 새 커밋이 올라오면 이전 검사는 취소한다. main 검사는 취소하지 않는다.
+concurrency:
+  group: checks-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
 jobs:
   java-mysql:
     runs-on: ubuntu-latest
