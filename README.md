@@ -32,27 +32,11 @@
 
 ## 기여자
 
-| 프로필 | GitHub | 역할 | 담당 |
-| :---: | :---: | :---: | :--- |
-| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 |
-| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 |
-| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 |
-
-### 작성한 코드
-
-**권율** · Swift 4,075 · Java 402 · Python 211 · SQL 34
-
-```diff
-+ 4,722줄 추가
-- 585줄 삭제
-```
-
-**고성민** · Java 3,203 · Swift 484 · PowerShell 160 · SQL 99 · Python 69
-
-```diff
-+ 4,015줄 추가
-- 1,658줄 삭제
-```
+| 프로필 | GitHub | 역할 | 담당 | 코드 |
+| :---: | :---: | :---: | :--- | :---: |
+| <img src="https://github.com/justcallmelightt.png" width="80"> | **권율**<br>([@justcallmelightt](https://github.com/justcallmelightt)) | **Team Lead <br> Product Engineer <br> Full-Stack** | 제품 기획 및 방향성 설정, 기술적 의사결정,<br> Design 감독, UI/UX 설계 및 구현, Full-Stack 개발 | $\color{#2da44e}{\textsf{+4{,}722}}$<br>$\color{#e5534b}{\textsf{-585}}$ |
+| <img src="https://github.com/ksm524923.png" width="80"> | **고성민**<br>([@ksm524923](https://github.com/ksm524923)) | **Back-end** | Back-end 주 담당, Java 서버 및 API 개발,<br> MySQL DB 설계·구축 | $\color{#2da44e}{\textsf{+4{,}015}}$<br>$\color{#e5534b}{\textsf{-1{,}658}}$ |
+| <img src="https://github.com/iioct.png" width="80"> | **이인서**<br>([@iioct](https://github.com/iioct)) | **Design** | Figma 기반 UI 디자인, Visual Design,<br> 디자인 피드백 반영 및 개선, UI/UX 제작 | — |
 
 <sub>2026년 12월 22일 기준. 데이터·문서·설정 파일과 머지 커밋은 제외했습니다. 디자인과 기획은 줄 수로 집계되지 않습니다.</sub>
 
